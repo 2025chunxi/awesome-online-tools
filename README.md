@@ -79,6 +79,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
 - [BestJSON](https://bestjson.com/) ⭐ — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 - [JSONLint](https://jsonlint.com/) — Long-running online JSON validator and formatter for checking JSON syntax errors. _Free_
+- [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Postman](https://www.postman.com/) — The most widely used API platform for building, testing, debugging and documenting APIs collaboratively. _Freemium_
 - [Replit](https://replit.com/) — Browser-based coding platform to write, run and deploy code in dozens of languages with AI assistance. _Freemium_
 - [CodePen](https://codepen.io/) — Online code editor and community for front-end developers to build, test and share HTML, CSS and JavaScript. _Freemium_
