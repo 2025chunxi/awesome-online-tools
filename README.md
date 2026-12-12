@@ -160,6 +160,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [CalculatorSoup](https://www.calculatorsoup.com/) — Large collection of free online calculators for math, finance, conversions, geometry, loans and everyday calculations. _Free_
 - [Inch Calculator](https://www.inchcalculator.com/) — Free calculators and converters for construction, measurement, fractions, geometry and everyday math problems. _Free_
 - [Metric Conversions](https://www.metric-conversions.org/) — Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements. _Free_
+- [Utiluna](https://utiluna.com/) — Collection of 120 client-side browser calculators, unit converters, and text utilities that run locally on your device with no account required. _Free_
 
 ### AI Chatbots
 
