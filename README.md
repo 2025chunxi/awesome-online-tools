@@ -113,6 +113,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [PDF Candy](https://pdfcandy.com/) — Free online PDF platform with 47 tools to convert, merge, split, compress, edit and unlock PDFs. _Freemium_
 - [PDFescape](https://www.pdfescape.com/) — Free online PDF editor to fill forms, annotate, edit text and create fillable PDF documents easily. _Freemium_
 - [Hipdf](https://www.hipdf.com/) — All-in-one online PDF tool to convert, merge, split, compress, edit and sign PDF files free. _Freemium_
+- [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
 
 ### File Converters
 
