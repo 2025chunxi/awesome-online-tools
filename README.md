@@ -52,6 +52,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Drywall Calculator Pro](https://drywallcalculatorpro.com/) — Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate. _Free_
 - [NetFeeCalc](https://netfeecalc.com/) — Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash. _Free_
 - [WattCostCalculator](https://wattcostcalculator.com/) — Free appliance electricity cost calculator that applies US state rates to watts and daily runtime, showing daily, monthly and yearly kWh costs. _Free_
+- [The Yield Grid](https://theyieldgrid.com/) — Free gardening, farming and applied-science calculators with worked examples, no signup needed. _Free_
 
 ### AI Tools
 
