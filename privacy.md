@@ -14,8 +14,12 @@ Awesome Online Tools is a static directory website. We keep data collection to t
 ### What we do not do
 
 - **No accounts.** You never sign up or log in here.
-- **No tracking cookies.** We do not set advertising or analytics cookies.
+- **No advertising cookies.** We do not run ads or sell data. We do use Google Analytics (below) to count visits.
 - **No selling data.** There is nothing to sell.
+
+### Analytics
+
+We use **Google Analytics** to understand how many people visit and which pages they view. It sets cookies in your browser and sends usage data (pages viewed, approximate location, device type) to Google, under [Google's privacy policy](https://policies.google.com/privacy). You can block it with your browser's cookie settings or Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout).
 
 ### What happens in your browser
 
