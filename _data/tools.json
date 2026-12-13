@@ -2,7 +2,7 @@
   {
     "category": "Network Tools",
     "description": "Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub Internet Speed Test",
     "pricing": "Free",
     "url": "https://utilzyhub.com/network-tools/internet-speed-test/"
@@ -10,7 +10,7 @@
   {
     "category": "Network Tools",
     "description": "Preview your webcam in your browser and verify that the camera works before joining a video call.",
-    "featured": true,
+    "featured": false,
     "name": "Device Tool Shed Webcam Test",
     "pricing": "Free",
     "url": "https://devicetoolshed.com/webcam-test/"
@@ -42,7 +42,7 @@
   {
     "category": "TikTok Tools",
     "description": "Calculate a TikTok account's engagement rate by followers and by views, free with no signup.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub TikTok Engagement Rate Calculator",
     "pricing": "Free",
     "url": "https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/"
@@ -50,7 +50,7 @@
   {
     "category": "TikTok Tools",
     "description": "Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub TikTok Influencer Earnings Calculator",
     "pricing": "Free",
     "url": "https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/"
@@ -74,7 +74,7 @@
   {
     "category": "Image Tools",
     "description": "Convert images to WebP format in your browser for smaller, faster-loading website images.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub Image to WebP Converter",
     "pricing": "Free",
     "url": "https://utilzyhub.com/image-tools/image-to-webp-converter/"
@@ -85,12 +85,12 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export.",
-    "featured": true
+    "featured": false
   },
   {
     "category": "Image Tools",
     "description": "Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes.",
-    "featured": true,
+    "featured": false,
     "name": "Photo Tool Shed Image Compressor",
     "pricing": "Free",
     "url": "https://phototoolshed.com/image-compressor/"
@@ -98,7 +98,7 @@
   {
     "category": "Image Tools",
     "description": "Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads.",
-    "featured": true,
+    "featured": false,
     "name": "ResizeImage.dev",
     "pricing": "Free",
     "url": "https://resizeimage.dev/"
@@ -122,7 +122,7 @@
   {
     "category": "Finance Tools",
     "description": "Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub GST Calculator",
     "pricing": "Free",
     "url": "https://utilzyhub.com/finance-tools/gst-calculator/"
@@ -130,7 +130,7 @@
   {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
-    "featured": true,
+    "featured": false,
     "name": "Seller Tool Shed Selling Price Calculator",
     "pricing": "Free",
     "url": "https://sellertoolshed.com/selling-price-calculator/"
@@ -138,7 +138,7 @@
   {
     "category": "Finance Tools",
     "description": "Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data.",
-    "featured": true,
+    "featured": false,
     "name": "Sub-Bleed Killer",
     "pricing": "Freemium",
     "url": "https://zerobox.fastmesh.dev/app/sub-bleed-killer"
@@ -146,7 +146,7 @@
   {
     "category": "Finance Tools",
     "description": "Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal.",
-    "featured": true,
+    "featured": false,
     "name": "System Cracker Unclaimed Money Finder",
     "pricing": "Free",
     "url": "https://sufyanstore.online/tool-unclaimed-money-finder"
@@ -160,9 +160,17 @@
     "url": "https://payecalc.co.nz/"
   },
   {
+    "name": "AutoTaxCheck",
+    "url": "https://autotaxcheck.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
-    "featured": true,
+    "featured": false,
     "name": "UtilzyHub JSON Formatter & Validator",
     "pricing": "Free",
     "url": "https://utilzyhub.com/developer-tools/json-formatter-validator/"
@@ -170,7 +178,7 @@
   {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
-    "featured": true,
+    "featured": false,
     "name": "BestJSON",
     "pricing": "Free",
     "url": "https://bestjson.com/"
@@ -190,7 +198,7 @@
     "name": "Online Ctrl+H",
     "pricing": "Free",
     "url": "https://ctrlh.pages.dev/"
-  },  
+  },
   {
     "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
@@ -269,12 +277,12 @@
     "category": "Calculator Tools",
     "pricing": "Free",
     "description": "Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups.",
-    "featured": true
+    "featured": false
   },
   {
     "category": "Calculator Tools",
     "description": "Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size.",
-    "featured": true,
+    "featured": false,
     "name": "Dutch Bros Calorie Calculator",
     "pricing": "Free",
     "url": "https://dutchbroscaloriecalculators.com/"
@@ -282,7 +290,7 @@
   {
     "category": "Calculator Tools",
     "description": "100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required.",
-    "featured": true,
+    "featured": false,
     "name": "LoadCairn Calculators",
     "pricing": "Freemium",
     "url": "https://www.loadcairn.com/calculators"
@@ -330,7 +338,7 @@
   {
     "category": "AI Tools",
     "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
-    "featured": true,
+    "featured": false,
     "name": "AIHuntList",
     "pricing": "Free",
     "url": "https://aihuntlist.com/"
@@ -578,7 +586,7 @@
   {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
-    "featured": true,
+    "featured": false,
     "name": "Text Tool Shed",
     "pricing": "Free",
     "url": "https://texttoolshed.com/"
@@ -586,7 +594,7 @@
   {
     "category": "Writing Tools",
     "description": "Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format.",
-    "featured": true,
+    "featured": false,
     "name": "Fight Your Denial Appeal Letter Builder",
     "pricing": "Free",
     "url": "https://fightyourdenial.com/letter-builder"
@@ -682,7 +690,7 @@
   {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
-    "featured": true,
+    "featured": false,
     "name": "CosmoRandom",
     "pricing": "Free",
     "url": "https://cosmorandom.space/"
@@ -1357,7 +1365,15 @@
     "featured": false,
     "name": "Metric Conversions",
     "pricing": "Free",
-    "url": "https://www.metric-conversions.org/" }, { "category": "Calculator Tools", "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.", "featured": false, "name": "Navy Body Fat Calculator", "pricing": "Free", "url": "https://navybodyfatcalculator.com/"
+    "url": "https://www.metric-conversions.org/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
+    "featured": false,
+    "name": "Navy Body Fat Calculator",
+    "pricing": "Free",
+    "url": "https://navybodyfatcalculator.com/"
   },
   {
     "category": "Calculator Tools",
@@ -1366,6 +1382,22 @@
     "name": "Utiluna",
     "pricing": "Free",
     "url": "https://utiluna.com/"
+  },
+  {
+    "name": "Board Feet Calculator Pro",
+    "url": "https://boardfeetcalculatorpro.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free board feet calculator for lumber and woodworking, with multi-row tally, waste margin and instant pricing.",
+    "featured": false
+  },
+  {
+    "name": "Drywall Calculator Pro",
+    "url": "https://drywallcalculatorpro.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate.",
+    "featured": false
   },
   {
     "category": "Social Media Tools",
@@ -1429,7 +1461,15 @@
     "featured": false,
     "name": "Quizlet",
     "pricing": "Freemium",
-    "url": "https://quizlet.com/" }, { "category": "Education Tools", "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.", "featured": false, "name": "Simplify Radicals Calculator", "pricing": "Free", "url": "https://simplifyradicalscalculator.com/"
+    "url": "https://quizlet.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
+    "featured": false,
+    "name": "Simplify Radicals Calculator",
+    "pricing": "Free",
+    "url": "https://simplifyradicalscalculator.com/"
   },
   {
     "category": "Color Tools",
