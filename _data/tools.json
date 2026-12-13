@@ -72,6 +72,14 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed.",
+    "featured": false,
+    "name": "CalcDial",
+    "pricing": "Free",
+    "url": "https://calcdial.com/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -200,11 +208,35 @@
     "featured": false
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash.",
+    "featured": false,
+    "name": "NetFeeCalc",
+    "pricing": "Free",
+    "url": "https://netfeecalc.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free appliance electricity cost calculator that applies US state rates to watts and daily runtime, showing daily, monthly and yearly kWh costs.",
+    "featured": false,
+    "name": "WattCostCalculator",
+    "pricing": "Free",
+    "url": "https://wattcostcalculator.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
     "featured": false,
     "name": "Simplify Radicals Calculator",
     "pricing": "Free",
     "url": "https://simplifyradicalscalculator.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
+    "featured": false,
+    "name": "RozKaTool",
+    "pricing": "Free",
+    "url": "https://asaantools.pages.dev/"
   }
 ]
