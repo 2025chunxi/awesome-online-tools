@@ -73,6 +73,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) ⭐ — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
 - [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 - [PayeCalc NZ](https://payecalc.co.nz/) — Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup. _Free_
+- [AutoTaxCheck](https://autotaxcheck.com/) — Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas. _Free_
 
 ### Developer Tools
 
@@ -164,6 +165,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 - [Metric Conversions](https://www.metric-conversions.org/) — Convert between metric and imperial units for length, weight, temperature, volume, area and many more measurements. _Free_
 - [Navy Body Fat Calculator](https://navybodyfatcalculator.com/) — Free Navy body composition and military fitness calculators with measurement guides and current official standards. _Free_
 - [Utiluna](https://utiluna.com/) — Collection of 120 client-side browser calculators, unit converters, and text utilities that run locally on your device with no account required. _Free_
+- [Board Feet Calculator Pro](https://boardfeetcalculatorpro.com/) — Free board feet calculator for lumber and woodworking, with multi-row tally, waste margin and instant pricing. _Free_
+- [Drywall Calculator Pro](https://drywallcalculatorpro.com/) — Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate. _Free_
 
 ### AI Chatbots
 
