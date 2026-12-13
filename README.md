@@ -4,7 +4,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 **Categories:** Network Tools · TikTok Tools · Social Media Tools · Image Tools · Finance Tools · Developer Tools · PDF Tools · File Converters · Design Tools · Language Tools · Calculator Tools · AI Chatbots · AI Tools · AI Media Tools · Video Tools · SEO & Website Tools · Writing Tools · Education Tools · Color Tools · Productivity Tools
 
-**🌐 Website version (dofollow links):** https://utilzyhubtools.github.io/awesome-online-tools/
+**🌐 Website version (dofollow links):** https://awesome-online-tools.com/
 **🆓 Add your tool:** free — see [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one entry in `_data/tools.json`, and your tool is listed in this README **and** on the website above.
 
 > How it works: this repo is the single source of truth (`_data/tools.json`).
