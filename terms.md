@@ -6,7 +6,6 @@ permalink: /terms/
 hide_hero: true
 ---
 
-## Terms of Use
 
 _Last updated: 13 December 2026_
 
