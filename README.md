@@ -32,6 +32,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 - [PayeCalc NZ](https://payecalc.co.nz/) — Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup. _Free_
 - [AutoTaxCheck](https://autotaxcheck.com/) — Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas. _Free_
+- [CalcDial](https://calcdial.com/) — Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed. _Free_
 
 ### Developer Tools
 
@@ -49,6 +50,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Utiluna](https://utiluna.com/) — Collection of 120 client-side browser calculators, unit converters, and text utilities that run locally on your device with no account required. _Free_
 - [Board Feet Calculator Pro](https://boardfeetcalculatorpro.com/) — Free board feet calculator for lumber and woodworking, with multi-row tally, waste margin and instant pricing. _Free_
 - [Drywall Calculator Pro](https://drywallcalculatorpro.com/) — Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate. _Free_
+- [NetFeeCalc](https://netfeecalc.com/) — Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash. _Free_
+- [WattCostCalculator](https://wattcostcalculator.com/) — Free appliance electricity cost calculator that applies US state rates to watts and daily runtime, showing daily, monthly and yearly kWh costs. _Free_
 
 ### AI Tools
 
@@ -67,6 +70,10 @@ A community directory of free online tools submitted by their makers — calcula
 ### PDF Tools
 
 - [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
+
+### Productivity Tools
+
+- [RozKaTool](https://asaantools.pages.dev/) — Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
