@@ -3,8 +3,8 @@ description: "Browse 150+ free online tools: AI tools, PDF tools, image converte
 lang: en
 author: UtilzyHub
 keywords: "free online tools, online tools directory, ai tools, pdf tools, image converter, online calculator, speed test, developer tools, seo tools, submit your tool, dofollow backlink"
-baseurl: "/awesome-online-tools"
-url: "https://utilzyhubtools.github.io"
+baseurl: ""
+url: "https://awesome-online-tools.com"
 markdown: kramdown
 plugins:
   - jekyll-seo-tag
