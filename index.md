@@ -1,18 +1,18 @@
 ---
 layout: default
-title: "Free Online Tools Directory — 150+ AI, PDF, Calculator, Image & Developer Tools"
-description: "A curated directory of 150+ free online tools: AI tools, PDF tools, image converters, online calculators, speed tests, JSON formatters, SEO tools and developer utilities. Free to browse, free to submit your tool."
+title: "Awesome Online Tools — Community Directory of Free Online Tools"
+description: "A community directory of free online tools submitted by their makers: calculators, image and PDF tools, developer utilities and finance tools. Free to browse, free to submit your tool and get a dofollow link."
 ---
 
 <div class="toolbar">
-  <input id="toolSearch" class="search" type="search" placeholder="🔍 Search {{ site.data.tools | size }} tools… try 'pdf', 'ai', 'speed test'" aria-label="Search tools">
+  <input id="toolSearch" class="search" type="search" placeholder="🔍 Search {{ site.data.tools | size }} tools… try 'pdf', 'calculator', 'json'" aria-label="Search tools">
   <div class="chips">
   {% assign categories = site.data.tools | group_by: "category" %}
   {% for group in categories %}<a class="chip" href="#{{ group.name | slugify }}">{{ group.name }}</a> {% endfor %}
   </div>
 </div>
 
-<p style="color:var(--muted);max-width:760px">Welcome to <strong>Awesome Online Tools</strong> — a hand-picked directory of the best free online tools on the web. Browse AI tools, PDF editors, image converters, online calculators, internet speed tests, developer utilities and SEO tools — every tool below is free or freemium and works right in your browser. Built a tool yourself? <a href="https://github.com/utilzyhubtools/awesome-online-tools">Submit it free</a> and get listed here with a dofollow link.</p>
+<p style="color:var(--muted);max-width:760px">Welcome to <strong>Awesome Online Tools</strong> — a community directory of free online tools submitted by their makers. Every tool below was submitted by its creator, reviewed live before listing, and works right in your browser — free or freemium, no signup needed to browse. Built a tool yourself? <a href="https://github.com/utilzyhubtools/awesome-online-tools">Submit it free</a> and get listed here with a dofollow link.</p>
 
 {% for group in categories %}
 <section class="cat" id="{{ group.name | slugify }}">
