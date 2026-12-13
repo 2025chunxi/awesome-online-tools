@@ -132,7 +132,7 @@
   <a class="btn primary" href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ Star on GitHub</a>
 </div></div>
 
-<header class="hero">
+{% unless page.hide_hero %}<header class="hero">
   <h1>Awesome Online Tools</h1>
   <p>{{ site.description }}</p>
   <a class="btn ghost" href="#tools">🔍 Browse tools</a>
@@ -142,13 +142,13 @@
     <span class="stat">{{ site.data.tools | group_by: "category" | size }} categories</span>
     <span class="stat">Free listings · Dofollow link</span>
   </div>
-</header>
+</header>{% endunless %}
 
 <main class="wrap" id="tools">{{ content }}</main>
 
 <footer><div class="foot-in">
-  <span>Maintained by <a href="https://utilzyhub.com/">UtilzyHub</a> · Featured placements are available on UtilzyHub's Best Tools guides.</span>
-  <span><a href="https://github.com/utilzyhubtools/awesome-online-tools">GitHub</a> · <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></span>
+  <span>Maintained by <a href="https://utilzyhub.com/">UtilzyHub</a> · A free community directory — every tool submitted by its maker.</span>
+  <span><a href="{{ '/about/' | relative_url }}">About</a> · <a href="{{ '/contact/' | relative_url }}">Contact</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/terms/' | relative_url }}">Terms</a> · <a href="https://github.com/utilzyhubtools/awesome-online-tools">GitHub</a> · <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></span>
 </div></footer>
 
 <script>
