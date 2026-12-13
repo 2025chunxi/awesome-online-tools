@@ -160,6 +160,14 @@
     "url": "https://payecalc.co.nz/"
   },
   {
+    "name": "AutoTaxCheck",
+    "url": "https://autotaxcheck.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, beautify and validate JSON data online, free and private in your browser.",
     "featured": true,
@@ -190,7 +198,7 @@
     "name": "Online Ctrl+H",
     "pricing": "Free",
     "url": "https://ctrlh.pages.dev/"
-  },  
+  },
   {
     "category": "PDF Tools",
     "description": "Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly.",
@@ -1357,7 +1365,15 @@
     "featured": false,
     "name": "Metric Conversions",
     "pricing": "Free",
-    "url": "https://www.metric-conversions.org/" }, { "category": "Calculator Tools", "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.", "featured": false, "name": "Navy Body Fat Calculator", "pricing": "Free", "url": "https://navybodyfatcalculator.com/"
+    "url": "https://www.metric-conversions.org/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
+    "featured": false,
+    "name": "Navy Body Fat Calculator",
+    "pricing": "Free",
+    "url": "https://navybodyfatcalculator.com/"
   },
   {
     "category": "Calculator Tools",
@@ -1366,6 +1382,22 @@
     "name": "Utiluna",
     "pricing": "Free",
     "url": "https://utiluna.com/"
+  },
+  {
+    "name": "Board Feet Calculator Pro",
+    "url": "https://boardfeetcalculatorpro.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free board feet calculator for lumber and woodworking, with multi-row tally, waste margin and instant pricing.",
+    "featured": false
+  },
+  {
+    "name": "Drywall Calculator Pro",
+    "url": "https://drywallcalculatorpro.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate.",
+    "featured": false
   },
   {
     "category": "Social Media Tools",
@@ -1429,7 +1461,15 @@
     "featured": false,
     "name": "Quizlet",
     "pricing": "Freemium",
-    "url": "https://quizlet.com/" }, { "category": "Education Tools", "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.", "featured": false, "name": "Simplify Radicals Calculator", "pricing": "Free", "url": "https://simplifyradicalscalculator.com/"
+    "url": "https://quizlet.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
+    "featured": false,
+    "name": "Simplify Radicals Calculator",
+    "pricing": "Free",
+    "url": "https://simplifyradicalscalculator.com/"
   },
   {
     "category": "Color Tools",
