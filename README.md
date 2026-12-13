@@ -37,6 +37,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [AutoTaxCheck](https://autotaxcheck.com/) — Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas. _Free_
 - [CalcDial](https://calcdial.com/) — Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed. _Free_
 - [Calconetto](https://calconetto.com) — Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules. _Free_
+- [CalcMyCompound](https://www.calcmycompound.com/en/) — Free compound interest calculator with monthly contributions, compounding frequency choices, a yearly growth table and CSV export. _Free_
 
 ### Developer Tools
 
