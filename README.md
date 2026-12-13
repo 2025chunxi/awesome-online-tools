@@ -39,10 +39,6 @@ A community directory of free online tools submitted by their makers — calcula
 - [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Buidl Now!](https://buidlnow.com/) — Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation. _Free_
 
-### PDF Tools
-
-- [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
-
 ### Calculator Tools
 
 - [ToolsByMeh](https://toolsbymeh.com/) — Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups. _Free_
@@ -67,6 +63,10 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 - [Simplify Radicals Calculator](https://simplifyradicalscalculator.com/) — Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees. _Free_
+
+### PDF Tools
+
+- [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
