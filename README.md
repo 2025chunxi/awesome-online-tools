@@ -25,6 +25,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
 - [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [Shape of My Face](https://shapeofmyface.com/) — Upload a photo to detect your face shape, such as oval, round, square or heart, and get hairstyle and glasses suggestions. _Free_
+- [ConvertPNG2JPG](https://convertpng2jpg.com/) — Convert PNG, JPG, WebP, HEIC and PDF files directly in your browser with no uploads, no sign-up and size-target options. _Free_
+- [Image Merger](https://imagemerger.org) — Merge up to 20 images vertically, horizontally or in a grid and export PNG, JPG or WebP, entirely in your browser. _Free_
 
 ### Finance Tools
 
@@ -34,6 +36,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PayeCalc NZ](https://payecalc.co.nz/) — Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup. _Free_
 - [AutoTaxCheck](https://autotaxcheck.com/) — Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas. _Free_
 - [CalcDial](https://calcdial.com/) — Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed. _Free_
+- [Calconetto](https://calconetto.com) — Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules. _Free_
 
 ### Developer Tools
 
@@ -55,6 +58,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [NetFeeCalc](https://netfeecalc.com/) — Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash. _Free_
 - [WattCostCalculator](https://wattcostcalculator.com/) — Free appliance electricity cost calculator that applies US state rates to watts and daily runtime, showing daily, monthly and yearly kWh costs. _Free_
 - [The Yield Grid](https://theyieldgrid.com/) — Free gardening, farming and applied-science calculators with worked examples, no signup needed. _Free_
+- [Time to Decimal](https://timetodecimals.com/) — Convert hours and minutes to decimal hours for payroll and invoices, reverse decimal values, or total a whole list in your browser. _Free_
+- [Tulyro](https://tulyro.online) — Free India-focused calculators for GST, EMI, SIP, PPF, attendance and age, plus PDF and media utilities that run locally in your browser. _Free_
+- [Calcly](https://calclytools.com) — 62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed. _Free_
 
 ### AI Tools
 
@@ -70,6 +76,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 - [Simplify Radicals Calculator](https://simplifyradicalscalculator.com/) — Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees. _Free_
+- [QuizFromText](https://quizfromtext.com) — Paste notes to generate practice quizzes and flashcards with explanations; free plan includes three generations a day with no sign-up. _Freemium_
 
 ### PDF Tools
 
@@ -79,6 +86,9 @@ A community directory of free online tools submitted by their makers — calcula
 ### Productivity Tools
 
 - [RozKaTool](https://asaantools.pages.dev/) — Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device. _Free_
+- [Reaction Time Hub](https://reactiontimehub.com) — Free browser tests for reaction time, click speed and mouse performance, with personal bests saved on your device and no sign-up. _Free_
+- [FileMate Tools](https://filemate.tools) — Free PDF, image and developer tools that run entirely in your browser: merge, compress, convert, format JSON and more without uploads. _Freemium_
+- [Merry Tools Secret Santa Draw](https://mahinm229.github.io/merry-christmas-tools/tools/secret-santa.html) — Secret Santa name picker: add participants, draw once and share one group link so each person sees only who they buy for. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
