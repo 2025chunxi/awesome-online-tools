@@ -32,6 +32,14 @@
     "url": "https://resizeimage.dev/"
   },
   {
+    "category": "Image Tools",
+    "description": "Upload a photo to detect your face shape, such as oval, round, square or heart, and get hairstyle and glasses suggestions.",
+    "featured": false,
+    "name": "Shape of My Face",
+    "pricing": "Free",
+    "url": "https://shapeofmyface.com/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -152,6 +160,14 @@
     "url": "https://fightyourdenial.com/letter-builder"
   },
   {
+    "category": "Writing Tools",
+    "description": "Free online notepad with autosave, word count, find and replace, and dark mode, plus cursive, fancy font and upside-down text generators.",
+    "featured": false,
+    "name": "Online Notepad Tools",
+    "pricing": "Free",
+    "url": "https://www.onlinenotepad.tools/en"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -168,12 +184,28 @@
     "url": "https://buidlnow.com/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Paste HTML or open an .html file to preview the rendered page side by side with syntax-highlighted source code, all in the browser.",
+    "featured": false,
+    "name": "HTML Viewer",
+    "pricing": "Free",
+    "url": "https://htmlviewer.tools/"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
     "category": "PDF Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Resize A4 or Letter shipping label PDFs into 4x6 inch labels for thermal printers, including eBay labels, directly in the browser.",
+    "featured": false,
+    "name": "PDF to 4x6",
+    "pricing": "Free",
+    "url": "https://pdfto4x6.com/"
   },
   {
     "category": "Calculator Tools",
