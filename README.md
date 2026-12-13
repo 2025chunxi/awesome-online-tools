@@ -24,6 +24,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Tesla Wrap Gallery](https://teslawrap.io/design) — Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export. _Free_
 - [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
 - [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
+- [Shape of My Face](https://shapeofmyface.com/) — Upload a photo to detect your face shape, such as oval, round, square or heart, and get hairstyle and glasses suggestions. _Free_
 
 ### Finance Tools
 
@@ -39,6 +40,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [BestJSON](https://bestjson.com/) — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 - [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Buidl Now!](https://buidlnow.com/) — Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation. _Free_
+- [HTML Viewer](https://htmlviewer.tools/) — Paste HTML or open an .html file to preview the rendered page side by side with syntax-highlighted source code, all in the browser. _Free_
 
 ### Calculator Tools
 
@@ -62,6 +64,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [Text Tool Shed](https://texttoolshed.com/) — Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account. _Free_
 - [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
+- [Online Notepad Tools](https://www.onlinenotepad.tools/en) — Free online notepad with autosave, word count, find and replace, and dark mode, plus cursive, fancy font and upside-down text generators. _Free_
 
 ### Education Tools
 
@@ -71,6 +74,7 @@ A community directory of free online tools submitted by their makers — calcula
 ### PDF Tools
 
 - [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
+- [PDF to 4x6](https://pdfto4x6.com/) — Resize A4 or Letter shipping label PDFs into 4x6 inch labels for thermal printers, including eBay labels, directly in the browser. _Free_
 
 ### Productivity Tools
 
