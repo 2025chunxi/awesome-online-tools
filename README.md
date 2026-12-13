@@ -61,6 +61,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Time to Decimal](https://timetodecimals.com/) — Convert hours and minutes to decimal hours for payroll and invoices, reverse decimal values, or total a whole list in your browser. _Free_
 - [Tulyro](https://tulyro.online) — Free India-focused calculators for GST, EMI, SIP, PPF, attendance and age, plus PDF and media utilities that run locally in your browser. _Free_
 - [Calcly](https://calclytools.com) — 62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed. _Free_
+- [PercentEase](https://percentease.com/en/) — Free percentage calculator for percentages, percent change, discounts and tips, showing the formula with your numbers. No sign-up. _Free_
 
 ### AI Tools
 
