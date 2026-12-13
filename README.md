@@ -17,8 +17,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 <!-- TOOLS-START -->
 ### Network Tools
 
-- [UtilzyHub Internet Speed Test](https://utilzyhub.com/network-tools/internet-speed-test/) ⭐ — Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser. _Free_
-- [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) ⭐ — Preview your webcam in your browser and verify that the camera works before joining a video call. _Free_
+- [UtilzyHub Internet Speed Test](https://utilzyhub.com/network-tools/internet-speed-test/) — Free internet speed test for download, upload, ping and jitter. No signup, runs in your browser. _Free_
+- [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) — Preview your webcam in your browser and verify that the camera works before joining a video call. _Free_
 - [Speedtest by Ookla](https://www.speedtest.net/) — Well-known internet speed test with a large global server network and saved result history. _Free_
 - [Fast.com](https://fast.com/) — Simple one-click speed test from Netflix that starts measuring as soon as the page opens. _Free_
 - [Cloudflare Speed Test](https://speed.cloudflare.com/) — Detailed speed and latency diagnostics including download, upload, ping and jitter breakdowns. _Free_
@@ -33,8 +33,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### TikTok Tools
 
-- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
-- [UtilzyHub TikTok Influencer Earnings Calculator](https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/) ⭐ — Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup. _Free_
+- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/) — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
+- [UtilzyHub TikTok Influencer Earnings Calculator](https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/) — Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup. _Free_
 - [Exolyt](https://exolyt.com/) — TikTok analytics platform for tracking accounts, engagement and influencer performance. _Freemium_
 - [HypeAuditor](https://hypeauditor.com/) — Influencer marketing platform to discover and analyze TikTok, Instagram and YouTube creators and campaign performance. _Freemium_
 
@@ -46,10 +46,10 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Image Tools
 
-- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
-- [Tesla Wrap Gallery](https://teslawrap.io/design) ⭐ — Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export. _Free_
-- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) ⭐ — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
-- [ResizeImage.dev](https://resizeimage.dev/) ⭐ — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
+- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
+- [Tesla Wrap Gallery](https://teslawrap.io/design) — Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export. _Free_
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
+- [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
 - [Remove.bg](https://www.remove.bg/) — Remove the background from any image automatically in seconds using AI, with free low-resolution downloads. _Freemium_
@@ -68,17 +68,17 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Finance Tools
 
-- [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) ⭐ — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
-- [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/) ⭐ — Work out a selling price that covers costs and marketplace fees and reaches a target margin. _Free_
-- [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) ⭐ — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
-- [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) ⭐ — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
+- [UtilzyHub GST Calculator](https://utilzyhub.com/finance-tools/gst-calculator/) — Calculate GST in India with automatic CGST, SGST and IGST split for any amount and rate. _Free_
+- [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/) — Work out a selling price that covers costs and marketplace fees and reaches a target margin. _Free_
+- [Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer) — Scan bank or credit card CSV statements locally in your browser to find recurring subscriptions and silent price hikes without uploading data. _Freemium_
+- [System Cracker Unclaimed Money Finder](https://sufyanstore.online/tool-unclaimed-money-finder) — Search official unclaimed money databases in all 50 states plus DC from one page, with direct links to each state's claim portal. _Free_
 - [PayeCalc NZ](https://payecalc.co.nz/) — Calculate New Zealand 2026-2027 PAYE take-home salary with IRD brackets, ACC levy, KiwiSaver, and Student Loan, directly in your browser without signup. _Free_
 - [AutoTaxCheck](https://autotaxcheck.com/) — Estimate European car import, registration, and annual road taxes across Ireland, Italy, Portugal, Austria, Belgium, Finland, and Denmark using official statutory formulas. _Free_
 
 ### Developer Tools
 
-- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
-- [BestJSON](https://bestjson.com/) ⭐ — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
+- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) — Format, beautify and validate JSON data online, free and private in your browser. _Free_
+- [BestJSON](https://bestjson.com/) — Format, validate, repair and compare JSON locally in your browser without an account or uploading your input. _Free_
 - [JSONLint](https://jsonlint.com/) — Long-running online JSON validator and formatter for checking JSON syntax errors. _Free_
 - [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Postman](https://www.postman.com/) — The most widely used API platform for building, testing, debugging and documenting APIs collaboratively. _Freemium_
@@ -147,9 +147,9 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Calculator Tools
 
-- [ToolsByMeh](https://toolsbymeh.com/) ⭐ — Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups. _Free_
-- [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) ⭐ — Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size. _Free_
-- [LoadCairn Calculators](https://www.loadcairn.com/calculators) ⭐ — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Freemium_
+- [ToolsByMeh](https://toolsbymeh.com/) — Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups. _Free_
+- [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) — Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size. _Free_
+- [LoadCairn Calculators](https://www.loadcairn.com/calculators) — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Freemium_
 - [Calculator.net](https://www.calculator.net/) — Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations. _Free_
 - [EGTool](https://egtool.net/) — Free online calculators for paycheck, mortgage, loan, tax, math and PDF tools, with 2026 figures and instant results, no signup required. _Free_
 - [Omni Calculator](https://www.omnicalculator.com/) — Huge collection of over 3,000 free calculators covering finance, physics, math, health, construction and everyday problems. _Free_
@@ -181,7 +181,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### AI Tools
 
-- [AIHuntList](https://aihuntlist.com/) ⭐ — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
+- [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 - [Perplexity AI](https://www.perplexity.ai/) — AI answer engine that searches the web live and answers questions with cited sources and links. _Freemium_
 - [NotebookLM](https://notebooklm.google.com/) — Google's AI research assistant that answers questions from your uploaded documents, notes and sources with citations. _Freemium_
 - [Hugging Face](https://huggingface.co/) — The leading platform to discover, share and run open-source AI models, datasets and machine learning demos. _Freemium_
@@ -228,8 +228,8 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Writing Tools
 
-- [Text Tool Shed](https://texttoolshed.com/) ⭐ — Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account. _Free_
-- [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) ⭐ — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
+- [Text Tool Shed](https://texttoolshed.com/) — Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account. _Free_
+- [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 - [Grammarly](https://www.grammarly.com/) — Widely used AI writing assistant that checks grammar, spelling, tone and clarity across apps and websites. _Freemium_
 - [QuillBot](https://quillbot.com/) — AI paraphrasing and writing platform with grammar checker, summarizer, plagiarism checker and citation generator tools. _Freemium_
 - [WordCounter](https://wordcounter.net/) — Simple popular tool to count words, characters and sentences and analyze readability of any text instantly. _Free_
@@ -241,7 +241,7 @@ A curated directory of **160+ genuinely useful free online tools** — AI tools,
 
 ### Education Tools
 
-- [CosmoRandom](https://cosmorandom.space/) ⭐ — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
+- [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 - [Desmos](https://www.desmos.com/) — Beautiful free graphing calculator used by millions of students and teachers to plot functions and explore math. _Free_
 - [Duolingo](https://www.duolingo.com/) — The world's most popular language learning platform with free gamified lessons for dozens of languages. _Freemium_
 - [Khan Academy](https://www.khanacademy.org/) — Free learning platform with courses, lessons and practice exercises in math, science, computing, humanities and more for all ages. _Free_
