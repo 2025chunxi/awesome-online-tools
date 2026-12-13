@@ -6,7 +6,6 @@ permalink: /about/
 hide_hero: true
 ---
 
-## About Awesome Online Tools
 
 Awesome Online Tools is a **community directory of free online tools**. Every tool listed here was submitted by its own maker — through a GitHub pull request or our submission form — and **reviewed live by a human before listing**: we open the tool, use it, and check that it works instantly in the browser without a signup gate.
 

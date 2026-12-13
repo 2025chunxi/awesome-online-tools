@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://utilzyhubtools.github.io/awesome-online-tools/sitemap.xml
+Sitemap: https://awesome-online-tools.com/sitemap.xml

@@ -6,7 +6,6 @@ permalink: /privacy/
 hide_hero: true
 ---
 
-## Privacy Policy
 
 _Last updated: 13 December 2026_
 

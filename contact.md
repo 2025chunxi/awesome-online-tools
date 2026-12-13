@@ -6,7 +6,6 @@ permalink: /contact/
 hide_hero: true
 ---
 
-## Contact
 
 The fastest way to reach us depends on what you need:
 

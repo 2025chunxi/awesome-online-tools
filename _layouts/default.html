@@ -6,12 +6,16 @@
 <title>{{ page.title }} | {{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
 <meta name="keywords" content="{{ site.keywords }}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="{{ site.author }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<meta name="theme-color" content="#6d28d9">
+<link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
+<meta name="theme-color" content="#059669">
 <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
+<link rel="preconnect" href="https://www.google.com">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ page.title }} | {{ site.title }}">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
@@ -22,21 +26,53 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "{{ site.title }}",
-  "url": "{{ site.url }}{{ site.baseurl }}/",
-  "description": "{{ site.description }}",
-  "publisher": { "@type": "Organization", "name": "UtilzyHub", "url": "https://utilzyhub.com/" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}{{ site.baseurl }}/#organization",
+      "name": "Awesome Online Tools",
+      "url": "{{ site.url }}{{ site.baseurl }}/",
+      "logo": "{{ site.url }}{{ site.baseurl }}/favicon.svg",
+      "sameAs": [
+        "https://github.com/utilzyhubtools/awesome-online-tools",
+        "https://utilzyhub.com/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}{{ site.baseurl }}/#website",
+      "name": "{{ site.title }}",
+      "url": "{{ site.url }}{{ site.baseurl }}/",
+      "description": "{{ site.description }}",
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ site.url }}{{ site.baseurl }}/#organization" }
+    }
+  ]
 }
 </script>
 {% if page.url != "/" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}{{ site.baseurl }}/" },
-    { "@type": "ListItem", "position": 2, "name": "{{ page.title }}", "item": "{{ page.url | absolute_url }}" }
+  "@graph": [
+    {
+      "@type": "{% if page.url == '/about/' %}AboutPage{% elsif page.url == '/contact/' %}ContactPage{% else %}WebPage{% endif %}",
+      "@id": "{{ page.url | absolute_url }}#webpage",
+      "url": "{{ page.url | absolute_url }}",
+      "name": "{{ page.title }} | {{ site.title }}",
+      "description": "{{ page.description | default: site.description }}",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ site.url }}{{ site.baseurl }}/#website" },
+      "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ page.url | absolute_url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}{{ site.baseurl }}/" },
+        { "@type": "ListItem", "position": 2, "name": "{{ page.title }}", "item": "{{ page.url | absolute_url }}" }
+      ]
+    }
   ]
 }
 </script>
@@ -85,67 +121,76 @@
 </script>
 <style>
   :root{
-    --bg:#f7f8fc; --surface:#ffffff; --surface2:#eef1f8; --text:#131722; --muted:#5b6474;
-    --border:#e3e7f0; --accent:#6d28d9; --accent2:#2563eb;
-    --shadow:0 1px 2px rgba(16,24,40,.05),0 10px 28px -14px rgba(16,24,40,.16);
+    --bg:#f7faf8; --surface:#ffffff; --surface2:#ecf3ef; --text:#0f1a15; --muted:#54655c;
+    --border:#dde8e1; --accent:#059669; --accent2:#0d9488; --accent-ink:#047857;
+    --shadow:0 1px 2px rgba(6,40,28,.05),0 10px 28px -14px rgba(6,40,28,.18);
     --radius:16px;
   }
-  :root[data-theme="dark"]{ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
-      --border:#232c42; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.55); }
+  :root[data-theme="dark"]{ --bg:#0a100d; --surface:#121a16; --surface2:#1a2620; --text:#eaf3ee; --muted:#93a89c;
+      --border:#213129; --accent:#34d399; --accent2:#2dd4bf; --accent-ink:#34d399;
+      --shadow:0 1px 2px rgba(0,0,0,.45),0 10px 28px -14px rgba(0,0,0,.6); }
   @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){ --bg:#0b0e14; --surface:#141926; --surface2:#1b2233; --text:#eef1f8; --muted:#9aa5b8;
-      --border:#232c42; --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -14px rgba(0,0,0,.55); }
+    :root:not([data-theme="light"]){ --bg:#0a100d; --surface:#121a16; --surface2:#1a2620; --text:#eaf3ee; --muted:#93a89c;
+      --border:#213129; --accent:#34d399; --accent2:#2dd4bf; --accent-ink:#34d399;
+      --shadow:0 1px 2px rgba(0,0,0,.45),0 10px 28px -14px rgba(0,0,0,.6); }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.65}
-  a{color:var(--accent2);text-decoration:none}
+  a{color:var(--accent-ink);text-decoration:none}
   a:hover{text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--text);padding:10px 16px;z-index:60;border-radius:0 0 10px 0}
+  .skip:focus{left:0}
   /* Header */
-  .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 86%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-  .topbar-in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px}
-  .logo{font-weight:800;font-size:18px;color:var(--text);display:flex;align-items:center;gap:9px;white-space:nowrap}
+  .topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+  .topbar-in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:800;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
   .logo:hover{text-decoration:none}
-  .logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-flex;align-items:center;justify-content:center;font-size:16px}
-  .nav{display:flex;gap:4px;margin-left:8px}
+  .logo svg{width:34px;height:34px;flex-shrink:0}
+  .logo .word-accent{color:var(--accent-ink)}
+  .nav{display:flex;gap:4px;margin-left:6px}
   .nav a{color:var(--muted);font-weight:600;font-size:14.5px;padding:7px 11px;border-radius:999px}
-  .nav a:hover{color:var(--text);background:var(--surface2);text-decoration:none}
+  .nav a:hover,.nav a[aria-current="page"]{color:var(--text);background:var(--surface2);text-decoration:none}
   .topbar .spacer{flex:1}
   .btn{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--border);background:var(--surface);color:var(--text);white-space:nowrap}
   .btn:hover{text-decoration:none;border-color:var(--accent)}
   .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none}
   .icon-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+  .burger{display:none}
   /* Hero */
-  .hero{background:linear-gradient(135deg,#6d28d9 0%,#2563eb 60%,#0ea5e9 100%);color:#fff;padding:64px 20px 54px;text-align:center}
-  .hero h1{font-size:clamp(32px,5vw,50px);margin:0 0 12px;line-height:1.12;letter-spacing:-.02em}
-  .hero p{max-width:660px;margin:0 auto 24px;color:rgba(255,255,255,.9);font-size:17.5px}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#052e22 0%,#065f46 55%,#0f766e 100%);color:#fff;padding:68px 20px 58px;text-align:center}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 20% 0%,rgba(52,211,153,.35),transparent 60%),radial-gradient(600px 300px at 85% 100%,rgba(45,212,191,.28),transparent 60%)}
+  .hero > *{position:relative}
+  .hero h1{font-size:clamp(32px,5vw,52px);margin:0 0 12px;line-height:1.12;letter-spacing:-.02em}
+  .hero p{max-width:660px;margin:0 auto 24px;color:rgba(255,255,255,.92);font-size:17.5px}
   .hero .btn{font-size:15px;padding:12px 22px;margin:4px}
-  .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+  .btn.ghost{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.45)}
   .stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-  .stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 15px;font-size:13.5px;font-weight:600}
+  .stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 15px;font-size:13.5px;font-weight:600}
   /* Breadcrumbs */
-  .crumbs{max-width:1160px;margin:0 auto;padding:18px 20px 0;font-size:13.5px;color:var(--muted)}
+  .crumbs{max-width:1160px;margin:0 auto;padding:20px 20px 0;font-size:13.5px;color:var(--muted)}
   .crumbs a{color:var(--muted);font-weight:600}
-  .crumbs a:hover{color:var(--accent);text-decoration:none}
+  .crumbs a:hover{color:var(--accent-ink);text-decoration:none}
   .crumbs .sep{margin:0 8px;opacity:.6}
   .crumbs .here{color:var(--text);font-weight:700}
   /* Layout */
   .wrap{max-width:1160px;margin:0 auto;padding:28px 20px 10px}
   .page{max-width:780px}
-  .page h2{font-size:30px;letter-spacing:-.02em;margin:6px 0 14px}
-  .page h3{font-size:19px;margin:26px 0 8px}
+  .page h1{font-size:clamp(28px,4vw,38px);letter-spacing:-.02em;margin:8px 0 16px;line-height:1.2}
+  .page h3{font-size:19px;margin:28px 0 8px}
   .page p{color:var(--muted);margin:0 0 14px}
   .page ul{color:var(--muted);margin:0 0 14px;padding-left:22px}
   .page li{margin-bottom:6px}
   .page strong{color:var(--text)}
   /* Directory */
-  .toolbar{position:sticky;top:61px;z-index:15;background:var(--bg);padding:14px 0 10px}
+  .toolbar{position:sticky;top:63px;z-index:15;background:var(--bg);padding:14px 0 10px}
   .search{width:100%;padding:14px 20px;font-size:16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);box-shadow:var(--shadow);outline:none}
   .search:focus{border-color:var(--accent)}
   .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
   .chip{font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted)}
-  .chip:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
-  .cat{margin:34px 0 6px;scroll-margin-top:140px}
+  .chip:hover{color:var(--accent-ink);border-color:var(--accent);text-decoration:none}
+  .cat{margin:34px 0 6px;scroll-margin-top:142px}
   .cat h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
   .cat .count{color:var(--muted);font-size:12.5px;font-weight:700;background:var(--surface2);border-radius:999px;padding:2px 10px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(262px,100%),1fr));gap:14px;margin-top:14px}
@@ -154,66 +199,79 @@
   .tool-head{display:flex;align-items:center;gap:10px}
   .tool-head img{width:24px;height:24px;border-radius:6px;background:var(--surface2);flex-shrink:0}
   .tool-name{font-weight:700;font-size:15.5px;color:var(--text);line-height:1.3;overflow-wrap:anywhere}
-  .tool-name:hover{color:var(--accent);text-decoration:none}
+  .tool-name:hover{color:var(--accent-ink);text-decoration:none}
   .tool p{margin:0;color:var(--muted);font-size:14px;flex:1}
   .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   .price{font-size:12px;font-weight:600;color:var(--muted);background:var(--surface2);border-radius:999px;padding:2px 9px}
   .visit{font-size:13.5px;font-weight:700}
-  .cta{background:linear-gradient(135deg,#6d28d9,#2563eb);color:#fff;border-radius:22px;padding:38px 28px;text-align:center;margin:48px 0 10px}
+  .cta{background:linear-gradient(135deg,#065f46,#0f766e);color:#fff;border-radius:22px;padding:40px 28px;text-align:center;margin:48px 0 10px}
   .cta h2{margin:0 0 8px;font-size:27px}
-  .cta p{color:rgba(255,255,255,.9);max-width:620px;margin:0 auto 18px}
-  .cta ul{text-align:left;max-width:520px;margin:0 auto 22px;color:rgba(255,255,255,.94)}
+  .cta p{color:rgba(255,255,255,.92);max-width:620px;margin:0 auto 18px}
+  .cta ul{text-align:left;max-width:520px;margin:0 auto 22px;color:rgba(255,255,255,.95)}
   .noresults{display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:16px}
   /* Footer */
   footer{border-top:1px solid var(--border);margin-top:56px;background:var(--surface)}
-  .foot-in{max-width:1160px;margin:0 auto;padding:44px 20px 26px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
-  .foot-brand .logo{font-size:17px}
-  .foot-brand p{color:var(--muted);font-size:14px;max-width:320px;margin:12px 0 0}
+  .foot-in{max-width:1160px;margin:0 auto;padding:46px 20px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+  .foot-brand p{color:var(--muted);font-size:14px;max-width:320px;margin:14px 0 0}
   .foot-col h4{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
   .foot-col a{display:block;color:var(--text);font-size:14.5px;padding:4px 0}
-  .foot-col a:hover{color:var(--accent);text-decoration:none}
+  .foot-col a:hover{color:var(--accent-ink);text-decoration:none}
   .foot-bottom{border-top:1px solid var(--border)}
   .foot-bottom-in{max-width:1160px;margin:0 auto;padding:16px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:13.5px}
-  @media (max-width:860px){
-    .foot-in{grid-template-columns:1fr 1fr}
-    .nav{display:none}
+  /* Tablet */
+  @media (max-width:1024px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .foot-in{grid-template-columns:1fr 1fr;gap:28px}
+    .btn.hide-tablet{display:none}
+    .nav a{padding:7px 8px;font-size:14px}
+    .hero{padding:54px 20px 46px}
   }
-  @media (max-width:680px){
-    .topbar-in{padding:10px 14px;gap:8px}
+  /* Mobile */
+  @media (max-width:720px){
+    .topbar-in{padding:10px 14px;gap:8px;flex-wrap:wrap}
     .logo{font-size:15.5px}
-    .logo-mark{width:28px;height:28px;font-size:14px}
+    .logo svg{width:30px;height:30px}
+    .burger{display:inline-flex}
+    .nav{display:none;width:100%;order:5;flex-direction:column;gap:2px;margin:6px 0 4px}
+    .nav.open{display:flex}
+    .nav a{padding:10px 12px;border-radius:10px;background:var(--surface2)}
     .btn{padding:7px 12px;font-size:13px}
     .btn.hide-mobile{display:none}
-    .hero{padding:42px 16px 36px}
+    .hero{padding:44px 16px 38px}
     .hero p{font-size:15.5px}
     .hero .btn{display:flex;justify-content:center;max-width:320px;margin:8px auto}
     .stat{font-size:12.5px;padding:5px 11px}
     .wrap{padding:20px 14px 6px}
-    .crumbs{padding:14px 14px 0}
+    .crumbs{padding:16px 14px 0}
     .toolbar{position:static;padding-top:4px}
     .grid{grid-template-columns:1fr}
     .cat{scroll-margin-top:16px;margin-top:26px}
     .cat h2{font-size:20px}
-    .cta{padding:28px 18px}
+    .cta{padding:30px 18px}
     .cta h2{font-size:22px}
-    .foot-in{grid-template-columns:1fr;padding:32px 16px 20px;gap:24px}
+    .foot-in{grid-template-columns:1fr;padding:34px 16px 20px;gap:24px}
     .foot-bottom-in{flex-direction:column;gap:4px;padding:14px 16px}
   }
 </style>
 </head>
 <body>
+<a class="skip" href="#tools">Skip to content</a>
 <header class="topbar"><div class="topbar-in">
-  <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">🧰</span> Awesome Online Tools</a>
-  <nav class="nav" aria-label="Main">
-    <a href="{{ '/' | relative_url }}">Home</a>
+  <a class="logo" href="{{ '/' | relative_url }}" aria-label="Awesome Online Tools — home">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#lg)"/><rect x="22" y="22" width="24" height="24" rx="7" fill="#ffffff"/><rect x="54" y="22" width="24" height="24" rx="7" fill="#ffffff" opacity="0.55"/><rect x="22" y="54" width="24" height="24" rx="7" fill="#ffffff" opacity="0.55"/><rect x="54" y="54" width="24" height="24" rx="12" fill="#ffffff"/></svg>
+    <span>Awesome <span class="word-accent">Online Tools</span></span>
+  </a>
+  <nav class="nav" id="mainNav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
     <a href="{{ '/' | relative_url }}#tools">Browse Tools</a>
-    <a href="{{ '/about/' | relative_url }}">About</a>
-    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
   </nav>
   <span class="spacer"></span>
   <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch dark or light theme">🌙</button>
-  <a class="btn hide-mobile" href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ GitHub</a>
-  <a class="btn primary" href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">➕ Submit Tool</a>
+  <a class="btn hide-mobile hide-tablet" href="https://github.com/utilzyhubtools/awesome-online-tools">⭐ GitHub</a>
+  <a class="btn primary hide-mobile" href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">➕ Submit Tool</a>
+  <button class="icon-btn burger" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">☰</button>
 </div></header>
 
 {% unless page.hide_hero %}
@@ -232,16 +290,22 @@
 
 {% if page.url != "/" %}
 <nav class="crumbs" aria-label="Breadcrumb">
-  <a href="{{ '/' | relative_url }}">Home</a><span class="sep">›</span><span class="here">{{ page.title }}</span>
+  <a href="{{ '/' | relative_url }}">Home</a><span class="sep" aria-hidden="true">›</span><span class="here" aria-current="page">{{ page.title }}</span>
 </nav>
 {% endif %}
 
-<main class="wrap{% if page.hide_hero %} page{% endif %}" id="tools">{{ content }}</main>
+<main class="wrap{% if page.hide_hero %} page{% endif %}" id="tools">
+{% if page.hide_hero %}<h1>{{ page.title }}</h1>{% endif %}
+{{ content }}
+</main>
 
 <footer>
   <div class="foot-in">
     <div class="foot-brand">
-      <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">🧰</span> Awesome Online Tools</a>
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="Awesome Online Tools — home">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#lg2)"/><rect x="22" y="22" width="24" height="24" rx="7" fill="#ffffff"/><rect x="54" y="22" width="24" height="24" rx="7" fill="#ffffff" opacity="0.55"/><rect x="22" y="54" width="24" height="24" rx="7" fill="#ffffff" opacity="0.55"/><rect x="54" y="54" width="24" height="24" rx="12" fill="#ffffff"/></svg>
+        <span>Awesome <span class="word-accent">Online Tools</span></span>
+      </a>
       <p>A free community directory of online tools. Every tool here was submitted by its maker and reviewed live before listing.</p>
     </div>
     <div class="foot-col">
@@ -285,6 +349,16 @@
       document.documentElement.setAttribute('data-theme', next);
       try { localStorage.setItem('aot-theme', next); } catch (e) {}
       paintToggle();
+    });
+  }
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function () {
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      navToggle.textContent = open ? '✕' : '☰';
     });
   }
   var input = document.getElementById('toolSearch');
