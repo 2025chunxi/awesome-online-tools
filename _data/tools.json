@@ -112,6 +112,14 @@
     "url": "https://calconetto.com"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free compound interest calculator with monthly contributions, compounding frequency choices, a yearly growth table and CSV export.",
+    "featured": false,
+    "name": "CalcMyCompound",
+    "pricing": "Free",
+    "url": "https://www.calcmycompound.com/en/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
