@@ -33,6 +33,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Kitnuv EXIF Remover](https://kitnuv.com/en/remove-exif.html) — Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them. _Free_
 - [Picgrow](https://picgrow.com/) — AI photo enhancer that unblurs photos, removes backgrounds for transparent PNGs, changes backgrounds, and upscales images 2x to 4x online. _Freemium_
 - [PhotoZap Tools](https://photozaptools.com/) — Six free browser image tools: background remover, compressor, passport photo maker, QR generator and image to PDF. No signup or uploads. _Free_
+- [EcommercePix](https://ecommercepix.com/) — Resize, compress and convert ecommerce product photos in the browser, with platform presets for Shopify, Amazon, Etsy and other stores. _Freemium_
+- [TinyGIF](https://tinygif.app/) — Free browser-based GIF compressor, resizer and emote tool for Discord, Twitch, Kick and Steam, processing files locally without uploading. _Free_
+- [Strange Tool AI Background Remover](https://strangetool.com/bg/) — Free AI background remover running entirely in your browser, processing photos on-device with no sign-up, watermark or upload required. _Free_
 
 ### Finance Tools
 
@@ -54,6 +57,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [FeeCalc](https://feecalculator.github.io/fee-calculator/) — Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers. _Free_
 - [MasFaz Wealth Calculators](https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/) — Free calculators for prop-firm position sizing, Coast FIRE, salary negotiation and local business marketing ROI, with formulas and worked examples shown. _Freemium_
 - [Munja Customer Lifetime Value Calculator](https://getmunja.com/tools/customer-lifetime-value-calculator) — Free customer lifetime value calculator for online stores and service businesses, with the formula explained, a worked example and an FAQ. _Free_
+- [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Build an AI agent approval matrix for finance processes and spending limits, with a ready-to-paste assistant prompt, free in browser. _Free_
+- [Calc for Cars](https://www.calcforcars.com) — Free car owner calculators for MPG, fuel cost, tire size, insurance, depreciation and fuel consumption, with practical ownership-cost guides. _Free_
 
 ### Developer Tools
 
@@ -66,6 +71,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) — Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required. _Free_
 - [FreeWebApp](https://freewebapp.pages.dev/) — Free online tools and apps hub that runs in your browser, with no sign-up, install or subscription. _Free_
 - [GamepadTesterPro](https://www.gamepadtesterpro.com) — Free browser-based gamepad tester for buttons, sticks, triggers and vibration using the Gamepad API, no install or signup. _Free_
+- [AutoCat Dev Tools](https://autocatsol.com/dev/) — Thirty-two browser-only tools including JSON, regex, Base64, JWT, UUID, hash, PDF merge and unit conversion utilities, no signup required. _Free_
+- [Schema Markup Generator](https://tools.thecitedbrand.com/schema-markup-generator/) — Free JSON-LD schema generator for 17 schema types with live preview and validation checks, running in browser without signup. _Free_
 
 ### Calculator Tools
 
@@ -104,6 +111,15 @@ A community directory of free online tools submitted by their makers — calcula
 - [EverydayToolz](https://everydaytoolz.com) — 130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up. _Free_
 - [GLPKit](https://glpkit.com/) — Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser. _Free_
 - [PanotiTools](https://www.panotitools.com/) — 63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required. _Free_
+- [CalcDigi](https://www.calcdigi.com/) — CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up. _Free_
+- [SQCalculator](https://sqcalculator.com/) — Free square footage calculator for rooms, floors and walls, with flooring, carpet, tile, paint and concrete material estimates and waste allowance. _Free_
+- [CalcKit](https://calckitpro.com/) — CalcKit offers free browser-based calculators and tools for math, finance, health, dates and unit conversions, with guides explaining each result. _Free_
+- [Age Calculator Bangladesh](https://agecalculator.yec.org.bd) — Free exact-age calculator in English and Bengali that also lists Bangladesh age limits for BCS, NID, voting and driving licences. _Free_
+- [Fence Calculator Online](https://fencecalculatoronline.com/) — Free fence calculator for posts, panels, pickets, concrete and total material cost for any fence length and height. _Free_
+- [Topsoil Calculator Online](https://topsoilcalculatoronline.com/) — Calculate topsoil volume, cubic yards, bags and cost needed for gardens, lawns and raised beds accurately. _Free_
+- [ProSolarCalculator](https://prosolarcalculator.com/) — Free solar calculator — system size, panels, battery, inverter and cost, with 31 tools for home and off-grid solar. _Freemium_
+- [Slope Calculator](https://slopecalculator.app/) — Free slope calculator with 34 tools — slope, grade, angle and line equation from two points, with a graph and step-by-step working. _Free_
+- [SqFeet Calculator Pro](https://sqfeetcalculatorpro.com/) — Free square footage calculator for rooms and odd shapes — measure area, add rooms, and estimate flooring, tile, paint and concrete materials in the browser. _Free_
 
 ### AI Tools
 
@@ -119,6 +135,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Roman Urdu to Urdu Converter](https://techbysirkashif.com/roman-urdu-to-urdu-converter/) — Free Roman Urdu to Urdu converter — type in Roman Urdu and get Urdu script instantly, with copy button. _Free_
 - [SaathBio](https://saathbio.com/) — Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up. _Free_
 - [Cursed Text Lab](https://cursedtextlab.com/) — Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up. _Free_
+- [Best IG Captions Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) — Generate copy-ready Instagram captions by mood, tone and length, with emoji and hashtag options for creators, brands and everyday posts. _Free_
 
 ### Education Tools
 
@@ -132,6 +149,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Board Percentage Calculator](https://techbysirkashif.com/percentage-calculator/) — Free board percentage calculator for Pakistani students — Matric and FSc marks, old and new IBCC grading, marks to percentage chart. _Free_
 - [Test Paper Maker](https://techbysirkashif.com/test-maker/) — Free test paper maker for teachers — paste questions, get a formatted paper with MCQ bubble sheet, Urdu and English. _Free_
 - [Syllabus Maker](https://techbysirkashif.com/syllabus-maker/) — Free school syllabus maker — build class-wise syllabuses with subjects and units, download as PDF or Word. _Free_
+- [CalcLabb CGPA Calculator](https://calclabb.com/education/cgpa-calculator) — Combine semester GPAs and credit hours into a credit-weighted cumulative CGPA, then plan grades needed to reach a target. _Free_
+- [Calculate My Grades](https://calculatemygrades.com/) — Free grade and GPA calculators for weighted grades, final grade targets and letter grades, with no sign-up required. _Free_
 
 ### PDF Tools
 
@@ -157,6 +176,10 @@ A community directory of free online tools submitted by their makers — calcula
 ### Travel Tools
 
 - [Costa Rica Drive Time Calculator](https://roamsavvytravel.com/costa-rica-drive-time-calculator/) — Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports. _Free_
+- [Costa Rica Itinerary Planner](https://roamsavvytravel.com/costa-rica-itinerary-planner/) — Build a day-by-day Costa Rica itinerary by trip length, destinations, interests and pace, with places to stay and things to do. _Free_
+- [Costa Rica Trip Cost Calculator](https://roamsavvytravel.com/costa-rica-trip-cost-calculator/) — Estimate Costa Rica trip costs for hotels, food, transport and activities by travel style, trip length, per person and per day. _Free_
+- [Best Time to Visit Costa Rica Finder](https://roamsavvytravel.com/best-time-to-visit-costa-rica-finder/) — Pick a month and interests like beach, wildlife, surfing or volcanoes to compare Costa Rica regions by weather, crowds and prices. _Free_
+- [Costa Rica Packing List Generator](https://roamsavvytravel.com/costa-rica-packing-list/) — Generate a custom Costa Rica packing checklist based on destinations, season and planned activities for beaches, rainforests, mountains and adventure trips. _Free_
 
 ### Design Tools
 
