@@ -113,6 +113,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Vimzify](https://vimzify.com) — 296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up. _Free_
 - [ToolsVato](https://toolsvato.com) — Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits. _Free_
 - [Klikora](https://klikora.pages.dev) — 66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up. _Free_
+
+### Travel Tools
+
+- [Costa Rica Drive Time Calculator](https://roamsavvytravel.com/costa-rica-drive-time-calculator/) — Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
