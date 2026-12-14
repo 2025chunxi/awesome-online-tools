@@ -80,6 +80,14 @@
     "url": "https://techbysirkashif.com/image-compressor/"
   },
   {
+    "category": "Image Tools",
+    "description": "Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them.",
+    "featured": false,
+    "name": "Kitnuv EXIF Remover",
+    "pricing": "Free",
+    "url": "https://kitnuv.com/en/remove-exif.html"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -192,6 +200,22 @@
     "url": "https://techbysirkashif.com/pta-tax-calculator/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs.",
+    "featured": false,
+    "name": "SoldFetch eBay Fee & Profit Calculator",
+    "pricing": "Free",
+    "url": "https://soldfetch.com/tools/ebay-fee-profit-calculator"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers.",
+    "featured": false,
+    "name": "FeeCalc",
+    "pricing": "Free",
+    "url": "https://feecalculator.github.io/fee-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -296,6 +320,14 @@
     "url": "https://techbysirkashif.com/roman-urdu-to-urdu-converter/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up.",
+    "featured": false,
+    "name": "SaathBio",
+    "pricing": "Free",
+    "url": "https://saathbio.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -342,6 +374,14 @@
     "name": "500Toolbox JSON Formatter",
     "pricing": "Free",
     "url": "https://www.500toolbox.com/tools/developer/json-formatter"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free online tools and apps hub that runs in your browser, with no sign-up, install or subscription.",
+    "featured": false,
+    "name": "FreeWebApp",
+    "pricing": "Free",
+    "url": "https://freewebapp.pages.dev/"
   },
   {
     "name": "Filenoodle",
@@ -600,6 +640,30 @@
     "url": "https://techbysirkashif.com/qr-code-generator/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Collection of 1,055 free browser tools including calculators, converters, text tools, generators, SEO helpers and image tools, with no signup required.",
+    "featured": false,
+    "name": "MuseTool",
+    "pricing": "Free",
+    "url": "https://musetool.online/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $1.25/month.",
+    "featured": false,
+    "name": "FileToLink",
+    "pricing": "Freemium",
+    "url": "https://filetolink.app/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup.",
+    "featured": false,
+    "name": "YToolkit",
+    "pricing": "Free",
+    "url": "https://ytoolkit.app/"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
     "featured": false,
@@ -686,6 +750,46 @@
     "name": "Zakat Calculator",
     "pricing": "Free",
     "url": "https://techbysirkashif.com/zakat-calculator/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Collection of free online calculators, converters, generators and text tools that run in the browser with no sign-up.",
+    "featured": false,
+    "name": "ToolNest Zone",
+    "pricing": "Free",
+    "url": "https://toolnestzone.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free adult BMI calculator that shows your BMI, WHO category, where it sits on the scale and a healthy weight range. No sign-up.",
+    "featured": false,
+    "name": "BMI Calc Now",
+    "pricing": "Free",
+    "url": "https://www.bmicalcnow.com/en/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free online TI-84 style graphing calculator for plotting functions, zeros, intersections, tables, statistics, regressions and matrices without signup.",
+    "featured": false,
+    "name": "TI-84 Calculator Online",
+    "pricing": "Free",
+    "url": "https://ti84calculator.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax.",
+    "featured": false,
+    "name": "DutyCheck",
+    "pricing": "Free",
+    "url": "https://thinklab898-bit.github.io/10-duty-calculator/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram.",
+    "featured": false,
+    "name": "RoofPitchLab — Roof Pitch Calculator",
+    "pricing": "Free",
+    "url": "https://roofpitchcalculator.app/"
   },
   {
     "category": "Travel Tools",
