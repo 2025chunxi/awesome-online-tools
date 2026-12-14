@@ -88,6 +88,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [NetFeeCalc](https://netfeecalc.com/) — Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash. _Free_
 - [WattCostCalculator](https://wattcostcalculator.com/) — Free appliance electricity cost calculator that applies US state rates to watts and daily runtime, showing daily, monthly and yearly kWh costs. _Free_
 - [The Yield Grid](https://theyieldgrid.com/) — Free gardening, farming and applied-science calculators with worked examples, no signup needed. _Free_
+- [CalcDigi](https://www.calcdigi.com/) — CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up. _Free_
 - [Time to Decimal](https://timetodecimals.com/) — Convert hours and minutes to decimal hours for payroll and invoices, reverse decimal values, or total a whole list in your browser. _Free_
 - [Tulyro](https://tulyro.online) — Free India-focused calculators for GST, EMI, SIP, PPF, attendance and age, plus PDF and media utilities that run locally in your browser. _Free_
 - [Calcly](https://calclytools.com) — 62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed. _Free_
