@@ -32,6 +32,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Image Compressor](https://techbysirkashif.com/image-compressor/) — Free image compressor that runs in the browser — shrink JPG, PNG and WebP photos without uploading them anywhere. _Free_
 - [Kitnuv EXIF Remover](https://kitnuv.com/en/remove-exif.html) — Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them. _Free_
 - [Picgrow](https://picgrow.com/) — AI photo enhancer that unblurs photos, removes backgrounds for transparent PNGs, changes backgrounds, and upscales images 2x to 4x online. _Freemium_
+- [PhotoZap Tools](https://photozaptools.com/) — Six free browser image tools: background remover, compressor, passport photo maker, QR generator and image to PDF. No signup or uploads. _Free_
 
 ### Finance Tools
 
@@ -52,6 +53,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs. _Free_
 - [FeeCalc](https://feecalculator.github.io/fee-calculator/) — Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers. _Free_
 - [MasFaz Wealth Calculators](https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/) — Free calculators for prop-firm position sizing, Coast FIRE, salary negotiation and local business marketing ROI, with formulas and worked examples shown. _Freemium_
+- [Munja Customer Lifetime Value Calculator](https://getmunja.com/tools/customer-lifetime-value-calculator) — Free customer lifetime value calculator for online stores and service businesses, with the formula explained, a worked example and an FAQ. _Free_
 
 ### Developer Tools
 
@@ -100,6 +102,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [DutyCheck](https://thinklab898-bit.github.io/10-duty-calculator/) — Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax. _Free_
 - [RoofPitchLab — Roof Pitch Calculator](https://roofpitchcalculator.app/) — Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram. _Free_
 - [EverydayToolz](https://everydaytoolz.com) — 130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up. _Free_
+- [GLPKit](https://glpkit.com/) — Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser. _Free_
 
 ### AI Tools
 
