@@ -456,6 +456,14 @@
     "url": "https://shrinkany.com"
   },
   {
+    "category": "PDF Tools",
+    "description": "Open ZUGFeRD and Factur-X PDFs in your browser, view embedded invoice XML alongside the PDF, and download the XML.",
+    "featured": false,
+    "name": "Docfaro ZUGFeRD Viewer",
+    "pricing": "Freemium",
+    "url": "https://docfaro.com/zugferd-viewer/"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
