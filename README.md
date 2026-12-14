@@ -29,6 +29,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Image Merger](https://imagemerger.org) — Merge up to 20 images vertically, horizontally or in a grid and export PNG, JPG or WebP, entirely in your browser. _Free_
 - [ImgFlowTools](https://www.imgflowtools.com/) — 51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads. _Free_
 - [InkPopAI](https://inkpopai.com/ai-coloring-page-generator) — Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark. _Freemium_
+- [Image Compressor](https://techbysirkashif.com/image-compressor/) — Free image compressor that runs in the browser — shrink JPG, PNG and WebP photos without uploading them anywhere. _Free_
 
 ### Finance Tools
 
@@ -45,6 +46,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Free Freelancer Tools](https://faasss.github.io/faasss/tools/) — Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up. _Free_
 - [USA Freelance Calculator](https://usafreelancecalculator.com/) — Five connected calculators for US freelancers: hourly rate, platform fees, 1099 taxes, income goal and budget, using 2026 IRS figures. _Free_
 - [TVöD Rechner](https://tvod.calclytools.com) — German TVöD public-service salary calculator: gross to net by pay group, level and part-time hours, with the 2026 pay table. _Free_
+- [PTA Tax Calculator](https://techbysirkashif.com/pta-tax-calculator/) — Free PTA mobile tax calculator for Pakistan — duty, sales tax, levy and income tax on imported phones by USD price. _Free_
 
 ### Developer Tools
 
@@ -81,6 +83,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Cubic Yard Calculator](https://cubicyardcalculatortool.com/) — Calculate cubic yards for soil, mulch, gravel and concrete from length, width and depth, with bags, waste allowance and cost. _Free_
 - [Fence Calculator](https://fencecalculatortool.com/) — Estimate wood fence panels, posts, gate posts and gate kits from your fence runs and gates, with an optional materials cost subtotal. _Free_
 - [ProjectBuildCalc](https://projectbuildcalc.com/) — Line-by-line flooring cost estimator with materials, labor, tear-out and waste, free with no signup or phone number. _Free_
+- [WordToolNest](https://wordtoolnest.top) — 303 free online tools that run entirely in your browser — word games, calculators, converters and generators, with no sign-up. _Free_
+- [CalcRuler](https://calcruler.com/) — Free concrete calculator for slabs, footings and columns. Shows cubic yards, bag counts and an estimate, not a formal quote. _Free_
+- [Electricity Bill Calculator Pakistan](https://techbysirkashif.com/electricity-bill-calculator/) — Free electricity bill calculator for Pakistan — residential tariff, FCA, GST and surcharges, estimated monthly bill in rupees. _Free_
+- [Zakat Calculator](https://techbysirkashif.com/zakat-calculator/) — Free Zakat calculator for Pakistan — 2.5% on cash, gold and silver above nisab, with current gold and silver rates. _Free_
 
 ### AI Tools
 
@@ -92,6 +98,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 - [Online Notepad Tools](https://www.onlinenotepad.tools/en) — Free online notepad with autosave, word count, find and replace, and dark mode, plus cursive, fancy font and upside-down text generators. _Free_
 - [How To Type Any Symbol](https://howtotypeanysymbol.com/) — Copy 3,800+ symbols and 3,953+ emojis with one click, or find Windows alt codes and Mac shortcuts for any character. _Free_
+- [CV Maker](https://techbysirkashif.com/cv-maker/) — Free CV maker with six styles and optional photo — download your CV as PDF or Word, no signup. _Free_
+- [Roman Urdu to Urdu Converter](https://techbysirkashif.com/roman-urdu-to-urdu-converter/) — Free Roman Urdu to Urdu converter — type in Roman Urdu and get Urdu script instantly, with copy button. _Free_
 
 ### Education Tools
 
@@ -102,6 +110,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [BerekenMijnCijfer](https://berekenmijncijfer.nl/) — Dutch grade calculator: convert points to a 1-10 grade for school tests or central exams using the official CvTE N-term formula. _Free_
 - [Calculadora de Notas](https://calculadoradenotas.net/) — Spanish grade calculator: weighted averages, simple averages and the grade you need on your final exam, for 12 Spanish-speaking countries. _Free_
 - [Notenrechner](https://notenrechner.app/) — Convert exam points to grades for Switzerland and Germany, with rounding options and points needed for your target grade. _Free_
+- [Board Percentage Calculator](https://techbysirkashif.com/percentage-calculator/) — Free board percentage calculator for Pakistani students — Matric and FSc marks, old and new IBCC grading, marks to percentage chart. _Free_
+- [Test Paper Maker](https://techbysirkashif.com/test-maker/) — Free test paper maker for teachers — paste questions, get a formatted paper with MCQ bubble sheet, Urdu and English. _Free_
+- [Syllabus Maker](https://techbysirkashif.com/syllabus-maker/) — Free school syllabus maker — build class-wise syllabuses with subjects and units, download as PDF or Word. _Free_
 
 ### PDF Tools
 
@@ -118,6 +129,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Vimzify](https://vimzify.com) — 296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up. _Free_
 - [ToolsVato](https://toolsvato.com) — Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits. _Free_
 - [Klikora](https://klikora.pages.dev) — 66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up. _Free_
+- [QR Code Generator](https://techbysirkashif.com/qr-code-generator/) — Free QR code generator — turn links, text or WiFi details into a downloadable QR code in the browser. _Free_
 
 ### Travel Tools
 
