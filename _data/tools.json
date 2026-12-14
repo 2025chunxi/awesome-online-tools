@@ -550,5 +550,13 @@
     "name": "CalcWorks",
     "pricing": "Free",
     "url": "https://getcalcworks.com"
+  },
+  {
+    "category": "Travel Tools",
+    "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
+    "featured": false,
+    "name": "Costa Rica Drive Time Calculator",
+    "pricing": "Free",
+    "url": "https://roamsavvytravel.com/costa-rica-drive-time-calculator/"
   }
 ]
