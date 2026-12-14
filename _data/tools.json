@@ -583,6 +583,14 @@
     "pricing": "Free",
     "url": "https://theyieldgrid.com/"
   },
+    {
+      "category": "Calculator Tools",
+      "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
+      "featured": false,
+      "name": "CalcDigi",
+      "pricing": "Free",
+      "url": "https://www.calcdigi.com/"
+  },
   {
     "category": "Calculator Tools",
     "description": "Convert hours and minutes to decimal hours for payroll and invoices, reverse decimal values, or total a whole list in your browser.",
