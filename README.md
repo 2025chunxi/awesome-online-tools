@@ -30,6 +30,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [ImgFlowTools](https://www.imgflowtools.com/) — 51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads. _Free_
 - [InkPopAI](https://inkpopai.com/ai-coloring-page-generator) — Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark. _Freemium_
 - [Image Compressor](https://techbysirkashif.com/image-compressor/) — Free image compressor that runs in the browser — shrink JPG, PNG and WebP photos without uploading them anywhere. _Free_
+- [Kitnuv EXIF Remover](https://kitnuv.com/en/remove-exif.html) — Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them. _Free_
 
 ### Finance Tools
 
@@ -47,6 +48,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [USA Freelance Calculator](https://usafreelancecalculator.com/) — Five connected calculators for US freelancers: hourly rate, platform fees, 1099 taxes, income goal and budget, using 2026 IRS figures. _Free_
 - [TVöD Rechner](https://tvod.calclytools.com) — German TVöD public-service salary calculator: gross to net by pay group, level and part-time hours, with the 2026 pay table. _Free_
 - [PTA Tax Calculator](https://techbysirkashif.com/pta-tax-calculator/) — Free PTA mobile tax calculator for Pakistan — duty, sales tax, levy and income tax on imported phones by USD price. _Free_
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs. _Free_
+- [FeeCalc](https://feecalculator.github.io/fee-calculator/) — Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers. _Free_
 
 ### Developer Tools
 
@@ -57,6 +60,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [DetectCodeAI](https://detectcodeai.com/) — Check whether code was likely written by AI or a human, with a published blind-test accuracy and methodology page. _Freemium_
 - [SEO Tools by SEOService.pk](https://www.seoservice.pk/seo-tools.html) — 12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up. _Free_
 - [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) — Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required. _Free_
+- [FreeWebApp](https://freewebapp.pages.dev/) — Free online tools and apps hub that runs in your browser, with no sign-up, install or subscription. _Free_
 
 ### Calculator Tools
 
@@ -87,6 +91,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [CalcRuler](https://calcruler.com/) — Free concrete calculator for slabs, footings and columns. Shows cubic yards, bag counts and an estimate, not a formal quote. _Free_
 - [Electricity Bill Calculator Pakistan](https://techbysirkashif.com/electricity-bill-calculator/) — Free electricity bill calculator for Pakistan — residential tariff, FCA, GST and surcharges, estimated monthly bill in rupees. _Free_
 - [Zakat Calculator](https://techbysirkashif.com/zakat-calculator/) — Free Zakat calculator for Pakistan — 2.5% on cash, gold and silver above nisab, with current gold and silver rates. _Free_
+- [ToolNest Zone](https://toolnestzone.com/) — Collection of free online calculators, converters, generators and text tools that run in the browser with no sign-up. _Free_
+- [BMI Calc Now](https://www.bmicalcnow.com/en/) — Free adult BMI calculator that shows your BMI, WHO category, where it sits on the scale and a healthy weight range. No sign-up. _Free_
+- [TI-84 Calculator Online](https://ti84calculator.app/) — Free online TI-84 style graphing calculator for plotting functions, zeros, intersections, tables, statistics, regressions and matrices without signup. _Free_
+- [DutyCheck](https://thinklab898-bit.github.io/10-duty-calculator/) — Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax. _Free_
+- [RoofPitchLab — Roof Pitch Calculator](https://roofpitchcalculator.app/) — Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram. _Free_
 
 ### AI Tools
 
@@ -100,6 +109,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [How To Type Any Symbol](https://howtotypeanysymbol.com/) — Copy 3,800+ symbols and 3,953+ emojis with one click, or find Windows alt codes and Mac shortcuts for any character. _Free_
 - [CV Maker](https://techbysirkashif.com/cv-maker/) — Free CV maker with six styles and optional photo — download your CV as PDF or Word, no signup. _Free_
 - [Roman Urdu to Urdu Converter](https://techbysirkashif.com/roman-urdu-to-urdu-converter/) — Free Roman Urdu to Urdu converter — type in Roman Urdu and get Urdu script instantly, with copy button. _Free_
+- [SaathBio](https://saathbio.com/) — Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up. _Free_
 
 ### Education Tools
 
@@ -130,6 +140,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [ToolsVato](https://toolsvato.com) — Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits. _Free_
 - [Klikora](https://klikora.pages.dev) — 66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up. _Free_
 - [QR Code Generator](https://techbysirkashif.com/qr-code-generator/) — Free QR code generator — turn links, text or WiFi details into a downloadable QR code in the browser. _Free_
+- [MuseTool](https://musetool.online/) — Collection of 1,055 free browser tools including calculators, converters, text tools, generators, SEO helpers and image tools, with no signup required. _Free_
+- [FileToLink](https://filetolink.app/) — Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $1.25/month. _Freemium_
+- [YToolkit](https://ytoolkit.app/) — Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup. _Free_
 
 ### Travel Tools
 
