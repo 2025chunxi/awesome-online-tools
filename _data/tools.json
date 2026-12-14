@@ -854,5 +854,13 @@
     "name": "TrueDraft CAD",
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required.",
+    "featured": false,
+    "name": "PanotiTools",
+    "pricing": "Free",
+    "url": "https://www.panotitools.com/"
   }
 ]
