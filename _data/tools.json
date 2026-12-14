@@ -304,6 +304,14 @@
     "url": "https://www.seoservice.pk/seo-tools.html"
   },
   {
+    "category": "Developer Tools",
+    "description": "Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required.",
+    "featured": false,
+    "name": "500Toolbox JSON Formatter",
+    "pricing": "Free",
+    "url": "https://www.500toolbox.com/tools/developer/json-formatter"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -552,11 +560,51 @@
     "url": "https://getcalcworks.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free sleep calculator that plans bedtimes and wake-up times around 90-minute sleep cycles, plus nap and sleep debt tools, no sign-up.",
+    "featured": false,
+    "name": "SleepCalcPro",
+    "pricing": "Free",
+    "url": "https://sleepcalcpro.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate cubic yards for soil, mulch, gravel and concrete from length, width and depth, with bags, waste allowance and cost.",
+    "featured": false,
+    "name": "Cubic Yard Calculator",
+    "pricing": "Free",
+    "url": "https://cubicyardcalculatortool.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Estimate wood fence panels, posts, gate posts and gate kits from your fence runs and gates, with an optional materials cost subtotal.",
+    "featured": false,
+    "name": "Fence Calculator",
+    "pricing": "Free",
+    "url": "https://fencecalculatortool.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Line-by-line flooring cost estimator with materials, labor, tear-out and waste, free with no signup or phone number.",
+    "featured": false,
+    "name": "ProjectBuildCalc",
+    "pricing": "Free",
+    "url": "https://projectbuildcalc.com/"
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
     "name": "Costa Rica Drive Time Calculator",
     "pricing": "Free",
     "url": "https://roamsavvytravel.com/costa-rica-drive-time-calculator/"
+  },
+  {
+    "category": "Design Tools",
+    "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
+    "featured": false,
+    "name": "TrueDraft CAD",
+    "pricing": "Freemium",
+    "url": "https://www.truedraftcad.com/"
   }
 ]
