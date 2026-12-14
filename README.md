@@ -40,6 +40,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Calconetto](https://calconetto.com) — Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules. _Free_
 - [CalcMyCompound](https://www.calcmycompound.com/en/) — Free compound interest calculator with monthly contributions, compounding frequency choices, a yearly growth table and CSV export. _Free_
 - [Eutaxflow](https://eutaxflow.com) — Free VAT calculator, EU invoice generator and tax tools for freelancers, using real 2026 rates for 30 countries, no sign-up. _Free_
+- [Paycheck Pulse](https://mypaycheckpulse.online) — Free US take-home pay calculator for all 50 states: federal and state tax, Social Security and Medicare, runs in your browser. _Free_
+- [Free Freelancer Tools](https://faasss.github.io/faasss/tools/) — Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up. _Free_
 
 ### Developer Tools
 
@@ -88,6 +90,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [QuizFromText](https://quizfromtext.com) — Paste notes to generate practice quizzes and flashcards with explanations; free plan includes three generations a day with no sign-up. _Freemium_
 - [RoleUSA](https://roleusa.com) — Free career test based on the Holland Code (RIASEC): answer 20 questions and get your interest code and matching careers, no account. _Free_
 - [BerekenMijnCijfer](https://berekenmijncijfer.nl/) — Dutch grade calculator: convert points to a 1-10 grade for school tests or central exams using the official CvTE N-term formula. _Free_
+- [Calculadora de Notas](https://calculadoradenotas.net/) — Spanish grade calculator: weighted averages, simple averages and the grade you need on your final exam, for 12 Spanish-speaking countries. _Free_
+- [Notenrechner](https://notenrechner.app/) — Convert exam points to grades for Switzerland and Germany, with rounding options and points needed for your target grade. _Free_
 
 ### PDF Tools
 
