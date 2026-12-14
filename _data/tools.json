@@ -56,6 +56,14 @@
     "url": "https://imagemerger.org"
   },
   {
+    "category": "Image Tools",
+    "description": "51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads.",
+    "featured": false,
+    "name": "ImgFlowTools",
+    "pricing": "Free",
+    "url": "https://www.imgflowtools.com/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -118,6 +126,14 @@
     "name": "CalcMyCompound",
     "pricing": "Free",
     "url": "https://www.calcmycompound.com/en/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free VAT calculator, EU invoice generator and tax tools for freelancers, using real 2026 rates for 30 countries, no sign-up.",
+    "featured": false,
+    "name": "Eutaxflow",
+    "pricing": "Free",
+    "url": "https://eutaxflow.com"
   },
   {
     "category": "Developer Tools",
@@ -200,6 +216,14 @@
     "url": "https://www.onlinenotepad.tools/en"
   },
   {
+    "category": "Writing Tools",
+    "description": "Copy 3,800+ symbols and 3,953+ emojis with one click, or find Windows alt codes and Mac shortcuts for any character.",
+    "featured": false,
+    "name": "How To Type Any Symbol",
+    "pricing": "Free",
+    "url": "https://howtotypeanysymbol.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -222,6 +246,22 @@
     "name": "HTML Viewer",
     "pricing": "Free",
     "url": "https://htmlviewer.tools/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Check whether code was likely written by AI or a human, with a published blind-test accuracy and methodology page.",
+    "featured": false,
+    "name": "DetectCodeAI",
+    "pricing": "Freemium",
+    "url": "https://detectcodeai.com/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up.",
+    "featured": false,
+    "name": "SEO Tools by SEOService.pk",
+    "pricing": "Free",
+    "url": "https://www.seoservice.pk/seo-tools.html"
   },
   {
     "name": "Filenoodle",
@@ -344,6 +384,22 @@
     "url": "https://quizfromtext.com"
   },
   {
+    "category": "Education Tools",
+    "description": "Free career test based on the Holland Code (RIASEC): answer 20 questions and get your interest code and matching careers, no account.",
+    "featured": false,
+    "name": "RoleUSA",
+    "pricing": "Free",
+    "url": "https://roleusa.com"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Dutch grade calculator: convert points to a 1-10 grade for school tests or central exams using the official CvTE N-term formula.",
+    "featured": false,
+    "name": "BerekenMijnCijfer",
+    "pricing": "Free",
+    "url": "https://berekenmijncijfer.nl/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -374,8 +430,23 @@
     "name": "Merry Tools Secret Santa Draw",
     "pricing": "Free",
     "url": "https://mahinm229.github.io/merry-christmas-tools/tools/secret-santa.html"
-  }
-,
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up.",
+    "featured": false,
+    "name": "Vimzify",
+    "pricing": "Free",
+    "url": "https://vimzify.com"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits.",
+    "featured": false,
+    "name": "ToolsVato",
+    "pricing": "Free",
+    "url": "https://toolsvato.com"
+  },
   {
     "category": "Calculator Tools",
     "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
