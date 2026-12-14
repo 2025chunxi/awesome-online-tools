@@ -64,6 +64,14 @@
     "url": "https://www.imgflowtools.com/"
   },
   {
+    "category": "Image Tools",
+    "description": "Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark.",
+    "featured": false,
+    "name": "InkPopAI",
+    "pricing": "Freemium",
+    "url": "https://inkpopai.com/ai-coloring-page-generator"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -150,6 +158,22 @@
     "name": "Free Freelancer Tools",
     "pricing": "Free",
     "url": "https://faasss.github.io/faasss/tools/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Five connected calculators for US freelancers: hourly rate, platform fees, 1099 taxes, income goal and budget, using 2026 IRS figures.",
+    "featured": false,
+    "name": "USA Freelance Calculator",
+    "pricing": "Free",
+    "url": "https://usafreelancecalculator.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "German TVöD public-service salary calculator: gross to net by pay group, level and part-time hours, with the 2026 pay table.",
+    "featured": false,
+    "name": "TVöD Rechner",
+    "pricing": "Free",
+    "url": "https://tvod.calclytools.com"
   },
   {
     "category": "Developer Tools",
@@ -496,11 +520,35 @@
     "url": "https://toolsvato.com"
   },
   {
+    "category": "Productivity Tools",
+    "description": "66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up.",
+    "featured": false,
+    "name": "Klikora",
+    "pricing": "Free",
+    "url": "https://klikora.pages.dev"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
     "featured": false,
     "name": "Destiny Matrix Calculator",
     "pricing": "Free",
     "url": "https://freedestinymatrixcalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27.",
+    "featured": false,
+    "name": "PakCalcHub",
+    "pricing": "Free",
+    "url": "https://pakcalchub.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "76 free construction calculators for concrete, lumber, paint, tile and fencing, each showing its formula and a worked example.",
+    "featured": false,
+    "name": "CalcWorks",
+    "pricing": "Free",
+    "url": "https://getcalcworks.com"
   }
 ]
