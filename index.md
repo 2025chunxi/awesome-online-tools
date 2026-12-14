@@ -44,13 +44,29 @@ description: "Browse 100+ free online tools submitted by their makers — calcul
 
 <div id="noResults" class="noresults">No tools match your search. Try another keyword — or <a href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">submit it</a> if it should be here.</div>
 
+<section class="cat" id="how-it-works">
+  <h2>How listing your tool works</h2>
+  <ol>
+    <li>Submit your tool free on GitHub — one pull request or one issue form.</li>
+    <li>We review it live: the tool must work instantly in the browser, with an honest description and pricing.</li>
+    <li>Once merged, your tool appears on this website with a dofollow link and in the GitHub README.</li>
+  </ol>
+  <table>
+    <thead><tr><th>Category</th><th>Tools listed</th></tr></thead>
+    <tbody>
+    {% for group in categories %}<tr><td><a href="#{{ group.name | slugify }}">{{ group.name }}</a></td><td>{{ group.items | size }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+</section>
+
 <section class="cat" id="faq">
   <h2>Frequently Asked Questions</h2>
-  <div class="grid">
-    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">Is it really free to list my tool?</h3></div><p>Yes. Submitting a tool costs nothing — no submission fee, no badge and no reciprocal link required. Listings are reviewed for quality and must be live, working tools.</p></div>
-    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">Do I get a dofollow backlink?</h3></div><p>Yes, on this website your listing uses a standard dofollow link. In the GitHub README the same listing appears for discovery, but GitHub itself sets README links to nofollow — that is GitHub's policy for every repository.</p></div>
-    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">How do I submit a tool?</h3></div><p>Open a pull request on GitHub adding one entry to the data file, or use the "Submit a tool" issue form. Once your submission is reviewed and merged, your tool appears on this website and in the README automatically.</p></div>
-  </div>
+  <h3>Is it really free to list my tool?</h3>
+  <p>Yes. Submitting a tool costs nothing — no submission fee, no badge and no reciprocal link required. Listings are reviewed for quality and must be live, working tools.</p>
+  <h3>Do I get a dofollow backlink?</h3>
+  <p>Yes, on this website your listing uses a standard dofollow link. In the GitHub README the same listing appears for discovery, but GitHub itself sets README links to nofollow — that is GitHub's policy for every repository.</p>
+  <h3>How do I submit a tool?</h3>
+  <p>Open a pull request on GitHub adding one entry to the data file, or use the "Submit a tool" issue form. Once your submission is reviewed and merged, your tool appears on this website and in the README automatically.</p>
 </section>
 <script type="application/ld+json">
 {
