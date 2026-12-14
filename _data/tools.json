@@ -104,6 +104,30 @@
     "url": "https://photozaptools.com/"
   },
   {
+    "category": "Image Tools",
+    "description": "Resize, compress and convert ecommerce product photos in the browser, with platform presets for Shopify, Amazon, Etsy and other stores.",
+    "featured": false,
+    "name": "EcommercePix",
+    "pricing": "Freemium",
+    "url": "https://ecommercepix.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Free browser-based GIF compressor, resizer and emote tool for Discord, Twitch, Kick and Steam, processing files locally without uploading.",
+    "featured": false,
+    "name": "TinyGIF",
+    "pricing": "Free",
+    "url": "https://tinygif.app/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Free AI background remover running entirely in your browser, processing photos on-device with no sign-up, watermark or upload required.",
+    "featured": false,
+    "name": "Strange Tool AI Background Remover",
+    "pricing": "Free",
+    "url": "https://strangetool.com/bg/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -248,6 +272,22 @@
     "url": "https://getmunja.com/tools/customer-lifetime-value-calculator"
   },
   {
+    "category": "Finance Tools",
+    "description": "Build an AI agent approval matrix for finance processes and spending limits, with a ready-to-paste assistant prompt, free in browser.",
+    "featured": false,
+    "name": "AI Agent Approval Policy Builder",
+    "pricing": "Free",
+    "url": "https://agentsfinance.io/free-tools/ai-agent-approval-policy/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free car owner calculators for MPG, fuel cost, tire size, insurance, depreciation and fuel consumption, with practical ownership-cost guides.",
+    "featured": false,
+    "name": "Calc for Cars",
+    "pricing": "Free",
+    "url": "https://www.calcforcars.com"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -368,6 +408,14 @@
     "url": "https://cursedtextlab.com/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Generate copy-ready Instagram captions by mood, tone and length, with emoji and hashtag options for creators, brands and everyday posts.",
+    "featured": false,
+    "name": "Best IG Captions Caption Generator",
+    "pricing": "Free",
+    "url": "https://bestigcaptions.com/instagram-caption-generator/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -430,6 +478,22 @@
     "name": "GamepadTesterPro",
     "pricing": "Free",
     "url": "https://www.gamepadtesterpro.com"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Thirty-two browser-only tools including JSON, regex, Base64, JWT, UUID, hash, PDF merge and unit conversion utilities, no signup required.",
+    "featured": false,
+    "name": "AutoCat Dev Tools",
+    "pricing": "Free",
+    "url": "https://autocatsol.com/dev/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free JSON-LD schema generator for 17 schema types with live preview and validation checks, running in browser without signup.",
+    "featured": false,
+    "name": "Schema Markup Generator",
+    "pricing": "Free",
+    "url": "https://tools.thecitedbrand.com/schema-markup-generator/"
   },
   {
     "name": "Filenoodle",
@@ -630,6 +694,22 @@
     "name": "Syllabus Maker",
     "pricing": "Free",
     "url": "https://techbysirkashif.com/syllabus-maker/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Combine semester GPAs and credit hours into a credit-weighted cumulative CGPA, then plan grades needed to reach a target.",
+    "featured": false,
+    "name": "CalcLabb CGPA Calculator",
+    "pricing": "Free",
+    "url": "https://calclabb.com/education/cgpa-calculator"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free grade and GPA calculators for weighted grades, final grade targets and letter grades, with no sign-up required.",
+    "featured": false,
+    "name": "Calculate My Grades",
+    "pricing": "Free",
+    "url": "https://calculatemygrades.com/"
   },
   {
     "category": "Productivity Tools",
@@ -872,6 +952,38 @@
     "url": "https://roamsavvytravel.com/costa-rica-drive-time-calculator/"
   },
   {
+    "category": "Travel Tools",
+    "description": "Build a day-by-day Costa Rica itinerary by trip length, destinations, interests and pace, with places to stay and things to do.",
+    "featured": false,
+    "name": "Costa Rica Itinerary Planner",
+    "pricing": "Free",
+    "url": "https://roamsavvytravel.com/costa-rica-itinerary-planner/"
+  },
+  {
+    "category": "Travel Tools",
+    "description": "Estimate Costa Rica trip costs for hotels, food, transport and activities by travel style, trip length, per person and per day.",
+    "featured": false,
+    "name": "Costa Rica Trip Cost Calculator",
+    "pricing": "Free",
+    "url": "https://roamsavvytravel.com/costa-rica-trip-cost-calculator/"
+  },
+  {
+    "category": "Travel Tools",
+    "description": "Pick a month and interests like beach, wildlife, surfing or volcanoes to compare Costa Rica regions by weather, crowds and prices.",
+    "featured": false,
+    "name": "Best Time to Visit Costa Rica Finder",
+    "pricing": "Free",
+    "url": "https://roamsavvytravel.com/best-time-to-visit-costa-rica-finder/"
+  },
+  {
+    "category": "Travel Tools",
+    "description": "Generate a custom Costa Rica packing checklist based on destinations, season and planned activities for beaches, rainforests, mountains and adventure trips.",
+    "featured": false,
+    "name": "Costa Rica Packing List Generator",
+    "pricing": "Free",
+    "url": "https://roamsavvytravel.com/costa-rica-packing-list/"
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
@@ -886,5 +998,77 @@
     "name": "PanotiTools",
     "pricing": "Free",
     "url": "https://www.panotitools.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
+    "featured": false,
+    "name": "CalcDigi",
+    "pricing": "Free",
+    "url": "https://www.calcdigi.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free square footage calculator for rooms, floors and walls, with flooring, carpet, tile, paint and concrete material estimates and waste allowance.",
+    "featured": false,
+    "name": "SQCalculator",
+    "pricing": "Free",
+    "url": "https://sqcalculator.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "CalcKit offers free browser-based calculators and tools for math, finance, health, dates and unit conversions, with guides explaining each result.",
+    "featured": false,
+    "name": "CalcKit",
+    "pricing": "Free",
+    "url": "https://calckitpro.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free exact-age calculator in English and Bengali that also lists Bangladesh age limits for BCS, NID, voting and driving licences.",
+    "featured": false,
+    "name": "Age Calculator Bangladesh",
+    "pricing": "Free",
+    "url": "https://agecalculator.yec.org.bd"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free fence calculator for posts, panels, pickets, concrete and total material cost for any fence length and height.",
+    "featured": false,
+    "name": "Fence Calculator Online",
+    "pricing": "Free",
+    "url": "https://fencecalculatoronline.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate topsoil volume, cubic yards, bags and cost needed for gardens, lawns and raised beds accurately.",
+    "featured": false,
+    "name": "Topsoil Calculator Online",
+    "pricing": "Free",
+    "url": "https://topsoilcalculatoronline.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free solar calculator — system size, panels, battery, inverter and cost, with 31 tools for home and off-grid solar.",
+    "featured": false,
+    "name": "ProSolarCalculator",
+    "pricing": "Freemium",
+    "url": "https://prosolarcalculator.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free slope calculator with 34 tools — slope, grade, angle and line equation from two points, with a graph and step-by-step working.",
+    "featured": false,
+    "name": "Slope Calculator",
+    "pricing": "Free",
+    "url": "https://slopecalculator.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free square footage calculator for rooms and odd shapes — measure area, add rooms, and estimate flooring, tile, paint and concrete materials in the browser.",
+    "featured": false,
+    "name": "SqFeet Calculator Pro",
+    "pricing": "Free",
+    "url": "https://sqfeetcalculatorpro.com/"
   }
 ]
