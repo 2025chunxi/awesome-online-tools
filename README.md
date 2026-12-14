@@ -158,6 +158,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
 - [PDF to 4x6](https://pdfto4x6.com/) — Resize A4 or Letter shipping label PDFs into 4x6 inch labels for thermal printers, including eBay labels, directly in the browser. _Free_
 - [ShrinkAny](https://shrinkany.com) — Free PDF compressor that shrinks files to an exact target size locally in your browser. No upload, account, or watermark. _Free_
+- [Docfaro ZUGFeRD Viewer](https://docfaro.com/zugferd-viewer/) — Open ZUGFeRD and Factur-X PDFs in your browser, view embedded invoice XML alongside the PDF, and download the XML. _Freemium_
 
 ### Productivity Tools
 
