@@ -96,6 +96,14 @@
     "url": "https://picgrow.com/"
   },
   {
+    "category": "Image Tools",
+    "description": "Six free browser image tools: background remover, compressor, passport photo maker, QR generator and image to PDF. No signup or uploads.",
+    "featured": false,
+    "name": "PhotoZap Tools",
+    "pricing": "Free",
+    "url": "https://photozaptools.com/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -230,6 +238,14 @@
     "name": "MasFaz Wealth Calculators",
     "pricing": "Freemium",
     "url": "https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free customer lifetime value calculator for online stores and service businesses, with the formula explained, a worked example and an FAQ.",
+    "featured": false,
+    "name": "Munja Customer Lifetime Value Calculator",
+    "pricing": "Free",
+    "url": "https://getmunja.com/tools/customer-lifetime-value-calculator"
   },
   {
     "category": "Developer Tools",
@@ -838,6 +854,14 @@
     "name": "EverydayToolz",
     "pricing": "Free",
     "url": "https://everydaytoolz.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser.",
+    "featured": false,
+    "name": "GLPKit",
+    "pricing": "Free",
+    "url": "https://glpkit.com/"
   },
   {
     "category": "Travel Tools",
