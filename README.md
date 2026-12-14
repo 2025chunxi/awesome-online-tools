@@ -27,6 +27,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Shape of My Face](https://shapeofmyface.com/) — Upload a photo to detect your face shape, such as oval, round, square or heart, and get hairstyle and glasses suggestions. _Free_
 - [ConvertPNG2JPG](https://convertpng2jpg.com/) — Convert PNG, JPG, WebP, HEIC and PDF files directly in your browser with no uploads, no sign-up and size-target options. _Free_
 - [Image Merger](https://imagemerger.org) — Merge up to 20 images vertically, horizontally or in a grid and export PNG, JPG or WebP, entirely in your browser. _Free_
+- [ImgFlowTools](https://www.imgflowtools.com/) — 51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads. _Free_
 
 ### Finance Tools
 
@@ -38,6 +39,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [CalcDial](https://calcdial.com/) — Free fee and profit calculators for Etsy, Shopify, TikTok Shop and print on demand sellers. Runs instantly in your browser, no sign-up needed. _Free_
 - [Calconetto](https://calconetto.com) — Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules. _Free_
 - [CalcMyCompound](https://www.calcmycompound.com/en/) — Free compound interest calculator with monthly contributions, compounding frequency choices, a yearly growth table and CSV export. _Free_
+- [Eutaxflow](https://eutaxflow.com) — Free VAT calculator, EU invoice generator and tax tools for freelancers, using real 2026 rates for 30 countries, no sign-up. _Free_
 
 ### Developer Tools
 
@@ -45,6 +47,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Online Ctrl+H](https://ctrlh.pages.dev/) — Find and replace text in bulk with plain text or regex, match case, whole word and per-line mode, privately in your browser. _Free_
 - [Buidl Now!](https://buidlnow.com/) — Collection of free browser developer tools for formatting JSON, YAML, SQL and XML, decoding JWTs, hashing, cron parsing and UUID generation. _Free_
 - [HTML Viewer](https://htmlviewer.tools/) — Paste HTML or open an .html file to preview the rendered page side by side with syntax-highlighted source code, all in the browser. _Free_
+- [DetectCodeAI](https://detectcodeai.com/) — Check whether code was likely written by AI or a human, with a published blind-test accuracy and methodology page. _Freemium_
+- [SEO Tools by SEOService.pk](https://www.seoservice.pk/seo-tools.html) — 12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up. _Free_
 
 ### Calculator Tools
 
@@ -74,12 +78,15 @@ A community directory of free online tools submitted by their makers — calcula
 - [Text Tool Shed](https://texttoolshed.com/) — Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account. _Free_
 - [Fight Your Denial Appeal Letter Builder](https://fightyourdenial.com/letter-builder) — Build a personalized insurance claim denial appeal letter in minutes, with your details, denial reason and a ready-to-send format. _Free_
 - [Online Notepad Tools](https://www.onlinenotepad.tools/en) — Free online notepad with autosave, word count, find and replace, and dark mode, plus cursive, fancy font and upside-down text generators. _Free_
+- [How To Type Any Symbol](https://howtotypeanysymbol.com/) — Copy 3,800+ symbols and 3,953+ emojis with one click, or find Windows alt codes and Mac shortcuts for any character. _Free_
 
 ### Education Tools
 
 - [CosmoRandom](https://cosmorandom.space/) — Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required. _Free_
 - [Simplify Radicals Calculator](https://simplifyradicalscalculator.com/) — Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees. _Free_
 - [QuizFromText](https://quizfromtext.com) — Paste notes to generate practice quizzes and flashcards with explanations; free plan includes three generations a day with no sign-up. _Freemium_
+- [RoleUSA](https://roleusa.com) — Free career test based on the Holland Code (RIASEC): answer 20 questions and get your interest code and matching careers, no account. _Free_
+- [BerekenMijnCijfer](https://berekenmijncijfer.nl/) — Dutch grade calculator: convert points to a 1-10 grade for school tests or central exams using the official CvTE N-term formula. _Free_
 
 ### PDF Tools
 
@@ -92,6 +99,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Reaction Time Hub](https://reactiontimehub.com) — Free browser tests for reaction time, click speed and mouse performance, with personal bests saved on your device and no sign-up. _Free_
 - [FileMate Tools](https://filemate.tools) — Free PDF, image and developer tools that run entirely in your browser: merge, compress, convert, format JSON and more without uploads. _Freemium_
 - [Merry Tools Secret Santa Draw](https://mahinm229.github.io/merry-christmas-tools/tools/secret-santa.html) — Secret Santa name picker: add participants, draw once and share one group link so each person sees only who they buy for. _Free_
+- [Vimzify](https://vimzify.com) — 296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up. _Free_
+- [ToolsVato](https://toolsvato.com) — Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
