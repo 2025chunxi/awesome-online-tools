@@ -58,6 +58,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [EGTool](https://egtool.net/) — Free online calculators for paycheck, mortgage, loan, tax, math and PDF tools, with 2026 figures and instant results, no signup required. _Free_
 - [Navy Body Fat Calculator](https://navybodyfatcalculator.com/) — Free Navy body composition and military fitness calculators with measurement guides and current official standards. _Free_
 - [Utiluna](https://utiluna.com/) — Collection of 120 client-side browser calculators, unit converters, and text utilities that run locally on your device with no account required. _Free_
+- [ToolsQSSQ](https://toolsqssq.com) — Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up. _Free_
 - [Board Feet Calculator Pro](https://boardfeetcalculatorpro.com/) — Free board feet calculator for lumber and woodworking, with multi-row tally, waste margin and instant pricing. _Free_
 - [Drywall Calculator Pro](https://drywallcalculatorpro.com/) — Free drywall sheet and cost calculator: enter room sizes, deduct doors and windows, choose sheet sizes and print the estimate. _Free_
 - [NetFeeCalc](https://netfeecalc.com/) — Free fee and net payout calculators showing what sellers keep after marketplace and processor fees on eBay, Etsy, Amazon, Walmart, Stripe, Square and DoorDash. _Free_
