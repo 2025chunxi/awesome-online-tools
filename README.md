@@ -28,6 +28,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [ConvertPNG2JPG](https://convertpng2jpg.com/) — Convert PNG, JPG, WebP, HEIC and PDF files directly in your browser with no uploads, no sign-up and size-target options. _Free_
 - [Image Merger](https://imagemerger.org) — Merge up to 20 images vertically, horizontally or in a grid and export PNG, JPG or WebP, entirely in your browser. _Free_
 - [ImgFlowTools](https://www.imgflowtools.com/) — 51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads. _Free_
+- [InkPopAI](https://inkpopai.com/ai-coloring-page-generator) — Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark. _Freemium_
 
 ### Finance Tools
 
@@ -42,6 +43,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Eutaxflow](https://eutaxflow.com) — Free VAT calculator, EU invoice generator and tax tools for freelancers, using real 2026 rates for 30 countries, no sign-up. _Free_
 - [Paycheck Pulse](https://mypaycheckpulse.online) — Free US take-home pay calculator for all 50 states: federal and state tax, Social Security and Medicare, runs in your browser. _Free_
 - [Free Freelancer Tools](https://faasss.github.io/faasss/tools/) — Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up. _Free_
+- [USA Freelance Calculator](https://usafreelancecalculator.com/) — Five connected calculators for US freelancers: hourly rate, platform fees, 1099 taxes, income goal and budget, using 2026 IRS figures. _Free_
+- [TVöD Rechner](https://tvod.calclytools.com) — German TVöD public-service salary calculator: gross to net by pay group, level and part-time hours, with the 2026 pay table. _Free_
 
 ### Developer Tools
 
@@ -71,6 +74,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Calcly](https://calclytools.com) — 62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed. _Free_
 - [PercentEase](https://percentease.com/en/) — Free percentage calculator for percentages, percent change, discounts and tips, showing the formula with your numbers. No sign-up. _Free_
 - [Destiny Matrix Calculator](https://freedestinymatrixcalculator.com) — Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device. _Free_
+- [PakCalcHub](https://pakcalchub.com) — 32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27. _Free_
+- [CalcWorks](https://getcalcworks.com) — 76 free construction calculators for concrete, lumber, paint, tile and fencing, each showing its formula and a worked example. _Free_
 
 ### AI Tools
 
@@ -107,6 +112,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Merry Tools Secret Santa Draw](https://mahinm229.github.io/merry-christmas-tools/tools/secret-santa.html) — Secret Santa name picker: add participants, draw once and share one group link so each person sees only who they buy for. _Free_
 - [Vimzify](https://vimzify.com) — 296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up. _Free_
 - [ToolsVato](https://toolsvato.com) — Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits. _Free_
+- [Klikora](https://klikora.pages.dev) — 66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
