@@ -368,6 +368,14 @@
     "url": "https://percentease.com/en/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free browser toolbox for PDF and image tasks, writing, unit conversion, JSON formatting and developer utilities.",
+    "featured": false,
+    "name": "GoodDo Tools",
+    "pricing": "Free",
+    "url": "https://tools.gooddo.net/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
     "featured": false,
