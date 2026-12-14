@@ -136,6 +136,22 @@
     "url": "https://eutaxflow.com"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free US take-home pay calculator for all 50 states: federal and state tax, Social Security and Medicare, runs in your browser.",
+    "featured": false,
+    "name": "Paycheck Pulse",
+    "pricing": "Free",
+    "url": "https://mypaycheckpulse.online"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up.",
+    "featured": false,
+    "name": "Free Freelancer Tools",
+    "pricing": "Free",
+    "url": "https://faasss.github.io/faasss/tools/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -293,7 +309,15 @@
     "featured": false,
     "name": "Utiluna",
     "pricing": "Free",
-    "url": "https://utiluna.com/" }, { "category": "Calculator Tools", "description": "Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up.", "featured": false, "name": "ToolsQSSQ", "pricing": "Free", "url": "https://toolsqssq.com"
+    "url": "https://utiluna.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up.",
+    "featured": false,
+    "name": "ToolsQSSQ",
+    "pricing": "Free",
+    "url": "https://toolsqssq.com"
   },
   {
     "name": "Board Feet Calculator Pro",
@@ -406,6 +430,22 @@
     "name": "BerekenMijnCijfer",
     "pricing": "Free",
     "url": "https://berekenmijncijfer.nl/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Spanish grade calculator: weighted averages, simple averages and the grade you need on your final exam, for 12 Spanish-speaking countries.",
+    "featured": false,
+    "name": "Calculadora de Notas",
+    "pricing": "Free",
+    "url": "https://calculadoradenotas.net/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Convert exam points to grades for Switzerland and Germany, with rounding options and points needed for your target grade.",
+    "featured": false,
+    "name": "Notenrechner",
+    "pricing": "Free",
+    "url": "https://notenrechner.app/"
   },
   {
     "category": "Productivity Tools",
