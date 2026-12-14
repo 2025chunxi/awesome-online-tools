@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Awesome Online Tools — Community Directory of Free Online Tools"
-description: "A community directory of free online tools submitted by their makers: calculators, image and PDF tools, developer utilities and finance tools. Free to browse, free to submit your tool and get a dofollow link."
+title: "Awesome Online Tools — Free Community Tools Directory"
+description: "Browse 100+ free online tools submitted by their makers — calculators, image, PDF, developer and finance tools. Free to use, free to submit your tool."
 ---
 
 <div class="toolbar">
@@ -11,6 +11,9 @@ description: "A community directory of free online tools submitted by their make
   {% for group in categories %}<a class="chip" href="#{{ group.name | slugify }}">{{ group.name }}</a> {% endfor %}
   </div>
 </div>
+
+<h2>What is Awesome Online Tools?</h2>
+<p style="color:var(--muted);max-width:760px"><strong>Awesome Online Tools is a free community directory of online tools submitted by their makers.</strong> Every listing is reviewed live before it appears, works right in your browser, and is free or freemium with no signup needed to browse. In short: find a calculator, image, PDF, developer or finance tool below, click through, and use it instantly. Learn more <a href="/about/">about the directory</a>, read the <a href="/terms/">listing terms</a>, or <a href="/contact/">contact us</a>.</p>
 
 <p style="color:var(--muted);max-width:760px">Welcome to <strong>Awesome Online Tools</strong> — a community directory of free online tools submitted by their makers. Every tool below was submitted by its creator, reviewed live before listing, and works right in your browser — free or freemium, no signup needed to browse. Built a tool yourself? <a href="https://github.com/utilzyhubtools/awesome-online-tools">Submit it free</a> and get listed here with a dofollow link.</p>
 
@@ -44,9 +47,9 @@ description: "A community directory of free online tools submitted by their make
 <section class="cat" id="faq">
   <h2>Frequently Asked Questions</h2>
   <div class="grid">
-    <div class="tool"><div class="tool-head"><span class="tool-name">Is it really free to list my tool?</span></div><p>Yes. Submitting a tool costs nothing — no submission fee, no badge and no reciprocal link required. Listings are reviewed for quality and must be live, working tools.</p></div>
-    <div class="tool"><div class="tool-head"><span class="tool-name">Do I get a dofollow backlink?</span></div><p>Yes, on this website your listing uses a standard dofollow link. In the GitHub README the same listing appears for discovery, but GitHub itself sets README links to nofollow — that is GitHub's policy for every repository.</p></div>
-    <div class="tool"><div class="tool-head"><span class="tool-name">How do I submit a tool?</span></div><p>Open a pull request on GitHub adding one entry to the data file, or use the "Submit a tool" issue form. Once your submission is reviewed and merged, your tool appears on this website and in the README automatically.</p></div>
+    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">Is it really free to list my tool?</h3></div><p>Yes. Submitting a tool costs nothing — no submission fee, no badge and no reciprocal link required. Listings are reviewed for quality and must be live, working tools.</p></div>
+    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">Do I get a dofollow backlink?</h3></div><p>Yes, on this website your listing uses a standard dofollow link. In the GitHub README the same listing appears for discovery, but GitHub itself sets README links to nofollow — that is GitHub's policy for every repository.</p></div>
+    <div class="tool"><div class="tool-head"><h3 class="tool-name" style="margin:0">How do I submit a tool?</h3></div><p>Open a pull request on GitHub adding one entry to the data file, or use the "Submit a tool" issue form. Once your submission is reviewed and merged, your tool appears on this website and in the README automatically.</p></div>
   </div>
 </section>
 <script type="application/ld+json">
