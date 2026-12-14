@@ -103,6 +103,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [RoofPitchLab — Roof Pitch Calculator](https://roofpitchcalculator.app/) — Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram. _Free_
 - [EverydayToolz](https://everydaytoolz.com) — 130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up. _Free_
 - [GLPKit](https://glpkit.com/) — Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser. _Free_
+- [PanotiTools](https://www.panotitools.com/) — 63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required. _Free_
 
 ### AI Tools
 
