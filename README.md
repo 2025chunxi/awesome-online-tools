@@ -54,6 +54,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [HTML Viewer](https://htmlviewer.tools/) — Paste HTML or open an .html file to preview the rendered page side by side with syntax-highlighted source code, all in the browser. _Free_
 - [DetectCodeAI](https://detectcodeai.com/) — Check whether code was likely written by AI or a human, with a published blind-test accuracy and methodology page. _Freemium_
 - [SEO Tools by SEOService.pk](https://www.seoservice.pk/seo-tools.html) — 12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up. _Free_
+- [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) — Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required. _Free_
 
 ### Calculator Tools
 
@@ -76,6 +77,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Destiny Matrix Calculator](https://freedestinymatrixcalculator.com) — Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device. _Free_
 - [PakCalcHub](https://pakcalchub.com) — 32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27. _Free_
 - [CalcWorks](https://getcalcworks.com) — 76 free construction calculators for concrete, lumber, paint, tile and fencing, each showing its formula and a worked example. _Free_
+- [SleepCalcPro](https://sleepcalcpro.com) — Free sleep calculator that plans bedtimes and wake-up times around 90-minute sleep cycles, plus nap and sleep debt tools, no sign-up. _Free_
+- [Cubic Yard Calculator](https://cubicyardcalculatortool.com/) — Calculate cubic yards for soil, mulch, gravel and concrete from length, width and depth, with bags, waste allowance and cost. _Free_
+- [Fence Calculator](https://fencecalculatortool.com/) — Estimate wood fence panels, posts, gate posts and gate kits from your fence runs and gates, with an optional materials cost subtotal. _Free_
+- [ProjectBuildCalc](https://projectbuildcalc.com/) — Line-by-line flooring cost estimator with materials, labor, tear-out and waste, free with no signup or phone number. _Free_
 
 ### AI Tools
 
@@ -117,6 +122,10 @@ A community directory of free online tools submitted by their makers — calcula
 ### Travel Tools
 
 - [Costa Rica Drive Time Calculator](https://roamsavvytravel.com/costa-rica-drive-time-calculator/) — Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports. _Free_
+
+### Design Tools
+
+- [TrueDraft CAD](https://www.truedraftcad.com/) — Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export. _Freemium_
 <!-- TOOLS-END -->
 
 ## Categories planned
