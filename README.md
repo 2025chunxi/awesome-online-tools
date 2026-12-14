@@ -31,6 +31,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [InkPopAI](https://inkpopai.com/ai-coloring-page-generator) — Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark. _Freemium_
 - [Image Compressor](https://techbysirkashif.com/image-compressor/) — Free image compressor that runs in the browser — shrink JPG, PNG and WebP photos without uploading them anywhere. _Free_
 - [Kitnuv EXIF Remover](https://kitnuv.com/en/remove-exif.html) — Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them. _Free_
+- [Picgrow](https://picgrow.com/) — AI photo enhancer that unblurs photos, removes backgrounds for transparent PNGs, changes backgrounds, and upscales images 2x to 4x online. _Freemium_
 
 ### Finance Tools
 
@@ -50,6 +51,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PTA Tax Calculator](https://techbysirkashif.com/pta-tax-calculator/) — Free PTA mobile tax calculator for Pakistan — duty, sales tax, levy and income tax on imported phones by USD price. _Free_
 - [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs. _Free_
 - [FeeCalc](https://feecalculator.github.io/fee-calculator/) — Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers. _Free_
+- [MasFaz Wealth Calculators](https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/) — Free calculators for prop-firm position sizing, Coast FIRE, salary negotiation and local business marketing ROI, with formulas and worked examples shown. _Freemium_
 
 ### Developer Tools
 
@@ -61,6 +63,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [SEO Tools by SEOService.pk](https://www.seoservice.pk/seo-tools.html) — 12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up. _Free_
 - [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) — Format, validate, repair and compare JSON in a tree view with error highlighting, sorting and minifying, free with no signup required. _Free_
 - [FreeWebApp](https://freewebapp.pages.dev/) — Free online tools and apps hub that runs in your browser, with no sign-up, install or subscription. _Free_
+- [GamepadTesterPro](https://www.gamepadtesterpro.com) — Free browser-based gamepad tester for buttons, sticks, triggers and vibration using the Gamepad API, no install or signup. _Free_
 
 ### Calculator Tools
 
@@ -96,6 +99,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [TI-84 Calculator Online](https://ti84calculator.app/) — Free online TI-84 style graphing calculator for plotting functions, zeros, intersections, tables, statistics, regressions and matrices without signup. _Free_
 - [DutyCheck](https://thinklab898-bit.github.io/10-duty-calculator/) — Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax. _Free_
 - [RoofPitchLab — Roof Pitch Calculator](https://roofpitchcalculator.app/) — Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram. _Free_
+- [EverydayToolz](https://everydaytoolz.com) — 130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up. _Free_
 
 ### AI Tools
 
@@ -110,6 +114,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [CV Maker](https://techbysirkashif.com/cv-maker/) — Free CV maker with six styles and optional photo — download your CV as PDF or Word, no signup. _Free_
 - [Roman Urdu to Urdu Converter](https://techbysirkashif.com/roman-urdu-to-urdu-converter/) — Free Roman Urdu to Urdu converter — type in Roman Urdu and get Urdu script instantly, with copy button. _Free_
 - [SaathBio](https://saathbio.com/) — Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up. _Free_
+- [Cursed Text Lab](https://cursedtextlab.com/) — Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up. _Free_
 
 ### Education Tools
 
@@ -128,6 +133,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 - [Filenoodle](https://filenoodle.com/) — Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads. _Free_
 - [PDF to 4x6](https://pdfto4x6.com/) — Resize A4 or Letter shipping label PDFs into 4x6 inch labels for thermal printers, including eBay labels, directly in the browser. _Free_
+- [ShrinkAny](https://shrinkany.com) — Free PDF compressor that shrinks files to an exact target size locally in your browser. No upload, account, or watermark. _Free_
 
 ### Productivity Tools
 
