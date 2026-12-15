@@ -1096,6 +1096,14 @@
     "url": "https://sqfeetcalculatorpro.com/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "41 free browser-private clinical calculators and screeners (WHO Asia-Pacific BMI, HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4) across 8 languages, with no login.",
+    "featured": false,
+    "name": "Health Vietnam Clinical Calculators",
+    "pricing": "Free",
+    "url": "https://healthvietnam.com/en/tools"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
