@@ -1102,5 +1102,13 @@
     "name": "SplitPhotos",
     "pricing": "Free",
     "url": "https://splitphotos.app"
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
+    "featured": false,
+    "name": "RankAutomate Free Local SEO Audit Tool",
+    "pricing": "Free",
+    "url": "https://rankautomateagency.com/free-local-seo-audit-tool/"
   }
 ]
