@@ -591,13 +591,13 @@
     "pricing": "Free",
     "url": "https://theyieldgrid.com/"
   },
-    {
-      "category": "Calculator Tools",
-      "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
-      "featured": false,
-      "name": "CalcDigi",
-      "pricing": "Free",
-      "url": "https://www.calcdigi.com/"
+  {
+    "category": "Calculator Tools",
+    "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
+    "featured": false,
+    "name": "CalcDigi",
+    "pricing": "Free",
+    "url": "https://www.calcdigi.com/"
   },
   {
     "category": "Calculator Tools",
@@ -1094,5 +1094,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
+    "featured": false,
+    "name": "SplitPhotos",
+    "pricing": "Free",
+    "url": "https://splitphotos.app"
   }
 ]
