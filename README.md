@@ -72,6 +72,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Overdue Invoice Calculator](https://trytoolz.com/overdue-invoice-calculator/) — Calculate days overdue, late fees and total due, then copy dated four-stage payment reminder emails. Free, unlimited, no signup. _Free_
 - [Marketplace Take-Home Calculator](https://trytoolz.com/marketplace-take-home-calculator/) — Compare Fiverr, Upwork, Etsy and Gumroad fees side by side, or reverse-price what to charge to keep your target amount. _Free_
 - [Debt Payoff Planner](https://trytoolz.com/debt-payoff-planner/) — Compare snowball, avalanche and hybrid debt payoff plans side by side to see debt-free date, total interest and first win. _Free_
+- [Scope Creep Calculator](https://trytoolz.com/scope-creep-calculator/) — Calculate the unpaid cost of extra client work and generate a polite change-order email for freelancers. _Free_
 
 ### Developer Tools
 
@@ -186,6 +187,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Shuruhat Nizami Library](https://shuruhatnizami.com/) — Free Urdu library of 3,380+ Dars-e-Nizami and Deeni books: read PDFs in the browser or download, with sharh, notes and past papers, no signup. _Free_
 - [Reaction Time Test](https://www.reactiontimetest.website/) — Free browser reaction time test. Wait for green, click fast, get your average in milliseconds across 5 tries with percentile ranking. No sign-up. _Free_
 - [Marking Workload Planner](https://trytoolz.com/marking-workload-planner/) — Plan marking across available evenings by scripts, minutes per script and deadlines, with a dated calendar and feasibility verdict. _Free_
+- [Weighted Grade Calculator Online](https://weightedgradecalculatoronline.com/) — Calculate weighted grades, final grade needed and GPA with categories, weights and drop lowest scores easily online. _Free_
+- [Free Period Study Planner](https://trytoolz.com/free-period-study-planner/) — Turn free periods between classes into a balanced weekly study plan based on subjects and exam dates. _Free_
+- [Group Project Splitter](https://trytoolz.com/group-project-splitter/) — Split group project tasks fairly by effort and availability, with a clear who-does-what summary for everyone. _Free_
 
 ### PDF Tools
 
@@ -233,6 +237,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [RankAutomate Free Local SEO Audit Tool](https://rankautomateagency.com/free-local-seo-audit-tool/) — Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes. _Free_
 - [Internal Link Opportunity Finder](https://trytoolz.com/internal-link-opportunity-finder/) — Find orphan pages and ranked internal link suggestions from your sitemap and Search Console data, entirely in your browser. _Free_
 - [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) — Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account. _Free_
+- [Keyword Cannibalization Detector](https://trytoolz.com/keyword-cannibalization-detector/) — Detect pages competing for the same keyword in Search Console data and see which page should win. _Free_
+- [Content Decay Refresh Prioritizer](https://trytoolz.com/content-decay-refresh-prioritizer/) — Rank declining pages by lost clicks and traffic value so you refresh the content that matters first. _Free_
 
 ### Social Media Tools
 
