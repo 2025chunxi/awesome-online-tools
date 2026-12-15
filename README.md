@@ -42,6 +42,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Image Downloader](https://techbysirkashif.com/image-downloader/) — Download images from a direct image URL in your browser by pasting the link, with preview, file details, format change and resize before saving. _Free_
 - [Watermark Remover](https://techbysirkashif.com/watermark-remover/) — Remove small watermarks and unwanted marks from your own images in your browser by painting over the area, with undo and free PNG download. _Free_
 - [PixTools](https://pixtools.store/) — 89 free browser image tools to compress, resize, convert and edit photos locally, including exact-size compression, with no signup or watermark. _Free_
+- [GIF Toolkit](https://giftoolkit.com) — Free online GIF, image, PDF and video tools including GIF maker, compressor, converter and downloader. Works in your browser. _Freemium_
 
 ### Finance Tools
 
@@ -143,6 +144,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [Solar Sizing Calculator](https://solvebility.com/solar-sizing-calculator/) — Free solar sizing calculator that estimates panel count, array size, battery and inverter needs from daily energy use, without sign-up. _Free_
 - [Battery Sizing Calculator](https://solvebility.com/battery-sizing-calculator/) — Free battery sizing calculator for backup systems using load, voltage, backup duration, depth of discharge and efficiency, without sign-up. _Free_
 - [Sleep Calculator](https://sleepcalculator.website/) — Free sleep calculator using 90-minute cycles plus 15 minutes to fall asleep. Plan bedtime or wake-up time, with evidence-informed sleep guides. No sign-up. _Free_
+- [CRS Point Checker](https://crspointchecker.com) — Free CRS calculator for Canada Express Entry — 2026 points grid, CLB converter and draw cut-offs, no sign-up. _Free_
+- [ATAR Score](https://atarscore.com) — Free ATAR calculator for Australia — VCE, HSC, QCE, WACE and SACE estimates with a study-score calculator, no sign-up. _Free_
+- [My Statistics Calculator](https://mystatisticscalculator.com) — Free statistics calculator — paste a dataset for mean, median, mode, variance, standard deviation and quartiles, no sign-up. _Free_
+- [Dentaku Online](https://dentakuonline.com) — Free Japanese online calculator — scientific, tax (10%/8%), age with era calendar, and BMI tools. _Free_
+- [Panda Express Nutrition Calculator](https://pandaexpressnutritioncalcu.com) — Free Panda Express nutrition calculator to build a meal and see total calories, protein, sodium and macros instantly. _Free_
 
 ### AI Tools
 
@@ -231,6 +237,7 @@ A community directory of free online tools submitted by their makers — calcula
 ### Social Media Tools
 
 - [PrivPeek](https://privpeek.com/) — View public Instagram profiles, posts and Reels without logging in, and download one public video as an MP4 file. _Free_
+- [Unfollowers Tracker](https://unfollowertrackers.com) — Free Instagram unfollowers tracker — upload your data export to see who unfollowed you, no login needed. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
