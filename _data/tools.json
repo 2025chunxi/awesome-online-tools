@@ -288,6 +288,33 @@
     "url": "https://www.calcforcars.com"
   },
   {
+    "number": 224,
+    "name": "FacturSeal",
+    "url": "https://facturseal.newideas.cc/",
+    "category": "Finance Tools",
+    "description": "Free 100% local browser viewer and compliance checker for European XRechnung, ZUGFeRD, and Factur-X e-invoices with zero uploads, plus optional PDF-to-Factur-X packs.",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "number": 231,
+    "name": "SheetPerch",
+    "url": "https://sheetperch.com",
+    "category": "Finance Tools",
+    "description": "Convert digital bank statement PDFs to Excel and CSV with balance reconciliation; free first-page preview, no sign-up, QuickBooks/Xero templates on paid plans.",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "number": 238,
+    "name": "Sell or Rent Out Your Gaming PC? Break-Even Calculator",
+    "url": "https://vexioagency.github.io/pc-hosting-costs/sell-or-rent/",
+    "category": "Finance Tools",
+    "description": "Compares selling a spare gaming PC now with renting it before resale and estimates the paid hours needed to match the sale.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -416,6 +443,15 @@
     "url": "https://bestigcaptions.com/instagram-caption-generator/"
   },
   {
+    "number": 227,
+    "name": "Letras Bonitas",
+    "url": "https://letrasbonitas.io/tipos-de-letras/",
+    "category": "Writing Tools",
+    "description": "Letras Bonitas groups Spanish fancy letter styles by family and lets you compare two styles side by side before copying.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -526,6 +562,33 @@
     "name": "Docfaro ZUGFeRD Viewer",
     "pricing": "Freemium",
     "url": "https://docfaro.com/zugferd-viewer/"
+  },
+  {
+    "number": 218,
+    "name": "Image to PDF Converter",
+    "url": "https://techbysirkashif.com/image-to-pdf-converter/",
+    "category": "PDF Tools",
+    "description": "Convert up to 20 JPG and PNG images into a single A4 PDF in your browser, one photo per page, free with no signup.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 219,
+    "name": "Word to PDF Converter",
+    "url": "https://techbysirkashif.com/word-pdf-converter/",
+    "category": "PDF Tools",
+    "description": "Convert Word (.docx) documents to PDF and PDF files back to Word in your browser — text and basic formatting only — free with no signup.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 211,
+    "name": "AnyDocDownloader",
+    "url": "https://anydocdownloader.com/",
+    "category": "PDF Tools",
+    "description": "Free online document downloader for Scribd, Issuu, SlideShare and Academia links, plus PDF conversion tools, with no signup required.",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Calculator Tools",
@@ -736,6 +799,24 @@
     "url": "https://jlptread.com/words/furigana"
   },
   {
+    "number": 213,
+    "name": "Shuruhat Nizami Library",
+    "url": "https://shuruhatnizami.com/",
+    "category": "Education Tools",
+    "description": "Free Urdu library of 3,380+ Dars-e-Nizami and Deeni books: read PDFs in the browser or download, with sharh, notes and past papers, no signup.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 234,
+    "name": "Reaction Time Test",
+    "url": "https://www.reactiontimetest.website/",
+    "category": "Education Tools",
+    "description": "Free browser reaction time test. Wait for green, click fast, get your average in milliseconds across 5 tries with percentile ranking. No sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -822,6 +903,15 @@
     "name": "YToolkit",
     "pricing": "Free",
     "url": "https://ytoolkit.app/"
+  },
+  {
+    "number": 239,
+    "name": "TryToolz",
+    "url": "https://trytoolz.com/",
+    "category": "Productivity Tools",
+    "description": "216 free browser tools for PDF, images, text, SEO, calculators and social media, with no signup, no uploads and unlimited use.",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Calculator Tools",
@@ -1104,6 +1194,87 @@
     "url": "https://healthvietnam.com/en/tools"
   },
   {
+    "number": 217,
+    "name": "Age Calculator",
+    "url": "https://techbysirkashif.com/age-calculator/",
+    "category": "Calculator Tools",
+    "description": "Calculate your exact age in years, months and days from a date of birth, with total days, birth weekday and next birthday countdown.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 222,
+    "name": "Dr.Building Drywall Calculator",
+    "url": "https://mtansari8765lab.github.io/trade-calc/calculators/drywall-calculator/",
+    "category": "Calculator Tools",
+    "description": "Work out how many 4x8, 4x10 or 4x12 drywall sheets a room needs, including waste allowance. Free, no sign-up, runs in your browser.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 194,
+    "name": "Concrete Slab Calculator Online",
+    "url": "https://concreteslabcalculatoronline.com/",
+    "category": "Calculator Tools",
+    "description": "Calculate concrete volume, cubic yards, bag counts and cured weight for slabs, patios and driveways from length, width and thickness.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 196,
+    "name": "GraphingPilot",
+    "url": "https://graphingpilot.com/",
+    "category": "Calculator Tools",
+    "description": "Free online graphing calculator — plot functions, inequalities, polar and parametric graphs in the browser, no download or sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 214,
+    "name": "Rowfolio Knitting & Crochet Row Counter & Yarn Calculator",
+    "url": "https://apps.newideas.cc/rowfolio/",
+    "category": "Calculator Tools",
+    "description": "Free browser knitting and crochet row counter with linked repeat cycles, swatch gauge yarn yardage estimator, and printable project card PDFs.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 226,
+    "name": "BuildingCalc",
+    "url": "https://buildingcalc.net",
+    "category": "Calculator Tools",
+    "description": "45 free construction calculators for concrete, beam, lumber, roofing and flooring estimates, with PDF and Excel export and no sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 229,
+    "name": "Solar Sizing Calculator",
+    "url": "https://solvebility.com/solar-sizing-calculator/",
+    "category": "Calculator Tools",
+    "description": "Free solar sizing calculator that estimates panel count, array size, battery and inverter needs from daily energy use, without sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 230,
+    "name": "Battery Sizing Calculator",
+    "url": "https://solvebility.com/battery-sizing-calculator/",
+    "category": "Calculator Tools",
+    "description": "Free battery sizing calculator for backup systems using load, voltage, backup duration, depth of discharge and efficiency, without sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 235,
+    "name": "Sleep Calculator",
+    "url": "https://sleepcalculator.website/",
+    "category": "Calculator Tools",
+    "description": "Free sleep calculator using 90-minute cycles plus 15 minutes to fall asleep. Plan bedtime or wake-up time, with evidence-informed sleep guides. No sign-up.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -1112,11 +1283,74 @@
     "url": "https://splitphotos.app"
   },
   {
+    "number": 215,
+    "name": "Background Remover",
+    "url": "https://techbysirkashif.com/background-remover/",
+    "category": "Image Tools",
+    "description": "Remove image backgrounds with AI in your browser and download the result as a transparent PNG, free with no signup.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 216,
+    "name": "Passport Size Photo Maker",
+    "url": "https://techbysirkashif.com/passport-size-photo-maker/",
+    "category": "Image Tools",
+    "description": "Create passport size photos in 35x45mm and 2x2 inch sizes with crop, zoom and 4x6 print sheets in your browser, free with no signup.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 220,
+    "name": "Image Downloader",
+    "url": "https://techbysirkashif.com/image-downloader/",
+    "category": "Image Tools",
+    "description": "Download images from a direct image URL in your browser by pasting the link, with preview, file details, format change and resize before saving.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 221,
+    "name": "Watermark Remover",
+    "url": "https://techbysirkashif.com/watermark-remover/",
+    "category": "Image Tools",
+    "description": "Remove small watermarks and unwanted marks from your own images in your browser by painting over the area, with undo and free PNG download.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 232,
+    "name": "PixTools",
+    "url": "https://pixtools.store/",
+    "category": "Image Tools",
+    "description": "89 free browser image tools to compress, resize, convert and edit photos locally, including exact-size compression, with no signup or watermark.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
     "name": "RankAutomate Free Local SEO Audit Tool",
     "pricing": "Free",
     "url": "https://rankautomateagency.com/free-local-seo-audit-tool/"
+  },
+  {
+    "number": 240,
+    "name": "Internal Link Opportunity Finder",
+    "url": "https://trytoolz.com/internal-link-opportunity-finder/",
+    "category": "SEO Tools",
+    "description": "Find orphan pages and ranked internal link suggestions from your sitemap and Search Console data, entirely in your browser.",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "number": 212,
+    "name": "Technovier SEO Meta Tag Checker",
+    "url": "https://technovier.com/tools/seo-meta-tag-checker",
+    "category": "SEO Tools",
+    "description": "Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account.",
+    "pricing": "Free",
+    "featured": false
   }
 ]
