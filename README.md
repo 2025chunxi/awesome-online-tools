@@ -150,6 +150,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [My Statistics Calculator](https://mystatisticscalculator.com) — Free statistics calculator — paste a dataset for mean, median, mode, variance, standard deviation and quartiles, no sign-up. _Free_
 - [Dentaku Online](https://dentakuonline.com) — Free Japanese online calculator — scientific, tax (10%/8%), age with era calendar, and BMI tools. _Free_
 - [Panda Express Nutrition Calculator](https://pandaexpressnutritioncalcu.com) — Free Panda Express nutrition calculator to build a meal and see total calories, protein, sodium and macros instantly. _Free_
+- [Free Calculators Hub](https://freecalculatorshub1.blogspot.com/2026/12/free-calculators-hub.html) — Forty free online calculators for mortgage, EMI, BMI, calorie, pregnancy, salary, loan and gas mileage with instant printable results, no sign-up. _Free_
 
 ### AI Tools
 
