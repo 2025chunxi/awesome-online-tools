@@ -36,6 +36,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [EcommercePix](https://ecommercepix.com/) — Resize, compress and convert ecommerce product photos in the browser, with platform presets for Shopify, Amazon, Etsy and other stores. _Freemium_
 - [TinyGIF](https://tinygif.app/) — Free browser-based GIF compressor, resizer and emote tool for Discord, Twitch, Kick and Steam, processing files locally without uploading. _Free_
 - [Strange Tool AI Background Remover](https://strangetool.com/bg/) — Free AI background remover running entirely in your browser, processing photos on-device with no sign-up, watermark or upload required. _Free_
+- [SplitPhotos](https://splitphotos.app) — Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark. _Free_
 
 ### Finance Tools
 
