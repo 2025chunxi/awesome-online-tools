@@ -152,6 +152,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Syllabus Maker](https://techbysirkashif.com/syllabus-maker/) — Free school syllabus maker — build class-wise syllabuses with subjects and units, download as PDF or Word. _Free_
 - [CalcLabb CGPA Calculator](https://calclabb.com/education/cgpa-calculator) — Combine semester GPAs and credit hours into a credit-weighted cumulative CGPA, then plan grades needed to reach a target. _Free_
 - [Calculate My Grades](https://calculatemygrades.com/) — Free grade and GPA calculators for weighted grades, final grade targets and letter grades, with no sign-up required. _Free_
+- [JLPT Read Furigana Converter](https://jlptread.com/words/furigana) — Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required. _Free_
 
 ### PDF Tools
 
