@@ -219,6 +219,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [RankAutomate Free Local SEO Audit Tool](https://rankautomateagency.com/free-local-seo-audit-tool/) — Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes. _Free_
 - [Internal Link Opportunity Finder](https://trytoolz.com/internal-link-opportunity-finder/) — Find orphan pages and ranked internal link suggestions from your sitemap and Search Console data, entirely in your browser. _Free_
 - [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) — Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account. _Free_
+
+### Social Media Tools
+
+- [PrivPeek](https://privpeek.com/) — View public Instagram profiles, posts and Reels without logging in, and download one public video as an MP4 file. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
