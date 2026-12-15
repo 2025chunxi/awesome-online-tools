@@ -37,6 +37,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [TinyGIF](https://tinygif.app/) — Free browser-based GIF compressor, resizer and emote tool for Discord, Twitch, Kick and Steam, processing files locally without uploading. _Free_
 - [Strange Tool AI Background Remover](https://strangetool.com/bg/) — Free AI background remover running entirely in your browser, processing photos on-device with no sign-up, watermark or upload required. _Free_
 - [SplitPhotos](https://splitphotos.app) — Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark. _Free_
+- [Background Remover](https://techbysirkashif.com/background-remover/) — Remove image backgrounds with AI in your browser and download the result as a transparent PNG, free with no signup. _Free_
+- [Passport Size Photo Maker](https://techbysirkashif.com/passport-size-photo-maker/) — Create passport size photos in 35x45mm and 2x2 inch sizes with crop, zoom and 4x6 print sheets in your browser, free with no signup. _Free_
+- [Image Downloader](https://techbysirkashif.com/image-downloader/) — Download images from a direct image URL in your browser by pasting the link, with preview, file details, format change and resize before saving. _Free_
+- [Watermark Remover](https://techbysirkashif.com/watermark-remover/) — Remove small watermarks and unwanted marks from your own images in your browser by painting over the area, with undo and free PNG download. _Free_
+- [PixTools](https://pixtools.store/) — 89 free browser image tools to compress, resize, convert and edit photos locally, including exact-size compression, with no signup or watermark. _Free_
 
 ### Finance Tools
 
@@ -60,6 +65,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Munja Customer Lifetime Value Calculator](https://getmunja.com/tools/customer-lifetime-value-calculator) — Free customer lifetime value calculator for online stores and service businesses, with the formula explained, a worked example and an FAQ. _Free_
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Build an AI agent approval matrix for finance processes and spending limits, with a ready-to-paste assistant prompt, free in browser. _Free_
 - [Calc for Cars](https://www.calcforcars.com) — Free car owner calculators for MPG, fuel cost, tire size, insurance, depreciation and fuel consumption, with practical ownership-cost guides. _Free_
+- [FacturSeal](https://facturseal.newideas.cc/) — Free 100% local browser viewer and compliance checker for European XRechnung, ZUGFeRD, and Factur-X e-invoices with zero uploads, plus optional PDF-to-Factur-X packs. _Freemium_
+- [SheetPerch](https://sheetperch.com) — Convert digital bank statement PDFs to Excel and CSV with balance reconciliation; free first-page preview, no sign-up, QuickBooks/Xero templates on paid plans. _Freemium_
+- [Sell or Rent Out Your Gaming PC? Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/sell-or-rent/) — Compares selling a spare gaming PC now with renting it before resale and estimates the paid hours needed to match the sale. _Free_
 
 ### Developer Tools
 
@@ -123,6 +131,15 @@ A community directory of free online tools submitted by their makers — calcula
 - [Slope Calculator](https://slopecalculator.app/) — Free slope calculator with 34 tools — slope, grade, angle and line equation from two points, with a graph and step-by-step working. _Free_
 - [SqFeet Calculator Pro](https://sqfeetcalculatorpro.com/) — Free square footage calculator for rooms and odd shapes — measure area, add rooms, and estimate flooring, tile, paint and concrete materials in the browser. _Free_
 - [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) — 41 free browser-private clinical calculators and screeners (WHO Asia-Pacific BMI, HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4) across 8 languages, with no login. _Free_
+- [Age Calculator](https://techbysirkashif.com/age-calculator/) — Calculate your exact age in years, months and days from a date of birth, with total days, birth weekday and next birthday countdown. _Free_
+- [Dr.Building Drywall Calculator](https://mtansari8765lab.github.io/trade-calc/calculators/drywall-calculator/) — Work out how many 4x8, 4x10 or 4x12 drywall sheets a room needs, including waste allowance. Free, no sign-up, runs in your browser. _Free_
+- [Concrete Slab Calculator Online](https://concreteslabcalculatoronline.com/) — Calculate concrete volume, cubic yards, bag counts and cured weight for slabs, patios and driveways from length, width and thickness. _Free_
+- [GraphingPilot](https://graphingpilot.com/) — Free online graphing calculator — plot functions, inequalities, polar and parametric graphs in the browser, no download or sign-up. _Free_
+- [Rowfolio Knitting & Crochet Row Counter & Yarn Calculator](https://apps.newideas.cc/rowfolio/) — Free browser knitting and crochet row counter with linked repeat cycles, swatch gauge yarn yardage estimator, and printable project card PDFs. _Free_
+- [BuildingCalc](https://buildingcalc.net) — 45 free construction calculators for concrete, beam, lumber, roofing and flooring estimates, with PDF and Excel export and no sign-up. _Free_
+- [Solar Sizing Calculator](https://solvebility.com/solar-sizing-calculator/) — Free solar sizing calculator that estimates panel count, array size, battery and inverter needs from daily energy use, without sign-up. _Free_
+- [Battery Sizing Calculator](https://solvebility.com/battery-sizing-calculator/) — Free battery sizing calculator for backup systems using load, voltage, backup duration, depth of discharge and efficiency, without sign-up. _Free_
+- [Sleep Calculator](https://sleepcalculator.website/) — Free sleep calculator using 90-minute cycles plus 15 minutes to fall asleep. Plan bedtime or wake-up time, with evidence-informed sleep guides. No sign-up. _Free_
 
 ### AI Tools
 
@@ -139,6 +156,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [SaathBio](https://saathbio.com/) — Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up. _Free_
 - [Cursed Text Lab](https://cursedtextlab.com/) — Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up. _Free_
 - [Best IG Captions Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) — Generate copy-ready Instagram captions by mood, tone and length, with emoji and hashtag options for creators, brands and everyday posts. _Free_
+- [Letras Bonitas](https://letrasbonitas.io/tipos-de-letras/) — Letras Bonitas groups Spanish fancy letter styles by family and lets you compare two styles side by side before copying. _Free_
 
 ### Education Tools
 
@@ -155,6 +173,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [CalcLabb CGPA Calculator](https://calclabb.com/education/cgpa-calculator) — Combine semester GPAs and credit hours into a credit-weighted cumulative CGPA, then plan grades needed to reach a target. _Free_
 - [Calculate My Grades](https://calculatemygrades.com/) — Free grade and GPA calculators for weighted grades, final grade targets and letter grades, with no sign-up required. _Free_
 - [JLPT Read Furigana Converter](https://jlptread.com/words/furigana) — Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required. _Free_
+- [Shuruhat Nizami Library](https://shuruhatnizami.com/) — Free Urdu library of 3,380+ Dars-e-Nizami and Deeni books: read PDFs in the browser or download, with sharh, notes and past papers, no signup. _Free_
+- [Reaction Time Test](https://www.reactiontimetest.website/) — Free browser reaction time test. Wait for green, click fast, get your average in milliseconds across 5 tries with percentile ranking. No sign-up. _Free_
 
 ### PDF Tools
 
@@ -162,6 +182,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [PDF to 4x6](https://pdfto4x6.com/) — Resize A4 or Letter shipping label PDFs into 4x6 inch labels for thermal printers, including eBay labels, directly in the browser. _Free_
 - [ShrinkAny](https://shrinkany.com) — Free PDF compressor that shrinks files to an exact target size locally in your browser. No upload, account, or watermark. _Free_
 - [Docfaro ZUGFeRD Viewer](https://docfaro.com/zugferd-viewer/) — Open ZUGFeRD and Factur-X PDFs in your browser, view embedded invoice XML alongside the PDF, and download the XML. _Freemium_
+- [Image to PDF Converter](https://techbysirkashif.com/image-to-pdf-converter/) — Convert up to 20 JPG and PNG images into a single A4 PDF in your browser, one photo per page, free with no signup. _Free_
+- [Word to PDF Converter](https://techbysirkashif.com/word-pdf-converter/) — Convert Word (.docx) documents to PDF and PDF files back to Word in your browser — text and basic formatting only — free with no signup. _Free_
+- [AnyDocDownloader](https://anydocdownloader.com/) — Free online document downloader for Scribd, Issuu, SlideShare and Academia links, plus PDF conversion tools, with no signup required. _Free_
 
 ### Productivity Tools
 
@@ -177,6 +200,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [MuseTool](https://musetool.online/) — Collection of 1,055 free browser tools including calculators, converters, text tools, generators, SEO helpers and image tools, with no signup required. _Free_
 - [FileToLink](https://filetolink.app/) — Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $1.25/month. _Freemium_
 - [YToolkit](https://ytoolkit.app/) — Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup. _Free_
+- [TryToolz](https://trytoolz.com/) — 216 free browser tools for PDF, images, text, SEO, calculators and social media, with no signup, no uploads and unlimited use. _Free_
 
 ### Travel Tools
 
@@ -193,6 +217,8 @@ A community directory of free online tools submitted by their makers — calcula
 ### SEO Tools
 
 - [RankAutomate Free Local SEO Audit Tool](https://rankautomateagency.com/free-local-seo-audit-tool/) — Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes. _Free_
+- [Internal Link Opportunity Finder](https://trytoolz.com/internal-link-opportunity-finder/) — Find orphan pages and ranked internal link suggestions from your sitemap and Search Console data, entirely in your browser. _Free_
+- [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) — Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
