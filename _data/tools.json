@@ -728,6 +728,14 @@
     "url": "https://calculatemygrades.com/"
   },
   {
+    "category": "Education Tools",
+    "description": "Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required.",
+    "featured": false,
+    "name": "JLPT Read Furigana Converter",
+    "pricing": "Free",
+    "url": "https://jlptread.com/words/furigana"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
