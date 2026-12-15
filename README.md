@@ -122,6 +122,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [ProSolarCalculator](https://prosolarcalculator.com/) — Free solar calculator — system size, panels, battery, inverter and cost, with 31 tools for home and off-grid solar. _Freemium_
 - [Slope Calculator](https://slopecalculator.app/) — Free slope calculator with 34 tools — slope, grade, angle and line equation from two points, with a graph and step-by-step working. _Free_
 - [SqFeet Calculator Pro](https://sqfeetcalculatorpro.com/) — Free square footage calculator for rooms and odd shapes — measure area, add rooms, and estimate flooring, tile, paint and concrete materials in the browser. _Free_
+- [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) — 41 free browser-private clinical calculators and screeners (WHO Asia-Pacific BMI, HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4) across 8 languages, with no login. _Free_
 
 ### AI Tools
 
