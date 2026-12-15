@@ -591,13 +591,13 @@
     "pricing": "Free",
     "url": "https://theyieldgrid.com/"
   },
-  {
-    "category": "Calculator Tools",
-    "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
-    "featured": false,
-    "name": "CalcDigi",
-    "pricing": "Free",
-    "url": "https://www.calcdigi.com/"
+    {
+      "category": "Calculator Tools",
+      "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
+      "featured": false,
+      "name": "CalcDigi",
+      "pricing": "Free",
+      "url": "https://www.calcdigi.com/"
   },
   {
     "category": "Calculator Tools",
@@ -728,12 +728,12 @@
     "url": "https://calculatemygrades.com/"
   },
   {
-    "name": "JLPT Read Furigana Converter",
-    "url": "https://jlptread.com/words/furigana",
-    "description": "Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required.",
     "category": "Education Tools",
+    "description": "Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required.",
+    "featured": false,
+    "name": "JLPT Read Furigana Converter",
     "pricing": "Free",
-    "featured": false
+    "url": "https://jlptread.com/words/furigana"
   },
   {
     "category": "Productivity Tools",
