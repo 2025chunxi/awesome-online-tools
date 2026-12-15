@@ -188,6 +188,10 @@ A community directory of free online tools submitted by their makers — calcula
 ### Design Tools
 
 - [TrueDraft CAD](https://www.truedraftcad.com/) — Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export. _Freemium_
+
+### SEO Tools
+
+- [RankAutomate Free Local SEO Audit Tool](https://rankautomateagency.com/free-local-seo-audit-tool/) — Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
