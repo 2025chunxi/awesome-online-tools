@@ -68,6 +68,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [FacturSeal](https://facturseal.newideas.cc/) — Free 100% local browser viewer and compliance checker for European XRechnung, ZUGFeRD, and Factur-X e-invoices with zero uploads, plus optional PDF-to-Factur-X packs. _Freemium_
 - [SheetPerch](https://sheetperch.com) — Convert digital bank statement PDFs to Excel and CSV with balance reconciliation; free first-page preview, no sign-up, QuickBooks/Xero templates on paid plans. _Freemium_
 - [Sell or Rent Out Your Gaming PC? Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/sell-or-rent/) — Compares selling a spare gaming PC now with renting it before resale and estimates the paid hours needed to match the sale. _Free_
+- [Overdue Invoice Calculator](https://trytoolz.com/overdue-invoice-calculator/) — Calculate days overdue, late fees and total due, then copy dated four-stage payment reminder emails. Free, unlimited, no signup. _Free_
+- [Marketplace Take-Home Calculator](https://trytoolz.com/marketplace-take-home-calculator/) — Compare Fiverr, Upwork, Etsy and Gumroad fees side by side, or reverse-price what to charge to keep your target amount. _Free_
+- [Debt Payoff Planner](https://trytoolz.com/debt-payoff-planner/) — Compare snowball, avalanche and hybrid debt payoff plans side by side to see debt-free date, total interest and first win. _Free_
 
 ### Developer Tools
 
@@ -157,6 +160,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Cursed Text Lab](https://cursedtextlab.com/) — Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up. _Free_
 - [Best IG Captions Caption Generator](https://bestigcaptions.com/instagram-caption-generator/) — Generate copy-ready Instagram captions by mood, tone and length, with emoji and hashtag options for creators, brands and everyday posts. _Free_
 - [Letras Bonitas](https://letrasbonitas.io/tipos-de-letras/) — Letras Bonitas groups Spanish fancy letter styles by family and lets you compare two styles side by side before copying. _Free_
+- [NinjaSolver Online](https://ninjasolver.online/) — Free Brazilian Portuguese word tools including unscrambler, Termo solver, hangman, Scrabble, anagrams, word search and crosswords, with 91,115 words and no signup. _Free_
 
 ### Education Tools
 
@@ -175,6 +179,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [JLPT Read Furigana Converter](https://jlptread.com/words/furigana) — Free browser tool that adds accurate furigana readings to any Japanese text with instant copy and no account required. _Free_
 - [Shuruhat Nizami Library](https://shuruhatnizami.com/) — Free Urdu library of 3,380+ Dars-e-Nizami and Deeni books: read PDFs in the browser or download, with sharh, notes and past papers, no signup. _Free_
 - [Reaction Time Test](https://www.reactiontimetest.website/) — Free browser reaction time test. Wait for green, click fast, get your average in milliseconds across 5 tries with percentile ranking. No sign-up. _Free_
+- [Marking Workload Planner](https://trytoolz.com/marking-workload-planner/) — Plan marking across available evenings by scripts, minutes per script and deadlines, with a dated calendar and feasibility verdict. _Free_
 
 ### PDF Tools
 
@@ -201,6 +206,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [FileToLink](https://filetolink.app/) — Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $1.25/month. _Freemium_
 - [YToolkit](https://ytoolkit.app/) — Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup. _Free_
 - [TryToolz](https://trytoolz.com/) — 216 free browser tools for PDF, images, text, SEO, calculators and social media, with no signup, no uploads and unlimited use. _Free_
+- [Resume Keyword Matcher](https://trytoolz.com/resume-keyword-matcher/) — Compare your resume with a job description for a match score, missing must-have keywords and formatting red flags, privately in-browser. _Free_
 
 ### Travel Tools
 
@@ -209,10 +215,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [Costa Rica Trip Cost Calculator](https://roamsavvytravel.com/costa-rica-trip-cost-calculator/) — Estimate Costa Rica trip costs for hotels, food, transport and activities by travel style, trip length, per person and per day. _Free_
 - [Best Time to Visit Costa Rica Finder](https://roamsavvytravel.com/best-time-to-visit-costa-rica-finder/) — Pick a month and interests like beach, wildlife, surfing or volcanoes to compare Costa Rica regions by weather, crowds and prices. _Free_
 - [Costa Rica Packing List Generator](https://roamsavvytravel.com/costa-rica-packing-list/) — Generate a custom Costa Rica packing checklist based on destinations, season and planned activities for beaches, rainforests, mountains and adventure trips. _Free_
+- [AnglerPlan](https://anglerplan.com/plan) — Free fishing planner building daily plans from solunar activity, tides and weather, with target species, fishing spots, rigs, bait and trip checklists. _Free_
 
 ### Design Tools
 
 - [TrueDraft CAD](https://www.truedraftcad.com/) — Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export. _Freemium_
+- [Short-Form Safe Zone Checker](https://trytoolz.com/short-form-safe-zone-checker/) — Upload a video frame and check whether TikTok, Instagram Reels or YouTube Shorts interface will cover your on-screen text. _Free_
 
 ### SEO Tools
 
