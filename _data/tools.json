@@ -339,6 +339,14 @@
     "url": "https://trytoolz.com/debt-payoff-planner/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Calculate the unpaid cost of extra client work and generate a polite change-order email for freelancers.",
+    "featured": false,
+    "name": "Scope Creep Calculator",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/scope-creep-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -855,6 +863,30 @@
     "name": "Marking Workload Planner",
     "pricing": "Free",
     "url": "https://trytoolz.com/marking-workload-planner/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Calculate weighted grades, final grade needed and GPA with categories, weights and drop lowest scores easily online.",
+    "featured": false,
+    "name": "Weighted Grade Calculator Online",
+    "pricing": "Free",
+    "url": "https://weightedgradecalculatoronline.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Turn free periods between classes into a balanced weekly study plan based on subjects and exam dates.",
+    "featured": false,
+    "name": "Free Period Study Planner",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/free-period-study-planner/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Split group project tasks fairly by effort and availability, with a clear who-does-what summary for everyone.",
+    "featured": false,
+    "name": "Group Project Splitter",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/group-project-splitter/"
   },
   {
     "category": "Productivity Tools",
@@ -1480,5 +1512,21 @@
     "description": "Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account.",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Detect pages competing for the same keyword in Search Console data and see which page should win.",
+    "featured": false,
+    "name": "Keyword Cannibalization Detector",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/keyword-cannibalization-detector/"
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Rank declining pages by lost clicks and traffic value so you refresh the content that matters first.",
+    "featured": false,
+    "name": "Content Decay Refresh Prioritizer",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/content-decay-refresh-prioritizer/"
   }
 ]
