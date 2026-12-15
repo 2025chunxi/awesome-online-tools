@@ -315,6 +315,30 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Calculate days overdue, late fees and total due, then copy dated four-stage payment reminder emails. Free, unlimited, no signup.",
+    "featured": false,
+    "name": "Overdue Invoice Calculator",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/overdue-invoice-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Compare Fiverr, Upwork, Etsy and Gumroad fees side by side, or reverse-price what to charge to keep your target amount.",
+    "featured": false,
+    "name": "Marketplace Take-Home Calculator",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/marketplace-take-home-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Compare snowball, avalanche and hybrid debt payoff plans side by side to see debt-free date, total interest and first win.",
+    "featured": false,
+    "name": "Debt Payoff Planner",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/debt-payoff-planner/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -450,6 +474,14 @@
     "description": "Letras Bonitas groups Spanish fancy letter styles by family and lets you compare two styles side by side before copying.",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Free Brazilian Portuguese word tools including unscrambler, Termo solver, hangman, Scrabble, anagrams, word search and crosswords, with 91,115 words and no signup.",
+    "featured": false,
+    "name": "NinjaSolver Online",
+    "pricing": "Free",
+    "url": "https://ninjasolver.online/"
   },
   {
     "category": "Education Tools",
@@ -817,6 +849,14 @@
     "featured": false
   },
   {
+    "category": "Education Tools",
+    "description": "Plan marking across available evenings by scripts, minutes per script and deadlines, with a dated calendar and feasibility verdict.",
+    "featured": false,
+    "name": "Marking Workload Planner",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/marking-workload-planner/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -912,6 +952,14 @@
     "description": "216 free browser tools for PDF, images, text, SEO, calculators and social media, with no signup, no uploads and unlimited use.",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Compare your resume with a job description for a match score, missing must-have keywords and formatting red flags, privately in-browser.",
+    "featured": false,
+    "name": "Resume Keyword Matcher",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/resume-keyword-matcher/"
   },
   {
     "category": "Calculator Tools",
@@ -1098,12 +1146,28 @@
     "url": "https://roamsavvytravel.com/costa-rica-packing-list/"
   },
   {
+    "category": "Travel Tools",
+    "description": "Free fishing planner building daily plans from solunar activity, tides and weather, with target species, fishing spots, rigs, bait and trip checklists.",
+    "featured": false,
+    "name": "AnglerPlan",
+    "pricing": "Free",
+    "url": "https://anglerplan.com/plan"
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
     "name": "TrueDraft CAD",
     "pricing": "Freemium",
     "url": "https://www.truedraftcad.com/"
+  },
+  {
+    "category": "Design Tools",
+    "description": "Upload a video frame and check whether TikTok, Instagram Reels or YouTube Shorts interface will cover your on-screen text.",
+    "featured": false,
+    "name": "Short-Form Safe Zone Checker",
+    "pricing": "Free",
+    "url": "https://trytoolz.com/short-form-safe-zone-checker/"
   },
   {
     "category": "Calculator Tools",
