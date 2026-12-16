@@ -1587,6 +1587,14 @@
     "url": "https://tinymomentsbaby.com/tools/wake-window-calculator.html"
   },
   {
+    "name": "PagalHo",
+    "url": "https://www.pagalho.co.uk/",
+    "description": "Free online calculators and everyday tools including age, percentage, word counter, unit converter, QR code and link tools, no sign-up required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
