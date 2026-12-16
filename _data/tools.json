@@ -1754,6 +1754,14 @@
     "url": "https://trytoolz.com/content-decay-refresh-prioritizer/"
   },
   {
+    "name": "MaxGrowth AI Crawler Checker",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "description": "Free browser tool checking robots.txt and llms.txt access rules for 22 AI crawlers including GPTBot, ClaudeBot, PerplexityBot, and OAI-SearchBot without signup.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
