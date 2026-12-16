@@ -271,6 +271,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Keyword Cannibalization Detector](https://trytoolz.com/keyword-cannibalization-detector/) — Detect pages competing for the same keyword in Search Console data and see which page should win. _Free_
 - [Content Decay Refresh Prioritizer](https://trytoolz.com/content-decay-refresh-prioritizer/) — Rank declining pages by lost clicks and traffic value so you refresh the content that matters first. _Free_
 - [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) — Free browser tool checking robots.txt and llms.txt access rules for 22 AI crawlers including GPTBot, ClaudeBot, PerplexityBot, and OAI-SearchBot without signup. _Free_
+- [llms.txt Generator](https://llms-txt-generator-three-gamma.vercel.app/) — Free llms.txt generator and checker: add your pages, generate a valid llms.txt file, validate its format, then copy or download it. _Free_
 
 ### Social Media Tools
 
