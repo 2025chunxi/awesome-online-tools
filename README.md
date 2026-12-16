@@ -282,6 +282,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Klakk Keyboard Sound Preview](https://tryklakk.com/en/keyboard-sounds/) — Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial. _Freemium_
 - [Songbench Online](https://songbench.online/) — Browser audio tools for music practice, including transposing, slowing down and looping songs locally, with free preview and no signup or upload. _Freemium_
 - [Chipss Audio Tools](https://music.chipss.cc/) — Generate reference tones and WAV files, add bitcrusher distortion, loop audio sections, and convert sample rates locally in your browser without signup. _Free_
+
+### Hindi Tools
+
+- [SabMuft](https://sabmuft.in/) — Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
