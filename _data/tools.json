@@ -395,6 +395,14 @@
     "url": "https://homecostsguide.com/calculators/repair-or-replace-calculator/"
   },
   {
+    "name": "PakTaxCalc",
+    "url": "https://paktaxcalc.com/",
+    "description": "Free Pakistan salary tax calculator for FY2026-27. Enter your salary and instantly see your income tax and take-home pay. No sign-up required.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
