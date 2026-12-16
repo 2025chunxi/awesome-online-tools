@@ -1696,6 +1696,14 @@
     "url": "https://pickatool.link/en/tools/image-color-picker/"
   },
   {
+    "name": "Capsule Studio Lite",
+    "url": "https://jisungstudio.github.io/capsule-studio-lite/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Preview and export Steam's Header (920x430) and Small (462x174) store capsules at exact pixel size in the browser, with no upload.",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
