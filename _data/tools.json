@@ -1786,6 +1786,14 @@
     "featured": false
   },
   {
+    "name": "llms.txt Generator",
+    "url": "https://llms-txt-generator-three-gamma.vercel.app/",
+    "description": "Free llms.txt generator and checker: add your pages, generate a valid llms.txt file, validate its format, then copy or download it.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
