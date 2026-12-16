@@ -1808,5 +1808,13 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
+    },
+  {
+    "category": "Hindi Tools",
+    "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
+    "featured": false,
+    "name": "SabMuft",
+    "pricing": "Free",
+    "url": "https://sabmuft.in/"
   }
 ]
