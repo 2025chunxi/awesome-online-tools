@@ -170,6 +170,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [TireHow](https://www.tirehow.com/) — Compare nominal tire dimensions and wheel-offset changes with free calculators; estimates do not verify fitment, clearance, load rating or safety. _Free_
 - [Baby Wake Window Calculator](https://tinymomentsbaby.com/tools/wake-window-calculator.html) — Enter baby's age and optional wake-up time to see age-based wake window, naps per day, total sleep, and estimated next nap time. _Free_
 - [PagalHo](https://www.pagalho.co.uk/) — Free online calculators and everyday tools including age, percentage, word counter, unit converter, QR code and link tools, no sign-up required. _Free_
+- [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) — Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI. _Free_
 
 ### AI Tools
 
