@@ -48,6 +48,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Magic Hour AI Image Editor](https://magichour.ai/products/ai-image-editor) — Upload a photo and describe a change in plain language to remove an object, replace a background, or restyle the image in your browser. _Freemium_
 - [Compress Image to KB](https://msdigitalaistudio.blogspot.com/p/compress-image-to-kb.html) — Compress JPG and PNG images to an exact size in KB, such as 20KB or 50KB, free online with no sign up required. _Free_
 - [Pick a Tool — Color Picker from Image](https://pickatool.link/en/tools/image-color-picker/) — Pick HEX, RGB and HSL color codes from any image directly in your browser, with palette extraction and no uploads. _Free_
+- [Capsule Studio Lite](https://jisungstudio.github.io/capsule-studio-lite/) — Preview and export Steam's Header (920x430) and Small (462x174) store capsules at exact pixel size in the browser, with no upload. _Freemium_
 
 ### Finance Tools
 
