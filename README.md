@@ -268,6 +268,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) — Checks public pages for titles, descriptions, canonical URLs, robots directives, headings and social-preview metadata without requiring an account. _Free_
 - [Keyword Cannibalization Detector](https://trytoolz.com/keyword-cannibalization-detector/) — Detect pages competing for the same keyword in Search Console data and see which page should win. _Free_
 - [Content Decay Refresh Prioritizer](https://trytoolz.com/content-decay-refresh-prioritizer/) — Rank declining pages by lost clicks and traffic value so you refresh the content that matters first. _Free_
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) — Free browser tool checking robots.txt and llms.txt access rules for 22 AI crawlers including GPTBot, ClaudeBot, PerplexityBot, and OAI-SearchBot without signup. _Free_
 
 ### Social Media Tools
 
