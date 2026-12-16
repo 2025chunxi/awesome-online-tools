@@ -1595,6 +1595,14 @@
     "featured": false
   },
   {
+    "name": "Paper Size Chart & Pixel Calculator",
+    "url": "https://yizhiweb.top/paper-sizes/",
+    "description": "Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
