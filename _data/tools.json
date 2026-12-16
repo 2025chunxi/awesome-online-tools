@@ -347,6 +347,54 @@
     "url": "https://trytoolz.com/scope-creep-calculator/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free Taiwan salary and life calculators for overtime pay, annual leave, labor insurance, year-end bonuses and holidays, with official sources cited.",
+    "featured": false,
+    "name": "Tongban Helper (銅板小幫手)",
+    "pricing": "Free",
+    "url": "https://tongban.tw/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free local browser tool that checks bank statement CSV running balances to the exact cent and detects debit/credit sign flips with zero uploads.",
+    "featured": false,
+    "name": "StmtCheck CSV Balance Auditor",
+    "pricing": "Free",
+    "url": "https://stmtcheck.newideas.cc/tools/csv-balance-auditor"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free browser-local builder that generates copy-paste Gmail search queries for tax-year invoices, PDF receipts, and credit notes with zero login or inbox access.",
+    "featured": false,
+    "name": "Gmail Tax Receipt Search Query Builder",
+    "pricing": "Free",
+    "url": "https://mailledger.newideas.cc/guides/gmail-search-query-builder-tax-receipts/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Browser-local weekly and biweekly timesheet calculator with unpaid lunch deductions, overnight shifts, 1.5x/2x overtime pay, and free CSV/PDF export.",
+    "featured": false,
+    "name": "TimeSheetCalc Pro",
+    "pricing": "Freemium",
+    "url": "https://timesheetcalcpro.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate net work hours from start and end times, subtract breaks, and estimate regular and overtime pay without signup.",
+    "featured": false,
+    "name": "Work Hours Calculator",
+    "pricing": "Free",
+    "url": "https://www.workhours-calculator.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Enter furnace, AC or heat pump age, repair quote and replacement cost to compare five-year repair versus replace costs against the $5,000 and 50% rules.",
+    "featured": false,
+    "name": "Repair or Replace Calculator",
+    "pricing": "Free",
+    "url": "https://homecostsguide.com/calculators/repair-or-replace-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -401,6 +449,14 @@
     "name": "AIHuntList",
     "pricing": "Free",
     "url": "https://aihuntlist.com/"
+  },
+  {
+    "category": "AI Tools",
+    "description": "Audit popular gifts against maker terms for required subscriptions, renewal billing, cloud brick risk and household recording before buying.",
+    "featured": false,
+    "name": "AI Gift Radar",
+    "pricing": "Free",
+    "url": "https://aigiftradar.com/"
   },
   {
     "category": "Writing Tools",
@@ -492,6 +548,22 @@
     "url": "https://ninjasolver.online/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Convert text between uppercase, lowercase, title case, sentence case and more instantly online, free in your browser with no sign up.",
+    "featured": false,
+    "name": "Text Case Converter",
+    "pricing": "Free",
+    "url": "https://msdigitalaistudio.blogspot.com/p/text-case-converter.html"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Type text to generate copy-and-paste Unicode styles including bold, script, tattoo and aesthetic lettering, free in your browser without signup.",
+    "featured": false,
+    "name": "DaFont Online font generator",
+    "pricing": "Free",
+    "url": "https://dafontonline.com/font-generator/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -572,6 +644,14 @@
     "url": "https://tools.thecitedbrand.com/schema-markup-generator/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Free browser inspector for C2PA Content Credentials and digital provenance; Manifest Viewer exposes raw manifest data locally.",
+    "featured": false,
+    "name": "C2PA Lab",
+    "pricing": "Free",
+    "url": "https://c2palab.com/c2pa-manifest-viewer/"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -629,6 +709,22 @@
     "description": "Free online document downloader for Scribd, Issuu, SlideShare and Academia links, plus PDF conversion tools, with no signup required.",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Convert PDF pages to JPG images free online in your browser, with no sign up, no watermark and no software installation needed.",
+    "featured": false,
+    "name": "PDF to JPG Converter",
+    "pricing": "Free",
+    "url": "https://msdigitalaistudio.blogspot.com/p/pdf-to-jpg.html"
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Create a QR code from a PDF public link free online, choose size and colour, and download the QR code as PNG.",
+    "featured": false,
+    "name": "PDF to QR Code Generator",
+    "pricing": "Free",
+    "url": "https://msdigitalaistudio.blogspot.com/p/pdf-to-qr-code-generator.html"
   },
   {
     "category": "Calculator Tools",
@@ -889,6 +985,22 @@
     "url": "https://trytoolz.com/group-project-splitter/"
   },
   {
+    "category": "Education Tools",
+    "description": "Take a free 14 or 35-question 7 Heavenly Virtues quiz and view your 7-axis radar chart and shadow-sin insights instantly.",
+    "featured": false,
+    "name": "HeavenlyVirtuesTest — 7 Heavenly Virtues Quiz",
+    "pricing": "Free",
+    "url": "https://my7heavenlyvirtues.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free student attendance tools: percentage, bunk and recovery calculators plus verified rules for 26 universities, no sign-up.",
+    "featured": false,
+    "name": "Attendance Calculator",
+    "pricing": "Free",
+    "url": "https://attendancecalculator.org"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -992,6 +1104,22 @@
     "name": "Resume Keyword Matcher",
     "pricing": "Free",
     "url": "https://trytoolz.com/resume-keyword-matcher/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Generate custom Path of Exile 2 (1.0) .filter files with strictness presets, currency tiers, Waystone rules, and live drop preview.",
+    "featured": false,
+    "name": "PoE2LootFilter — PoE 2 Loot Filter Generator",
+    "pricing": "Free",
+    "url": "https://poe2lootfilter.app/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Compress videos locally in your browser to preset target sizes up to 720p, with resolution controls and no server upload.",
+    "featured": false,
+    "name": "Video Compressor",
+    "pricing": "Freemium",
+    "url": "https://videocompressor.cc/"
   },
   {
     "category": "Calculator Tools",
@@ -1419,6 +1547,46 @@
     "url": "https://freecalculatorshub1.blogspot.com/2026/12/free-calculators-hub.html"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Compare 2027 NDAA military pay raise proposals against 2026 DFAS base pay across E-1 to O-10 with BAS and BAH estimates.",
+    "featured": false,
+    "name": "MilitaryPayChart — 2027 Military Pay Calculator",
+    "pricing": "Free",
+    "url": "https://militarypaychart.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free material calculators for gravel, pea gravel, topsoil, sand, stone, mulch and asphalt: cubic yards, tons, bags and cost.",
+    "featured": false,
+    "name": "GravelPilot",
+    "pricing": "Free",
+    "url": "https://gravelpilot.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Roblox Flood a House calculator: class drop rates, expected spins and gems cost, codes and tier list.",
+    "featured": false,
+    "name": "Flood a House Class Spin Calculator",
+    "pricing": "Free",
+    "url": "https://floodahousecalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Compare nominal tire dimensions and wheel-offset changes with free calculators; estimates do not verify fitment, clearance, load rating or safety.",
+    "featured": false,
+    "name": "TireHow",
+    "pricing": "Free",
+    "url": "https://www.tirehow.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Enter baby's age and optional wake-up time to see age-based wake window, naps per day, total sleep, and estimated next nap time.",
+    "featured": false,
+    "name": "Baby Wake Window Calculator",
+    "pricing": "Free",
+    "url": "https://tinymomentsbaby.com/tools/wake-window-calculator.html"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -1480,6 +1648,46 @@
     "url": "https://giftoolkit.com"
   },
   {
+    "category": "Image Tools",
+    "description": "Compress JPG, PNG and WebP images free in your browser with no sign-up; files stay on your device.",
+    "featured": false,
+    "name": "Free Tools Hub Image Compressor",
+    "pricing": "Free",
+    "url": "https://free-tools-hub-umer.netlify.app/image-compressor/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Make passport-size photos free in your browser in 35×45mm or US 2×2 inch sizes, no sign-up needed.",
+    "featured": false,
+    "name": "Passport Photo Maker",
+    "pricing": "Free",
+    "url": "https://free-tools-hub-umer.netlify.app/passport-photo-maker/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Upload a photo and describe a change in plain language to remove an object, replace a background, or restyle the image in your browser.",
+    "featured": false,
+    "name": "Magic Hour AI Image Editor",
+    "pricing": "Freemium",
+    "url": "https://magichour.ai/products/ai-image-editor"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Compress JPG and PNG images to an exact size in KB, such as 20KB or 50KB, free online with no sign up required.",
+    "featured": false,
+    "name": "Compress Image to KB",
+    "pricing": "Free",
+    "url": "https://msdigitalaistudio.blogspot.com/p/compress-image-to-kb.html"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Pick HEX, RGB and HSL color codes from any image directly in your browser, with palette extraction and no uploads.",
+    "featured": false,
+    "name": "Pick a Tool — Color Picker from Image",
+    "pricing": "Free",
+    "url": "https://pickatool.link/en/tools/image-color-picker/"
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
@@ -1536,5 +1744,29 @@
     "name": "Content Decay Refresh Prioritizer",
     "pricing": "Free",
     "url": "https://trytoolz.com/content-decay-refresh-prioritizer/"
+  },
+  {
+    "category": "Audio Tools",
+    "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
+    "featured": false,
+    "name": "Klakk Keyboard Sound Preview",
+    "pricing": "Freemium",
+    "url": "https://tryklakk.com/en/keyboard-sounds/"
+  },
+  {
+    "category": "Audio Tools",
+    "description": "Browser audio tools for music practice, including transposing, slowing down and looping songs locally, with free preview and no signup or upload.",
+    "featured": false,
+    "name": "Songbench Online",
+    "pricing": "Freemium",
+    "url": "https://songbench.online/"
+  },
+  {
+    "category": "Audio Tools",
+    "description": "Generate reference tones and WAV files, add bitcrusher distortion, loop audio sections, and convert sample rates locally in your browser without signup.",
+    "featured": false,
+    "name": "Chipss Audio Tools",
+    "pricing": "Free",
+    "url": "https://music.chipss.cc/"
   }
 ]
