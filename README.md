@@ -285,6 +285,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Free Browser Tools by tlschs10038](https://tlschs10038.github.io/tools/) — Fourteen free browser tools for invoices, PDFs, images and pay: they run on your device and never upload a file. _Free_
 - [Zoneize](https://zoneize.com/) — Free browser-based US time zone converter with live clocks, hourly conversion tables, and date-aware daylight saving guidance for planning calls. _Free_
 - [Tally Counter](https://tallycountertool.com/) — Count up or down with multiple named counters, keyboard shortcuts and automatic browser saving, for attendance, inventory, scores and reps. _Free_
+- [ToolsOfWeb](https://www.toolsofweb.com) — 75 free browser-based tools for PDFs, images, text, developers and calculators, with no sign-up, watermarks or uploads. _Free_
 
 ### Travel Tools
 
