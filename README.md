@@ -86,6 +86,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Work Hours Calculator](https://www.workhours-calculator.com/) — Calculate net work hours from start and end times, subtract breaks, and estimate regular and overtime pay without signup. _Free_
 - [Repair or Replace Calculator](https://homecostsguide.com/calculators/repair-or-replace-calculator/) — Enter furnace, AC or heat pump age, repair quote and replacement cost to compare five-year repair versus replace costs against the $5,000 and 50% rules. _Free_
 - [PakTaxCalc](https://paktaxcalc.com/) — Free Pakistan salary tax calculator for FY2026-27. Enter your salary and instantly see your income tax and take-home pay. No sign-up required. _Free_
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. _Free_
 
 ### Developer Tools
 
