@@ -1322,6 +1322,14 @@
     "url": "https://anglerplan.com/plan"
   },
   {
+    "category": "Travel Tools",
+    "description": "Track India Post Speed Post, EMS, Registered Post and parcels with your 13-character number. Independent free tracker with plain-English statuses and delivery guides.",
+    "featured": false,
+    "name": "Speed Post Lookup",
+    "pricing": "Free",
+    "url": "https://speedpostlookup.com/"
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
