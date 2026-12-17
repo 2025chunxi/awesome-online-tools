@@ -231,6 +231,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [AnyDocDownloader](https://anydocdownloader.com/) — Free online document downloader for Scribd, Issuu, SlideShare and Academia links, plus PDF conversion tools, with no signup required. _Free_
 - [PDF to JPG Converter](https://msdigitalaistudio.blogspot.com/p/pdf-to-jpg.html) — Convert PDF pages to JPG images free online in your browser, with no sign up, no watermark and no software installation needed. _Free_
 - [PDF to QR Code Generator](https://msdigitalaistudio.blogspot.com/p/pdf-to-qr-code-generator.html) — Create a QR code from a PDF public link free online, choose size and colour, and download the QR code as PNG. _Free_
+- [300KB PDF](https://300kbpdf.com/) — Free browser-based PDF tools to compress to a target size, merge, split, sign, and convert files without uploading them. _Free_
 
 ### Productivity Tools
 
