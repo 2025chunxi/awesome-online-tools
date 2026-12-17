@@ -411,6 +411,126 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Free eBay fee calculator showing final value fees by category, including shipping in the fee base, and exactly what sellers keep per order.",
+    "featured": false,
+    "name": "eBay Fee Calculator",
+    "pricing": "Free",
+    "url": "https://ebay-fee-calculator-xi.vercel.app/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free TikTok Shop fee calculator for US sellers covering referral fees, affiliate commission, payout and profit per sale without any signup required.",
+    "featured": false,
+    "name": "TikTok Shop Fee Calculator",
+    "pricing": "Free",
+    "url": "https://tiktok-shop-fee-calculator.pages.dev/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Convert Revolut statement PDFs to Excel, CSV or OFX locally in your browser; free preview, with daily full-page limits.",
+    "featured": false,
+    "name": "StatementDrop",
+    "pricing": "Freemium",
+    "url": "https://statementdrop.com/revolut-statement"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free work hours and time card calculator for regular hours, overtime, breaks, and estimated gross pay, with no signup required.",
+    "featured": false,
+    "name": "HoursSolved",
+    "pricing": "Free",
+    "url": "https://hourssolved.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free online rent receipt generator: fill in landlord, tenant, rent and date, then print or save PDF without sign-up.",
+    "featured": false,
+    "name": "Proof of Rent",
+    "pricing": "Free",
+    "url": "https://proofofrent.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Compare expected and counted craft-fair booth cash from opening float, cash sales and payouts; optional workbook costs $7 per seller.",
+    "featured": false,
+    "name": "Craft Fair Cash Drawer Calculator",
+    "pricing": "Freemium",
+    "url": "https://market-day-cash-drawer.quantum-stee-2470.chatgpt.site/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate Upwork's variable 0–15% freelancer service fee, your net payout, and the contract price needed to hit a target.",
+    "featured": false,
+    "name": "Upwork Fee Calculator",
+    "pricing": "Free",
+    "url": "https://usafreelancecalculator.com/upwork-fee-calculator.html"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free browser contractor estimate and quote PDF generator with 8 trade presets, line-item tax, discounts, deposits, and instant US Letter downloads.",
+    "featured": false,
+    "name": "Estimate Maker — Contractor Estimate & Quote PDF Generator",
+    "pricing": "Free",
+    "url": "https://apps.newideas.cc/estimate-maker/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free browser-based calculators for salary after tax, freelancer tax, take-home pay, business profit, creator earnings, AI costs, and EV solar ROI.",
+    "featured": false,
+    "name": "TallyRio",
+    "pricing": "Free",
+    "url": "https://www.tallyrio.com"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free Italian calculators for net salary, codice fiscale, VAT, IMU property tax, severance pay and working days, running in the browser with no signup.",
+    "featured": false,
+    "name": "CalcolaPro",
+    "pricing": "Free",
+    "url": "https://calcolapro.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate how many extra orders cover a creator fee and sample shipment after discounts, variable costs and sales commissions.",
+    "featured": false,
+    "name": "MentionDock Influencer Break-Even Calculator",
+    "pricing": "Free",
+    "url": "https://mentiondock.com/tools/influencer-break-even-calculator"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate compound interest with monthly contributions, inflation-adjusted spending power, and contribution versus growth breakdown directly in your browser.",
+    "featured": false,
+    "name": "Thewealthoraa Compound Interest Calculator",
+    "pricing": "Free",
+    "url": "https://thewealthoraa.com/tools/compound-interest-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate monthly loan payments, total interest across the term, and overpayment savings with an interactive balance chart in your browser.",
+    "featured": false,
+    "name": "Thewealthoraa Loan Calculator",
+    "pricing": "Free",
+    "url": "https://thewealthoraa.com/tools/loan-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "See which stocks are pulling the S&P 500, Dow Jones or Nasdaq 100 up or down, ranked by percentage and dollar move.",
+    "featured": false,
+    "name": "Thewealthoraa Stock Market Movers",
+    "pricing": "Free",
+    "url": "https://thewealthoraa.com/tools/market-movers/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate Fiverr's 20% seller commission on gig price, extras and tips, and see earnings per order, month and year instantly.",
+    "featured": false,
+    "name": "Fiverr Fee Calculator",
+    "pricing": "Free",
+    "url": "https://usafreelancecalculator.com/fiverr-fee-calculator.html"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -473,6 +593,14 @@
     "name": "AI Gift Radar",
     "pricing": "Free",
     "url": "https://aigiftradar.com/"
+  },
+  {
+    "category": "AI Tools",
+    "description": "Turn photos or text prompts into watertight STL, GLB and OBJ 3D models, with free local relief builder and paid cloud generation.",
+    "featured": false,
+    "name": "AI3DMesh",
+    "pricing": "Freemium",
+    "url": "https://ai3dmesh.com"
   },
   {
     "category": "Writing Tools",
@@ -580,6 +708,14 @@
     "url": "https://dafontonline.com/font-generator/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Estimate speaking time for 15 to 60 second video scripts at 130 to 170 words per minute, with templates and checklist.",
+    "featured": false,
+    "name": "AI Spokesperson Script Timer",
+    "pricing": "Freemium",
+    "url": "https://www.spokesx.com/tools/ai-spokesperson-script-timer"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -668,6 +804,14 @@
     "url": "https://c2palab.com/c2pa-manifest-viewer/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Free 100% browser-local WCAG 2.2 contrast fixer with closest same-hue hex suggestions, HTML accessibility snippet pre-checker, and EU EAA/BFSG clause lookup.",
+    "featured": false,
+    "name": "AuditSeal WCAG 2.2 Contrast Fixer & EU EAA / BFSG Quick Checker",
+    "pricing": "Freemium",
+    "url": "https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -742,7 +886,7 @@
     "pricing": "Free",
     "url": "https://msdigitalaistudio.blogspot.com/p/pdf-to-qr-code-generator.html"
   },
-    {
+  {
     "category": "PDF Tools",
     "description": "Free browser-based PDF tools to compress to a target size, merge, split, sign, and convert files without uploading them.",
     "featured": false,
@@ -1025,6 +1169,30 @@
     "url": "https://attendancecalculator.org"
   },
   {
+    "category": "Education Tools",
+    "description": "Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, published fees and a pathway finder tool.",
+    "featured": false,
+    "name": "US Soccer Coaching License Pathway",
+    "pricing": "Free",
+    "url": "https://soccer-coaching-license-two.vercel.app/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free browser word puzzle with a daily hive of seven letters and an unlimited mode; find words that use the center letter.",
+    "featured": false,
+    "name": "Spelling Bee Game",
+    "pricing": "Free",
+    "url": "https://spellingbeeonline.org/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Create printable two-digit addition and subtraction worksheets with customizable ranges, regrouping options, answer keys and instant Letter or A4 PDF downloads.",
+    "featured": false,
+    "name": "Practiceleaf Math Worksheet Generator",
+    "pricing": "Free",
+    "url": "https://practiceleaf.newideas.cc/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -1144,6 +1312,30 @@
     "name": "Video Compressor",
     "pricing": "Freemium",
     "url": "https://videocompressor.cc/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Fourteen free browser tools for invoices, PDFs, images and pay: they run on your device and never upload a file.",
+    "featured": false,
+    "name": "Free Browser Tools by tlschs10038",
+    "pricing": "Free",
+    "url": "https://tlschs10038.github.io/tools/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser-based US time zone converter with live clocks, hourly conversion tables, and date-aware daylight saving guidance for planning calls.",
+    "featured": false,
+    "name": "Zoneize",
+    "pricing": "Free",
+    "url": "https://zoneize.com/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Count up or down with multiple named counters, keyboard shortcuts and automatic browser saving, for attendance, inventory, scores and reps.",
+    "featured": false,
+    "name": "Tally Counter",
+    "pricing": "Free",
+    "url": "https://tallycountertool.com/"
   },
   {
     "category": "Calculator Tools",
@@ -1643,6 +1835,78 @@
     "featured": false
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need.",
+    "featured": false,
+    "name": "Generator Size Calculator",
+    "pricing": "Free",
+    "url": "https://generator-size-calculator-sigma.vercel.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator.",
+    "featured": false,
+    "name": "HYROX Training Plan Generator",
+    "pricing": "Free",
+    "url": "https://hyrox-training-plan-sepia.vercel.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "German-language birth chart calculator showing planets, ascendant and twelve houses from date, time and place of birth, with optional paid report.",
+    "featured": false,
+    "name": "Sternzeichenrechner Geburtshoroskop",
+    "pricing": "Freemium",
+    "url": "https://sternzeichenrechner.de/geburtshoroskop-berechnen"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free browser rotating shift schedule calculator for 4-on-4-off, Pitman 2-2-3, DuPont, and Nurse 3x12 patterns with 12-month .ICS and PDF calendar exports.",
+    "featured": false,
+    "name": "Shift Planner — Rotating Shift Schedule Calculator & Calendar Generator",
+    "pricing": "Free",
+    "url": "https://apps.newideas.cc/shift-planner/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Browser-based Build America, Buy America (2 CFR 184) domestic content calculator auditing the >55% manufactured product cost threshold locally.",
+    "featured": false,
+    "name": "BABA >55% Domestic Content Calculator (2 CFR 184)",
+    "pricing": "Freemium",
+    "url": "https://yieldpulse.top/tools/baba-domestic-content-calculator"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Enter a body measurement in cm to see matching Nike, adidas and PUMA sizes from each brand's official size chart.",
+    "featured": false,
+    "name": "Unified Size Chart",
+    "pricing": "Free",
+    "url": "https://kobonat-arab.com/en/tools/size-chart/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free calculator comparing EU packaging EPR registration, representative and eco-fee costs by country for Amazon, eBay and Etsy sellers.",
+    "featured": false,
+    "name": "EU EPR Cost Calculator",
+    "pricing": "Free",
+    "url": "https://eu-epr-cost-calculator-azure.vercel.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate gravel needed for driveways, paths and patios from area and depth, in cubic yards, US tons and bags, with compaction allowance.",
+    "featured": false,
+    "name": "Gravel Calculator",
+    "pricing": "Free",
+    "url": "https://gravel-calculator-six.vercel.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate Stripe US card fees, net payout and effective rate, plus price to charge to net an exact target amount.",
+    "featured": false,
+    "name": "Stripe Fee Calculator",
+    "pricing": "Free",
+    "url": "https://stripe-fee-calculator-six.vercel.app/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -1752,6 +2016,14 @@
     "featured": false
   },
   {
+    "category": "Image Tools",
+    "description": "Convert images to pixel art on a chosen grid and resize pixel sprites without blur, with image processing in the browser.",
+    "featured": false,
+    "name": "PixelArtHive",
+    "pricing": "Free",
+    "url": "https://pixelarthive.com/"
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
@@ -1774,6 +2046,22 @@
     "name": "Unfollowers Tracker",
     "pricing": "Free",
     "url": "https://unfollowertrackers.com"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Save clips from 32 ready platforms without signup, with batch creator archives, playlists and separate subtitle downloads where available.",
+    "featured": false,
+    "name": "ClipVault",
+    "pricing": "Freemium",
+    "url": "https://clipvaultsave.com"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Generate 20 username ideas per click for Instagram, TikTok and gaming, with platform, style and length options and no sign-up.",
+    "featured": false,
+    "name": "Username Generator Online",
+    "pricing": "Free",
+    "url": "https://usernamegeneratoronline.com"
   },
   {
     "number": 240,
@@ -1824,6 +2112,14 @@
     "category": "SEO Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Free AI visibility checker showing whether Google's AI names your business, with its actual answer and cited pages. No signup.",
+    "featured": false,
+    "name": "Growl AI Visibility Checker",
+    "pricing": "Free",
+    "url": "https://growl-ai.com/ai-visibility"
   },
   {
     "category": "Audio Tools",
