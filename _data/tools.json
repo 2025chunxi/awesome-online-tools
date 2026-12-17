@@ -1611,6 +1611,14 @@
     "featured": false
   },
   {
+    "name": "Sand Calculator",
+    "url": "https://www.sandcalculator.online",
+    "description": "Free sand calculators for pavers, sandboxes, lawn leveling, polymeric and concrete sand — cubic yards, US tons and 50 lb bags, no sign-up.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
