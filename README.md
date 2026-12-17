@@ -49,6 +49,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Compress Image to KB](https://msdigitalaistudio.blogspot.com/p/compress-image-to-kb.html) — Compress JPG and PNG images to an exact size in KB, such as 20KB or 50KB, free online with no sign up required. _Free_
 - [Pick a Tool — Color Picker from Image](https://pickatool.link/en/tools/image-color-picker/) — Pick HEX, RGB and HSL color codes from any image directly in your browser, with palette extraction and no uploads. _Free_
 - [Capsule Studio Lite](https://jisungstudio.github.io/capsule-studio-lite/) — Preview and export Steam's Header (920x430) and Small (462x174) store capsules at exact pixel size in the browser, with no upload. _Freemium_
+- [PixelArtHive](https://pixelarthive.com/) — Convert images to pixel art on a chosen grid and resize pixel sprites without blur, with image processing in the browser. _Free_
 
 ### Finance Tools
 
@@ -87,6 +88,21 @@ A community directory of free online tools submitted by their makers — calcula
 - [Repair or Replace Calculator](https://homecostsguide.com/calculators/repair-or-replace-calculator/) — Enter furnace, AC or heat pump age, repair quote and replacement cost to compare five-year repair versus replace costs against the $5,000 and 50% rules. _Free_
 - [PakTaxCalc](https://paktaxcalc.com/) — Free Pakistan salary tax calculator for FY2026-27. Enter your salary and instantly see your income tax and take-home pay. No sign-up required. _Free_
 - [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale. _Free_
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) — Free eBay fee calculator showing final value fees by category, including shipping in the fee base, and exactly what sellers keep per order. _Free_
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) — Free TikTok Shop fee calculator for US sellers covering referral fees, affiliate commission, payout and profit per sale without any signup required. _Free_
+- [StatementDrop](https://statementdrop.com/revolut-statement) — Convert Revolut statement PDFs to Excel, CSV or OFX locally in your browser; free preview, with daily full-page limits. _Freemium_
+- [HoursSolved](https://hourssolved.com/) — Free work hours and time card calculator for regular hours, overtime, breaks, and estimated gross pay, with no signup required. _Free_
+- [Proof of Rent](https://proofofrent.com/) — Free online rent receipt generator: fill in landlord, tenant, rent and date, then print or save PDF without sign-up. _Free_
+- [Craft Fair Cash Drawer Calculator](https://market-day-cash-drawer.quantum-stee-2470.chatgpt.site/) — Compare expected and counted craft-fair booth cash from opening float, cash sales and payouts; optional workbook costs $7 per seller. _Freemium_
+- [Upwork Fee Calculator](https://usafreelancecalculator.com/upwork-fee-calculator.html) — Calculate Upwork's variable 0–15% freelancer service fee, your net payout, and the contract price needed to hit a target. _Free_
+- [Estimate Maker — Contractor Estimate & Quote PDF Generator](https://apps.newideas.cc/estimate-maker/) — Free browser contractor estimate and quote PDF generator with 8 trade presets, line-item tax, discounts, deposits, and instant US Letter downloads. _Free_
+- [TallyRio](https://www.tallyrio.com) — Free browser-based calculators for salary after tax, freelancer tax, take-home pay, business profit, creator earnings, AI costs, and EV solar ROI. _Free_
+- [CalcolaPro](https://calcolapro.com/) — Free Italian calculators for net salary, codice fiscale, VAT, IMU property tax, severance pay and working days, running in the browser with no signup. _Free_
+- [MentionDock Influencer Break-Even Calculator](https://mentiondock.com/tools/influencer-break-even-calculator) — Calculate how many extra orders cover a creator fee and sample shipment after discounts, variable costs and sales commissions. _Free_
+- [Thewealthoraa Compound Interest Calculator](https://thewealthoraa.com/tools/compound-interest-calculator/) — Calculate compound interest with monthly contributions, inflation-adjusted spending power, and contribution versus growth breakdown directly in your browser. _Free_
+- [Thewealthoraa Loan Calculator](https://thewealthoraa.com/tools/loan-calculator/) — Calculate monthly loan payments, total interest across the term, and overpayment savings with an interactive balance chart in your browser. _Free_
+- [Thewealthoraa Stock Market Movers](https://thewealthoraa.com/tools/market-movers/) — See which stocks are pulling the S&P 500, Dow Jones or Nasdaq 100 up or down, ranked by percentage and dollar move. _Free_
+- [Fiverr Fee Calculator](https://usafreelancecalculator.com/fiverr-fee-calculator.html) — Calculate Fiverr's 20% seller commission on gig price, extras and tips, and see earnings per order, month and year instantly. _Free_
 
 ### Developer Tools
 
@@ -102,6 +118,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [AutoCat Dev Tools](https://autocatsol.com/dev/) — Thirty-two browser-only tools including JSON, regex, Base64, JWT, UUID, hash, PDF merge and unit conversion utilities, no signup required. _Free_
 - [Schema Markup Generator](https://tools.thecitedbrand.com/schema-markup-generator/) — Free JSON-LD schema generator for 17 schema types with live preview and validation checks, running in browser without signup. _Free_
 - [C2PA Lab](https://c2palab.com/c2pa-manifest-viewer/) — Free browser inspector for C2PA Content Credentials and digital provenance; Manifest Viewer exposes raw manifest data locally. _Free_
+- [AuditSeal WCAG 2.2 Contrast Fixer & EU EAA / BFSG Quick Checker](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/) — Free 100% browser-local WCAG 2.2 contrast fixer with closest same-hue hex suggestions, HTML accessibility snippet pre-checker, and EU EAA/BFSG clause lookup. _Freemium_
 
 ### Calculator Tools
 
@@ -174,11 +191,21 @@ A community directory of free online tools submitted by their makers — calcula
 - [PagalHo](https://www.pagalho.co.uk/) — Free online calculators and everyday tools including age, percentage, word counter, unit converter, QR code and link tools, no sign-up required. _Free_
 - [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) — Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI. _Free_
 - [Sand Calculator](https://www.sandcalculator.online) — Free sand calculators for pavers, sandboxes, lawn leveling, polymeric and concrete sand — cubic yards, US tons and 50 lb bags, no sign-up. _Free_
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) — Free generator size calculator that totals running and starting watts for selected home appliances and recommends the generator size class you need. _Free_
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Free HYROX training plan generator building four, eight or twelve week plans by level and training days, with a finish time estimator. _Free_
+- [Sternzeichenrechner Geburtshoroskop](https://sternzeichenrechner.de/geburtshoroskop-berechnen) — German-language birth chart calculator showing planets, ascendant and twelve houses from date, time and place of birth, with optional paid report. _Freemium_
+- [Shift Planner — Rotating Shift Schedule Calculator & Calendar Generator](https://apps.newideas.cc/shift-planner/) — Free browser rotating shift schedule calculator for 4-on-4-off, Pitman 2-2-3, DuPont, and Nurse 3x12 patterns with 12-month .ICS and PDF calendar exports. _Free_
+- [BABA >55% Domestic Content Calculator (2 CFR 184)](https://yieldpulse.top/tools/baba-domestic-content-calculator) — Browser-based Build America, Buy America (2 CFR 184) domestic content calculator auditing the >55% manufactured product cost threshold locally. _Freemium_
+- [Unified Size Chart](https://kobonat-arab.com/en/tools/size-chart/) — Enter a body measurement in cm to see matching Nike, adidas and PUMA sizes from each brand's official size chart. _Free_
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) — Free calculator comparing EU packaging EPR registration, representative and eco-fee costs by country for Amazon, eBay and Etsy sellers. _Free_
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) — Calculate gravel needed for driveways, paths and patios from area and depth, in cubic yards, US tons and bags, with compaction allowance. _Free_
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) — Calculate Stripe US card fees, net payout and effective rate, plus price to charge to net an exact target amount. _Free_
 
 ### AI Tools
 
 - [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 - [AI Gift Radar](https://aigiftradar.com/) — Audit popular gifts against maker terms for required subscriptions, renewal billing, cloud brick risk and household recording before buying. _Free_
+- [AI3DMesh](https://ai3dmesh.com) — Turn photos or text prompts into watertight STL, GLB and OBJ 3D models, with free local relief builder and paid cloud generation. _Freemium_
 
 ### Writing Tools
 
@@ -195,6 +222,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [NinjaSolver Online](https://ninjasolver.online/) — Free Brazilian Portuguese word tools including unscrambler, Termo solver, hangman, Scrabble, anagrams, word search and crosswords, with 91,115 words and no signup. _Free_
 - [Text Case Converter](https://msdigitalaistudio.blogspot.com/p/text-case-converter.html) — Convert text between uppercase, lowercase, title case, sentence case and more instantly online, free in your browser with no sign up. _Free_
 - [DaFont Online font generator](https://dafontonline.com/font-generator/) — Type text to generate copy-and-paste Unicode styles including bold, script, tattoo and aesthetic lettering, free in your browser without signup. _Free_
+- [AI Spokesperson Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer) — Estimate speaking time for 15 to 60 second video scripts at 130 to 170 words per minute, with templates and checklist. _Freemium_
 
 ### Education Tools
 
@@ -219,6 +247,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Group Project Splitter](https://trytoolz.com/group-project-splitter/) — Split group project tasks fairly by effort and availability, with a clear who-does-what summary for everyone. _Free_
 - [HeavenlyVirtuesTest — 7 Heavenly Virtues Quiz](https://my7heavenlyvirtues.com/) — Take a free 14 or 35-question 7 Heavenly Virtues quiz and view your 7-axis radar chart and shadow-sin insights instantly. _Free_
 - [Attendance Calculator](https://attendancecalculator.org) — Free student attendance tools: percentage, bunk and recovery calculators plus verified rules for 26 universities, no sign-up. _Free_
+- [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) — Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, published fees and a pathway finder tool. _Free_
+- [Spelling Bee Game](https://spellingbeeonline.org/) — Free browser word puzzle with a daily hive of seven letters and an unlimited mode; find words that use the center letter. _Free_
+- [Practiceleaf Math Worksheet Generator](https://practiceleaf.newideas.cc/) — Create printable two-digit addition and subtraction worksheets with customizable ranges, regrouping options, answer keys and instant Letter or A4 PDF downloads. _Free_
 
 ### PDF Tools
 
@@ -251,6 +282,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Resume Keyword Matcher](https://trytoolz.com/resume-keyword-matcher/) — Compare your resume with a job description for a match score, missing must-have keywords and formatting red flags, privately in-browser. _Free_
 - [PoE2LootFilter — PoE 2 Loot Filter Generator](https://poe2lootfilter.app/) — Generate custom Path of Exile 2 (1.0) .filter files with strictness presets, currency tiers, Waystone rules, and live drop preview. _Free_
 - [Video Compressor](https://videocompressor.cc/) — Compress videos locally in your browser to preset target sizes up to 720p, with resolution controls and no server upload. _Freemium_
+- [Free Browser Tools by tlschs10038](https://tlschs10038.github.io/tools/) — Fourteen free browser tools for invoices, PDFs, images and pay: they run on your device and never upload a file. _Free_
+- [Zoneize](https://zoneize.com/) — Free browser-based US time zone converter with live clocks, hourly conversion tables, and date-aware daylight saving guidance for planning calls. _Free_
+- [Tally Counter](https://tallycountertool.com/) — Count up or down with multiple named counters, keyboard shortcuts and automatic browser saving, for attendance, inventory, scores and reps. _Free_
 
 ### Travel Tools
 
@@ -276,11 +310,14 @@ A community directory of free online tools submitted by their makers — calcula
 - [Content Decay Refresh Prioritizer](https://trytoolz.com/content-decay-refresh-prioritizer/) — Rank declining pages by lost clicks and traffic value so you refresh the content that matters first. _Free_
 - [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) — Free browser tool checking robots.txt and llms.txt access rules for 22 AI crawlers including GPTBot, ClaudeBot, PerplexityBot, and OAI-SearchBot without signup. _Free_
 - [llms.txt Generator](https://llms-txt-generator-three-gamma.vercel.app/) — Free llms.txt generator and checker: add your pages, generate a valid llms.txt file, validate its format, then copy or download it. _Free_
+- [Growl AI Visibility Checker](https://growl-ai.com/ai-visibility) — Free AI visibility checker showing whether Google's AI names your business, with its actual answer and cited pages. No signup. _Free_
 
 ### Social Media Tools
 
 - [PrivPeek](https://privpeek.com/) — View public Instagram profiles, posts and Reels without logging in, and download one public video as an MP4 file. _Free_
 - [Unfollowers Tracker](https://unfollowertrackers.com) — Free Instagram unfollowers tracker — upload your data export to see who unfollowed you, no login needed. _Free_
+- [ClipVault](https://clipvaultsave.com) — Save clips from 32 ready platforms without signup, with batch creator archives, playlists and separate subtitle downloads where available. _Freemium_
+- [Username Generator Online](https://usernamegeneratoronline.com) — Generate 20 username ideas per click for Instagram, TikTok and gaming, with platform, style and length options and no sign-up. _Free_
 
 ### Audio Tools
 
