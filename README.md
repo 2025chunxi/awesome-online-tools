@@ -173,6 +173,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Baby Wake Window Calculator](https://tinymomentsbaby.com/tools/wake-window-calculator.html) — Enter baby's age and optional wake-up time to see age-based wake window, naps per day, total sleep, and estimated next nap time. _Free_
 - [PagalHo](https://www.pagalho.co.uk/) — Free online calculators and everyday tools including age, percentage, word counter, unit converter, QR code and link tools, no sign-up required. _Free_
 - [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) — Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI. _Free_
+- [Sand Calculator](https://www.sandcalculator.online) — Free sand calculators for pavers, sandboxes, lawn leveling, polymeric and concrete sand — cubic yards, US tons and 50 lb bags, no sign-up. _Free_
 
 ### AI Tools
 
