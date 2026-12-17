@@ -259,6 +259,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Best Time to Visit Costa Rica Finder](https://roamsavvytravel.com/best-time-to-visit-costa-rica-finder/) — Pick a month and interests like beach, wildlife, surfing or volcanoes to compare Costa Rica regions by weather, crowds and prices. _Free_
 - [Costa Rica Packing List Generator](https://roamsavvytravel.com/costa-rica-packing-list/) — Generate a custom Costa Rica packing checklist based on destinations, season and planned activities for beaches, rainforests, mountains and adventure trips. _Free_
 - [AnglerPlan](https://anglerplan.com/plan) — Free fishing planner building daily plans from solunar activity, tides and weather, with target species, fishing spots, rigs, bait and trip checklists. _Free_
+- [Speed Post Lookup](https://speedpostlookup.com/) — Track India Post Speed Post, EMS, Registered Post and parcels with your 13-character number. Independent free tracker with plain-English statuses and delivery guides. _Free_
 
 ### Design Tools
 
