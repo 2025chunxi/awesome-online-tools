@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "DataHub JSON Formatter",
+    "url": "https://datahub.ac.cn/tools/json-formatter/",
+    "description": "Format, minify and preview JSON in your browser while preserving large integer IDs that other formatters silently round.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
