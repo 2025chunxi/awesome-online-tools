@@ -531,6 +531,78 @@
     "url": "https://usafreelancecalculator.com/fiverr-fee-calculator.html"
   },
   {
+    "name": "Kodatools",
+    "url": "https://kodatools.com/",
+    "description": "Free localized payroll, tax, invoice calculators and developer tools for nine markets, no sign-up required.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "SellerFees eBay Fee Calculator",
+    "url": "https://sellerfees.store/ebay-fee-calculator/",
+    "description": "Free eBay fee and profit calculator covering final value fees, promoted listings, shipping and net profit, with no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Etsy Fee Calculator",
+    "url": "https://etsy-fee-calculator-six.vercel.app/",
+    "description": "Free Etsy fee calculator showing listing, transaction, payment processing and Offsite Ads fees plus profit, margin and break-even price per sale.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Quarterly Tax Calculator for Freelancers",
+    "url": "https://usafreelancecalculator.com/quarterly-tax-calculator.html",
+    "description": "Estimate 2026 federal quarterly estimated taxes for US freelancers, including self-employment tax, safe-harbor amounts, and the January 15 deadline.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Loopless Studio",
+    "url": "https://loopless.ddokd.com/",
+    "description": "Convert German PDF, XRechnung and ZUGFeRD invoices to Excel locally in your browser, without upload or account.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Is This Discount Real?",
+    "url": "https://kobonatak.com/en/tools/is-discount-real/",
+    "description": "Calculates a sale discount percentage and compares the current price with earlier prices recorded in the Kobonatak price index.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "eBay Fee Calculator UK",
+    "url": "https://www.sellvos.com/tools/ebay-fee-calculator-uk",
+    "description": "Calculates eBay UK fees, payout, profit and margin for business or private sellers from item price, postage and cost, with no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "RemodelPriceCalculator",
+    "url": "https://remodelpricecalculator.com",
+    "description": "Free home remodel cost calculators for bathroom, kitchen and roofing projects, priced with US labor data by state.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CRS Estimator",
+    "url": "https://crsestimator.com",
+    "description": "A free Canada Express Entry CRS calculator using the current points grid, with draw history and score improvement guidance.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -716,6 +788,62 @@
     "url": "https://www.spokesx.com/tools/ai-spokesperson-script-timer"
   },
   {
+    "name": "Format Studio Character Counter",
+    "url": "https://formatstudio.site/character-counter.html",
+    "description": "Counts characters and words live against Instagram, TikTok, LinkedIn and X limits, including how styled Unicode letters count double on some platforms.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Format Studio Hashtag Generator",
+    "url": "https://formatstudio.site/hashtag-generator.html",
+    "description": "Builds small hashtag sets from a topic, sized for Instagram's current five-hashtag limit, with broad and niche tags balanced in each set.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Format Studio Fancy Text Generator",
+    "url": "https://formatstudio.site/fancy-text-generator.html",
+    "description": "Converts plain text into 34 copy-and-paste Unicode styles, including bold, script and gothic, for bios and headlines. Runs entirely in your browser, no account.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Format Studio Caption Formatter",
+    "url": "https://formatstudio.site/caption-formatter.html",
+    "description": "Formats Instagram, TikTok and LinkedIn captions in your browser, keeping blank lines with an invisible character and counting characters and hashtags against platform limits.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "TextBench",
+    "url": "https://textbench.net/",
+    "description": "Free browser-based text tools for removing line breaks, detecting invisible characters, and generating superscript and subscript text.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Get Cursive Generator",
+    "url": "https://getcursivegenerator.com/",
+    "description": "Turns text into copy-and-paste cursive letters or downloads it in 104 handwriting fonts as PNG, SVG or PDF.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "GlyphPaste",
+    "url": "https://glyphpaste.com",
+    "description": "A free Unicode fancy font generator that turns plain text into copy-and-paste fonts for usernames, bios and social profiles.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -812,6 +940,22 @@
     "url": "https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/"
   },
   {
+    "name": "DataHub JSON Formatter",
+    "url": "https://datahub.ac.cn/tools/json-formatter/",
+    "description": "Format, minify and preview JSON in your browser while preserving large integer IDs that other formatters silently round.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Morse Code Translator",
+    "url": "https://morse-code-translator.org/",
+    "description": "Translate text to Morse code and decode Morse back to English, with ITU timing, audio playback and a downloadable WAV file, all in the browser.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -893,6 +1037,14 @@
     "name": "300KB PDF",
     "pricing": "Free",
     "url": "https://300kbpdf.com/"
+  },
+  {
+    "name": "EasyPDFKit",
+    "url": "https://easypdfkit.net/en/",
+    "description": "Free browser PDF tools to remove pages, split a PDF by keeping chosen pages, and combine PNG images into one PDF, processed locally without sign-up.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Calculator Tools",
@@ -1191,6 +1343,54 @@
     "name": "Practiceleaf Math Worksheet Generator",
     "pricing": "Free",
     "url": "https://practiceleaf.newideas.cc/"
+  },
+  {
+    "name": "NOVIP",
+    "url": "https://novip.site",
+    "description": "Chinese-language free toolbox for university students with 102 browser tools for study, documents, images and campus life, no signup.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "AI PDF to Flashcards",
+    "url": "https://aipdftoflashcards.com/",
+    "description": "Turns a text-based lecture PDF or pasted notes into question-and-answer flashcards grouped by chapter, generated in the browser, with Anki and CSV export.",
+    "category": "Education Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Classroom Seating Chart Generator",
+    "url": "https://classroom-seating-chart.com/",
+    "description": "Paste a class list, set keep-apart and front-row rules, and generate a printable classroom seating chart instantly, no sign-up.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "In-Text Citation Generator",
+    "url": "https://intextcitationgenerator.com",
+    "description": "A free in-text citation generator that formats APA, MLA, Chicago, Harvard and more styles instantly for students and researchers.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "AnalogueClock",
+    "url": "https://analogueclock.com",
+    "description": "A free online analog clock and timer that runs in your browser, with fullscreen classroom timers, world clocks and focus tools.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PokeSuite",
+    "url": "https://www.pokesuite.com/",
+    "description": "Free browser Pokémon randomizer, six-Pokémon team builder, animated spin wheel and 3D virtual TCG pack simulator.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Productivity Tools",
@@ -1907,6 +2107,182 @@
     "url": "https://stripe-fee-calculator-six.vercel.app/"
   },
   {
+    "name": "GrimKeep Calculator",
+    "url": "https://grimkeepcalculator.com/",
+    "description": "Compare two GrimKeep attacks, check damage against enemy health and see which dice to keep for a reroll.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit 1099 Quarterly Tax Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/1099-tax-calculator.html",
+    "description": "Estimates 2026 federal income tax, self-employment tax and the IRS safe-harbor quarterly payment in the browser, with no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Etsy Fee Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/etsy-fee-calculator.html",
+    "description": "Etsy 2026 fee calculator with listing, transaction, processing and Offsite Ads fees, net profit and a recommended price for a target margin. No signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PowerStation Size",
+    "url": "https://powerstationsize.com/calculator/",
+    "description": "Free browser calculator that sizes portable power stations from your device list, checking battery watt-hours, continuous output and motor startup surge separately.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CalcFirst",
+    "url": "https://calcfirst.com/",
+    "description": "Free browser calculators for home-project costs, US tax, finance, healthcare and everyday estimates with transparent formulas and no sign-up required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "TheYardCalc",
+    "url": "https://theyardcalc.com/",
+    "description": "15 free construction material calculators for concrete, asphalt, topsoil, drywall and more, estimating quantities and costs before you order materials.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Calnex",
+    "url": "https://calnex.pro/",
+    "description": "217 free online calculators and unit converters in 12 languages, covering finance, health, math and everyday conversions, no sign-up required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "TopPropertyNews Shared Ownership Calculator",
+    "url": "https://toppropertynews.com/uk/calculators/shared-ownership-calculator/",
+    "description": "Adds up mortgage, rent and service charge for a shared ownership home in England to show one monthly cost.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "FlourScout Grams to Cups",
+    "url": "https://flourscout.com/grams-to-cups/",
+    "description": "Converts grams to US cups, tablespoons and millilitres for flour, sugar, butter and other baking ingredients by ingredient density.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "WhiskerAndBark Puppy Weight Calculator",
+    "url": "https://whiskerandbark.com/puppy-weight-calculator/",
+    "description": "Estimates a puppy's adult weight range from its age, current weight and expected size group, in pounds or kilograms.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Teefz Dental Gold Value Calculator",
+    "url": "https://teefz.com/dental-gold-value-calculator/",
+    "description": "Estimates the gold value of a loose dental crown or bridge from its weight, purity and current gold price.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Upcali",
+    "url": "https://upcali.com/",
+    "description": "Free DIY material calculators for concrete, gravel and home projects (UK/US units).",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NutriCounter Water Intake Calculator",
+    "url": "https://nutricounter.net/tools/water",
+    "description": "Estimate daily water needs from body weight and activity, set a hydration goal, and log intake in milliliters. Free, no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NutriCounter Sleep Calculator",
+    "url": "https://nutricounter.net/tools/sleep",
+    "description": "Find bedtimes and wake times based on 90-minute sleep cycles to plan a full night of rest. Free, instant, no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NutriCounter Nutrition Calculator",
+    "url": "https://nutricounter.net/tools/nutrition",
+    "description": "Look up calories, protein, carbohydrates, and fat per 100 grams for thousands of foods. Free to use, no signup required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NutriCounter Calorie Calculator (BMR/TDEE)",
+    "url": "https://nutricounter.net/tools/bmr-tdee",
+    "description": "Estimate basal metabolic rate and total daily energy expenditure from age, sex, height, weight, and activity level. Free with no signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NutriCounter BMI Calculator",
+    "url": "https://nutricounter.net/tools/bmi",
+    "description": "Calculate body mass index from height and weight and see the corresponding healthy weight range. Free, instant, and no signup required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PowerDeck Lab",
+    "url": "https://www.powerdecklab.com/tools/",
+    "description": "Free browser calculators for portable power station battery runtime, MPPT solar panel recharge time, and appliance load sizing.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Jasun Soap Bar Cost Calculator",
+    "url": "https://jasunsoapmachine.com/soap-bar-cost-calculator/",
+    "description": "Calculate finished soap bar cost from soap noodle price, bar weight, packaging, labour and electricity, with suggested selling price range.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Square Footage Calculator",
+    "url": "https://squarefootagecalculator.co/",
+    "description": "Calculate room square footage in feet and inches, plus flooring, tile, and paint material waste estimates directly in your browser.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CalculatesSqft",
+    "url": "https://calculatessqft.com/",
+    "description": "Calculates square footage from feet and inches for rectangular, L-shaped and multi-room spaces, converting to square meters and yards.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "BeamChart",
+    "url": "https://beamchart.com/",
+    "description": "Free AISC steel beam size charts with dimensions, weights and section properties for W, I-beam and H-pile shapes, imperial and metric.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -2024,6 +2400,70 @@
     "url": "https://pixelarthive.com/"
   },
   {
+    "name": "DrawMini",
+    "url": "https://drawmini.com/",
+    "description": "Free drawing editor with the Windows 11 Paint layout for people without Windows, running in the browser with no account.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Format Studio Image Converter",
+    "url": "https://formatstudio.site/image-converter.html",
+    "description": "Converts SVG, WebP, PNG and JPG images locally in your browser using the Canvas API. Files are never uploaded to a server.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Frameglide Photo Motion Preview",
+    "url": "https://frameglide.app/image-to-video",
+    "description": "Preview a slow zoom on a photo, compare aspect ratios and export a silent clip locally in supported browsers.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "GifLoom",
+    "url": "https://gifloom.com/",
+    "description": "Resize, crop, and compress animated GIFs for Discord and social platforms locally in your browser without file uploads.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "WatermarkPilot",
+    "url": "https://watermarkpilot.com/",
+    "description": "Add text or logo watermarks to batches of photos and PDF files locally in your browser without uploading files.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "TurnSeal Photo EXIF & Timestamp Checker",
+    "url": "https://turnseal.newideas.cc/tools/photo-exif-checker",
+    "description": "Browser-local photo EXIF inspector checking capture timestamps, camera details, GPS tags and WhatsApp metadata stripping, with zero uploads.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Splitter Picture",
+    "url": "https://splitterpicture.com/",
+    "description": "Free client-side image splitter for custom grids, Instagram carousels and multi-page posters, with HEIC support and ZIP export.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Year in Review Card",
+    "url": "https://yearinacard.net/",
+    "description": "Make a 2026 year-in-review card and a 2027 wish card with six optional prompts, edit the illustrations and download PNGs for Stories or social posts.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
@@ -2062,6 +2502,22 @@
     "name": "Username Generator Online",
     "pricing": "Free",
     "url": "https://usernamegeneratoronline.com"
+  },
+  {
+    "name": "Short-Form Video Safe Zone & Specs Checker",
+    "url": "https://www.spokesx.com/tools/short-form-video-specs-checker",
+    "description": "Check 9:16 caption safe zones, aspect ratios, durations and export limits for TikTok, Instagram Reels and YouTube Shorts with no sign-up.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "AnySave",
+    "url": "https://any-save.com/",
+    "description": "Save local copies of your own videos from supported public links in the browser, with creator guides and no account.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "number": 240,
@@ -2122,6 +2578,14 @@
     "url": "https://growl-ai.com/ai-visibility"
   },
   {
+    "name": "Shuffle Social Media Audit",
+    "url": "https://www.textshuffle.com/social-media-audit",
+    "description": "Check a website’s homepage for social profile links and Open Graph tags that control how shared links appear.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -2146,6 +2610,22 @@
     "url": "https://music.chipss.cc/"
   },
   {
+    "name": "Qiayan WebVTT to SRT",
+    "url": "https://tools.qiayanai.com/tools/vtt-to-srt/",
+    "description": "Convert WebVTT captions into numbered SRT subtitles in your browser without uploading the caption file.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PitchShiftLab",
+    "url": "https://pitchshiftlab.com/",
+    "description": "Free browser-local WebAssembly pitch, key, 432 Hz, and BPM changer with vocal formant protection, A/B loops, and local WAV/MP3 export.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
@@ -2153,10 +2633,50 @@
     "pricing": "Free",
     "url": "https://sabmuft.in/"
   },
-    {
+  {
     "name": "ToolsOfWeb",
     "url": "https://www.toolsofweb.com",
     "description": "75 free browser-based tools for PDFs, images, text, developers and calculators, with no sign-up, watermarks or uploads.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "FreeShiftCalendar",
+    "url": "https://freeshiftcalendar.com/",
+    "description": "Rotating shift calendar generator for Pitman, 4-on-4-off, DuPont and Kelly patterns, with .ics export, printable PDF and share links.",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "FocusedSolved",
+    "url": "https://focusedsolved.com",
+    "description": "Free Pomodoro and focus timer with 25-minute sessions, breaks and on-device task tracking, no signup required.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KixConvert",
+    "url": "https://kixconvert.com/",
+    "description": "Convert MP4 to MP3, compress video, make GIFs, trim and rotate video in your browser; files are never uploaded.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Nextrays",
+    "url": "https://nextrays.com/",
+    "description": "320+ free browser-based online tools with no sign-up, including a CV maker and logo maker, from Faisalabad, Pakistan.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "ToolNest",
+    "url": "https://toolnestpoint.blogspot.com/",
+    "description": "Free browser tools including percentage, BMI, mortgage and GPA calculators, image compressor, QR generator and word counter. No sign-up.",
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
