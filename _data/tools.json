@@ -2464,6 +2464,14 @@
     "featured": false
   },
   {
+    "name": "KBNinja",
+    "url": "https://kbninja.com/",
+    "description": "Compress images, PDF and video to an exact size like 20KB or 50KB in your browser without uploading files.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "SEO Tools",
     "description": "Free local SEO audit tool that scores your Google Business Profile and website, checks mobile speed, and lists your top five fixes.",
     "featured": false,
